@@ -3,6 +3,7 @@ import { pricingPlans, site } from '@/data/site';
 import type { LandingSeo } from '@/data/landingSeo';
 import type { KeywordPage } from '@/data/keywordLandings';
 import LandingNavbar from '@/react/landing-pages/shared/LandingNavbar';
+import PromoVideo from '@/react/components/PromoVideo';
 
 type Props = {
   seo: LandingSeo;
@@ -75,6 +76,8 @@ export default function KeywordLanding({ seo, page }: Props) {
             </div>
           </div>
         </section>
+
+        {page.slug === 'rfq-software' && <PromoVideo />}
 
         {page.comparison && (
           <section className="px-4 py-8 sm:px-6 lg:px-8" aria-labelledby="comparison-heading">

@@ -74,6 +74,7 @@ ErrorDocument 404 /404.html
   ExpiresByType image/png "access plus 1 year"
   ExpiresByType image/jpeg "access plus 1 year"
   ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType video/mp4 "access plus 7 days"
   ExpiresByType image/svg+xml "access plus 1 year"
   ExpiresByType font/woff2 "access plus 1 year"
 </IfModule>
@@ -90,5 +91,9 @@ ErrorDocument 404 /404.html
 
   <FilesMatch "\.(html|xml|txt|json|webmanifest)$">
     Header set Cache-Control "public, max-age=3600"
+  </FilesMatch>
+
+  <FilesMatch "\.mp4$">
+    Header set Cache-Control "public, max-age=604800"
   </FilesMatch>
 </IfModule>

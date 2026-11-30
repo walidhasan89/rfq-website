@@ -708,10 +708,10 @@ button.fixed.bottom-6.right-6.z-50.w-11.h-11.rounded-full.flex.items-center.just
     overflow: visible;
   }
   .rfq-island-links { display: none; }
-  .rfq-island-brand { flex: 1 1 auto; max-width: calc(100% - 100px); }
+  .rfq-island-brand { flex: 1 1 auto; min-width: 0; max-width: none; overflow: hidden; }
   .rfq-island-actions { flex: 0 0 auto; min-width: 88px; margin-left: auto; justify-content: flex-end; }
   .rfq-island-brand-copy,
-  .rfq-island-header.is-compact .rfq-island-brand-copy { max-width: 150px; opacity: 1; transform: none; }
+  .rfq-island-header.is-compact .rfq-island-brand-copy { max-width: 100%; opacity: 1; transform: none; overflow: hidden; text-overflow: ellipsis; }
   .rfq-island-menu-toggle { display: grid; flex: 0 0 40px; }
 }
 
@@ -729,8 +729,13 @@ button.fixed.bottom-6.right-6.z-50.w-11.h-11.rounded-full.flex.items-center.just
 }
 
 @media (max-width: 420px) {
+  .rfq-island-brand { min-width: 0; overflow: hidden; }
   .rfq-island-brand-copy,
-  .rfq-island-header.is-compact .rfq-island-brand-copy { max-width: 82px; }
+  .rfq-island-header.is-compact .rfq-island-brand-copy {
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

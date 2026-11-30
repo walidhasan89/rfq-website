@@ -2,6 +2,7 @@
 import OriginalLayout from '@/layouts/OriginalLayout.astro';
 import HomeApp from '@/react/HomeApp';
 import { organizationSchema } from '@/data/landingSeo';
+import { promoVideoSchema } from '@/data/promoVideo';
 import { site } from '@/data/site';
 
 const organization = {
@@ -56,7 +57,7 @@ const softwareSchema = {
   title="RFQ Software for Gmail & Outlook Quotes | RFQ AutoPilot"
   description={site.description}
   canonical="/"
-  jsonLd={[organization, websiteSchema, softwareSchema]}
+  jsonLd={[organization, websiteSchema, softwareSchema, promoVideoSchema(site.url)]}
 >
   <HomeApp client:load />
 </OriginalLayout>
