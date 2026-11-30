@@ -1,4 +1,8 @@
 # Public content is open for search crawlers and AI agents.
+# These landing pages are allowed with the rest of the site and listed in the sitemaps:
+# https://rfqautopilot.com/rfq-software
+# https://rfqautopilot.com/request-for-quote-software
+# https://rfqautopilot.com/rfq-autopilot-vs-zanus
 User-agent: *
 Allow: /
 

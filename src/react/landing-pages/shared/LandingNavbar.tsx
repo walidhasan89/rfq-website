@@ -82,6 +82,10 @@ export default function LandingNavbar({ darkMode, toggleDarkMode, links }: Landi
   };
 
   const isDark = darkMode;
+  const productLink = { label: 'RFQ Software', href: '/rfq-software' };
+  const renderedLinks = links.some((link) => link.href === '/rfq-software')
+    ? links
+    : [...links.slice(0, 1), productLink, ...links.slice(1)];
 
   return (
     <div ref={menuRef}>
@@ -97,7 +101,7 @@ export default function LandingNavbar({ darkMode, toggleDarkMode, links }: Landi
           </a>
 
           <nav className="rfq-island-links" aria-label="Landing page navigation">
-            {links.map((link) => (
+            {renderedLinks.map((link) => (
               <a key={`${link.label}-${link.href}`} href={link.href} onClick={(event) => handleNavClick(event, link.href)}>
                 {link.label}
               </a>
@@ -152,7 +156,7 @@ export default function LandingNavbar({ darkMode, toggleDarkMode, links }: Landi
           </div>
 
           <nav className="rfq-mobile-links" aria-label="Mobile landing navigation links">
-            {links.map((link, index) => (
+            {renderedLinks.map((link, index) => (
               <a
                 key={`${link.label}-${link.href}`}
                 href={link.href}

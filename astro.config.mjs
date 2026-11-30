@@ -4,6 +4,9 @@ import tailwindcss from '@tailwindcss/vite';
 import react from '@astrojs/react';
 
 const highPriorityPages = new Set([
+  '/rfq-software',
+  '/request-for-quote-software',
+  '/rfq-autopilot-vs-zanus',
   '/rfq-automation-software',
   '/rfq-email-management-tool',
   '/rfq-response-software',

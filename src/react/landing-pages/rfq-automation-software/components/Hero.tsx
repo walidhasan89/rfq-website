@@ -57,9 +57,8 @@ const Hero: React.FC<HeroProps> = ({ darkMode }) => {
         <h1 className={`text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-extrabold tracking-tight leading-[1.08] mb-6 max-w-5xl mx-auto ${
           darkMode ? 'text-white' : 'text-gray-950'
         }`}>
-          Automate Your RFQ Workflow —{' '}
-          <span className="gradient-text">From Email Detection</span>{' '}
-          to Quote Response
+          RFQ Automation Software{' '}
+          <span className="gradient-text">for Gmail and Outlook</span>
         </h1>
 
         {/* Subheadline */}
@@ -68,6 +67,13 @@ const Hero: React.FC<HeroProps> = ({ darkMode }) => {
         }`}>
           RFQ AutoPilot is the AI-powered automation tool that lives inside your Gmail and Outlook inbox. It automatically detects incoming RFQ emails, extracts critical data from attached PDFs, and helps you generate professional quotation replies in{' '}
           <strong className={darkMode ? 'text-white font-semibold' : 'text-gray-800 font-semibold'}>minutes — not hours</strong>.
+        </p>
+
+        <p className={`text-sm sm:text-base max-w-3xl mx-auto mb-8 ${darkMode ? 'text-gray-400' : 'text-gray-600'}`}>
+          Looking for the category page? Read{' '}
+          <a href="/rfq-software" className="font-semibold text-blue-500 hover:underline">RFQ software</a>,{' '}
+          <a href="/request-for-quote-software" className="font-semibold text-blue-500 hover:underline">request for quote software</a>, or{' '}
+          <a href="/rfq-autopilot-vs-zanus" className="font-semibold text-blue-500 hover:underline">RFQ AutoPilot vs Zanus AI</a>.
         </p>
 
         {/* CTA Buttons */}

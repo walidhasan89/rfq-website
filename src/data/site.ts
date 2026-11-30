@@ -3,7 +3,7 @@ export const site = {
   legalName: 'Inoviqa LLC',
   url: 'https://rfqautopilot.com',
   description:
-    'A Chrome extension that helps suppliers, distributors, manufacturers, wholesalers, and B2B sales teams turn incoming RFQs into professional branded quotations faster.',
+    'RFQ software that turns Gmail and Outlook quote requests into branded PDFs. Detect RFQs, extract line items, and reply faster on the free Chrome plan.',
   supportEmail: 'support@rfqautopilot.com',
   privacyEmail: 'support@rfqautopilot.com',
   legalEmail: 'support@rfqautopilot.com',
@@ -22,6 +22,7 @@ export const site = {
 
 export const navLinks = [
   { label: 'Home', href: '/' },
+  { label: 'RFQ Software', href: '/rfq-software' },
   { label: 'How It Works', href: '/#how-it-works' },
   { label: 'Features', href: '/#features' },
   { label: 'Pricing', href: '/#pricing' },

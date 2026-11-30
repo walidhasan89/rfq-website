@@ -1,0 +1,14 @@
+---
+import RawLandingLayout from '@/layouts/RawLandingLayout.astro';
+import KeywordLanding from '@/react/keyword-landing/KeywordLanding';
+import { buildLandingSchemas, getLandingSeo } from '@/data/landingSeo';
+import { getKeywordPage } from '@/data/keywordLandings';
+import '@/react/keyword-landing/index.css';
+
+const slug = 'rfq-software';
+const seo = getLandingSeo(slug);
+const page = getKeywordPage(slug);
+---
+<RawLandingLayout title={seo.title} description={seo.description} canonical={`/${slug}`} jsonLd={buildLandingSchemas(seo)}>
+  <KeywordLanding client:load seo={seo} page={page} />
+</RawLandingLayout>

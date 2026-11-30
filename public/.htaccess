@@ -14,7 +14,8 @@ ErrorDocument 404 /404.html
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
-  # Keep one canonical production origin.
+  # Keep one canonical production origin. Plain HTTP and any non-apex host
+  # 301 to https://rfqautopilot.com before the other rewrite rules run.
   RewriteCond %{HTTPS} !=on [OR]
   RewriteCond %{HTTP_HOST} !^rfqautopilot\.com$ [NC]
   RewriteRule ^ https://rfqautopilot.com%{REQUEST_URI} [R=301,L]
@@ -37,6 +38,10 @@ ErrorDocument 404 /404.html
   RewriteRule ^gmail-rfq-extension/?$ https://rfqautopilot.com/gmail-chrome-extension-for-sales [R=301,L]
   RewriteRule ^rfq-email-automation/?$ https://rfqautopilot.com/rfq-email-management-tool [R=301,L]
   RewriteRule ^rfq-response-software/?$ https://rfqautopilot.com/rfq-automation-software [R=301,L]
+  RewriteRule ^rfq-management-software/?$ https://rfqautopilot.com/request-for-quote-software [R=301,L]
+  RewriteRule ^rfq-software-zanus/?$ https://rfqautopilot.com/rfq-autopilot-vs-zanus [R=301,L]
+  RewriteRule ^rfq-software-zanusai/?$ https://rfqautopilot.com/rfq-autopilot-vs-zanus [R=301,L]
+  RewriteRule ^zanus-ai-alternative/?$ https://rfqautopilot.com/rfq-autopilot-vs-zanus [R=301,L]
 
   # Serve Astro's static folder output from slashless URLs.
   RewriteCond %{REQUEST_FILENAME} -d
@@ -76,6 +81,8 @@ ErrorDocument 404 /404.html
 <IfModule mod_headers.c>
   Header set X-Content-Type-Options "nosniff"
   Header set Referrer-Policy "strict-origin-when-cross-origin"
+  # Browsers ignore HSTS on plain HTTP. This is applied to HTTPS responses by the same .htaccess.
+  Header set Strict-Transport-Security "max-age=31536000"
 
   <FilesMatch "\.(css|js|mjs|png|jpg|jpeg|webp|svg|ico|woff2?)$">
     Header set Cache-Control "public, max-age=31536000, immutable"

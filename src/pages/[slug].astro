@@ -2,6 +2,7 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import FAQ from '@/components/FAQ.astro';
 import Icon from '@/components/Icon.astro';
+import { organizationSchema } from '@/data/landingSeo';
 import { pricingPlans, seoLandingPages, site } from '@/data/site';
 
 export function getStaticPaths() {
@@ -80,7 +81,7 @@ const faqSchema = {
   })),
 };
 ---
-<BaseLayout title={page.metaTitle} description={page.description} canonical={`/${page.slug}`} jsonLd={[pageSchema, softwareSchema, breadcrumbSchema, faqSchema]}>
+<BaseLayout title={page.metaTitle} description={page.description} canonical={`/${page.slug}`} jsonLd={[organizationSchema(), pageSchema, softwareSchema, breadcrumbSchema, faqSchema]}>
   <section class="inner-hero">
     <div class="hero-grid" aria-hidden="true"></div>
     <div class="container inner-hero-layout">

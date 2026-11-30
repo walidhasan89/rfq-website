@@ -209,7 +209,7 @@ Product fit should be evaluated using a demonstration based on your actual RFQ p
 
 ### 5. RFQ AutoPilot — Email-Focused RFQ Management
 
-[RFQ AutoPilot](/) focuses on AI-powered RFQ and quotation workflow management for Gmail and Outlook users.
+[RFQ AutoPilot](/rfq-software) is RFQ software for Gmail and Outlook: it detects inbound quote requests and prepares a branded quotation for review. If you are comparing it with Zanus, read [RFQ AutoPilot vs Zanus AI](/rfq-autopilot-vs-zanus).
 
 Its positioning is relevant to businesses where quotation requests are received and handled through email, including distributors and industrial suppliers.
 
@@ -457,7 +457,10 @@ Avoid these mistakes.
 
 - [Procurement Chrome extension](https://rfqautopilot.com/procurement-chrome-extension)
 - [Quotation email automation](https://rfqautopilot.com/quotation-email-automation)
-- [RFQ response software](https://rfqautopilot.com/rfq-automation-software)
+- [RFQ software](/rfq-software)
+- [Request for quote software](/request-for-quote-software)
+- [RFQ AutoPilot vs Zanus AI](/rfq-autopilot-vs-zanus)
+- [RFQ automation software](https://rfqautopilot.com/rfq-automation-software)
 
 <!-- AUTO BLOG LINKS END -->
 
