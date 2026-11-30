@@ -80,8 +80,8 @@ const faqs: FaqItem[] = [
     q: 'Does it integrate with my ERP or procurement system?',
     a: (
       <>
-        RFQ AutoPilot supports one-click data export to CSV and Excel, which can be imported into virtually any ERP
-        or P2P system. Direct API integrations with popular platforms are available on Business and Enterprise plans.
+        RFQ AutoPilot supports one-click data export to CSV and Excel, which can be imported into your ERP
+        or P2P system.
         Explore our full{' '}
         <a
           href="https://rfqautopilot.com/rfq-automation-software"
@@ -97,25 +97,7 @@ const faqs: FaqItem[] = [
     q: 'Is my data secure?',
     a: (
       <>
-        Yes. All data is encrypted in transit (TLS 1.3) and at rest (AES-256). We are{' '}
-        <a
-          href="https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-brand-500 hover:text-brand-600 font-medium transition-colors"
-        >
-          SOC 2 Type II
-        </a>{' '}
-        compliant and{' '}
-        <a
-          href="https://gdpr.eu/"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-brand-500 hover:text-brand-600 font-medium transition-colors"
-        >
-          GDPR
-        </a>{' '}
-        compliant. Your data is never used to train public AI models. We offer a detailed security questionnaire
+        Yes. All data is encrypted in transit (TLS 1.3) and at rest (AES-256). Your data is never used to train public AI models. We offer a detailed security questionnaire
         and data processing agreement for enterprise customers.
       </>
     ),

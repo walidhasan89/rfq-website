@@ -52,7 +52,7 @@ export default function Hero({ darkMode }: HeroProps) {
             </span>
             {' '}—{' '}
             <span className="relative">
-              Process Quotes 10x Faster
+              Process Quotes Without the Data Entry
               <svg className="absolute -bottom-2 left-0 w-full" height="6" viewBox="0 0 400 6" fill="none" preserveAspectRatio="none">
                 <path d="M0 3 Q100 6 200 3 Q300 0 400 3" stroke="#3b82f6" strokeWidth="2.5" fill="none" strokeLinecap="round"/>
               </svg>
@@ -207,14 +207,14 @@ export default function Hero({ darkMode }: HeroProps) {
           <div className={`absolute -left-4 top-1/3 hidden lg:flex items-center gap-2.5 px-4 py-3 rounded-2xl text-xs font-semibold shadow-xl border animate-float ${
             darkMode ? 'bg-[#0d1235] border-green-500/20 text-green-400' : 'bg-white border-green-100 text-green-700 shadow-green-100/50'
           }`} style={{ animationDelay: '1s' }}>
-            <span className="text-2xl font-extrabold">10x</span>
-            <span className="leading-tight">Faster<br/>Quoting</span>
+            <span className="text-2xl font-extrabold">Auto</span>
+            <span className="leading-tight">RFQ<br/>Detection</span>
           </div>
           <div className={`absolute -right-4 bottom-1/3 hidden lg:flex items-center gap-2.5 px-4 py-3 rounded-2xl text-xs font-semibold shadow-xl border animate-float ${
             darkMode ? 'bg-[#0d1235] border-blue-500/20 text-blue-300' : 'bg-white border-blue-100 text-blue-700 shadow-blue-100/50'
           }`} style={{ animationDelay: '2s' }}>
-            <span className="text-2xl font-extrabold">97%</span>
-            <span className="leading-tight">Accuracy<br/>Rate</span>
+            <span className="text-2xl font-extrabold">Review</span>
+            <span className="leading-tight">Before<br/>Sending</span>
           </div>
         </div>
       </div>

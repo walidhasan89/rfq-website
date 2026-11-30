@@ -10,7 +10,7 @@ const features = [
       </svg>
     ),
     title: 'Part Number & SKU Extraction',
-    desc: 'Trained on manufacturing document patterns — extracts complex alphanumeric part numbers, revision levels, and alternate part references with 94–98% accuracy.',
+    desc: 'Trained on manufacturing document patterns — extracts complex alphanumeric part numbers, revision levels, and alternate part references, flagging anything low-confidence for review.',
     detail: 'Recognizes formats like ASSY-4521-REV-C, MFG-SS304-FL-2.5, and links to your historical quote data.',
     badge: 'AI-Powered',
   },
@@ -21,8 +21,8 @@ const features = [
       </svg>
     ),
     title: 'Bill of Materials Parsing',
-    desc: 'Parse multi-level BOMs automatically — flat lists to complex assembly hierarchies. Handles 10 to 500+ line items from Excel, PDF, and Word formats.',
-    detail: 'One-click ERP export in CSV/Excel formats compatible with SAP, Epicor, E2, JobBOSS, and more.',
+    desc: 'Parse multi-level BOMs automatically — flat lists to complex assembly hierarchies, from Excel, PDF, and Word formats.',
+    detail: 'One-click ERP export in CSV/Excel formats that most systems can import.',
     badge: 'ERP Ready',
   },
   {
@@ -154,10 +154,10 @@ export default function Features({ darkMode }: FeaturesProps) {
           darkMode ? 'border-white/8 bg-white/3' : 'border-gray-100 bg-gray-50'
         }`}>
           <p className={`text-sm font-semibold mb-5 ${darkMode ? 'text-gray-400' : 'text-gray-500'}`}>
-            Works seamlessly with your existing tools
+            Works with your inbox and file formats
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
-            {['Gmail', 'Outlook', 'SAP', 'NetSuite', 'Epicor', 'E2 Shop', 'JobBOSS', 'Salesforce', 'HubSpot', 'Paperless Parts'].map((tool) => (
+            {['Gmail', 'Outlook', 'PDF', 'Excel', 'Word', 'CSV', 'Shared Inboxes', 'Scanned Documents'].map((tool) => (
               <span key={tool} className={`px-4 py-2 rounded-lg text-xs font-semibold border transition-colors ${
                 darkMode ? 'border-white/10 bg-white/5 text-gray-400 hover:border-blue-500/30 hover:text-blue-300' : 'border-gray-200 bg-white text-gray-500 hover:border-blue-200 hover:text-blue-600'
               }`}>

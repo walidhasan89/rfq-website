@@ -9,19 +9,19 @@ const integrations = [
     items: ['Gmail (personal & Google Workspace)', 'Outlook Web (Microsoft 365)', 'Shared team inboxes (sales@, quotes@, rfq@)', 'Delegated and alias-based accounts'],
   },
   {
-    category: '📊 ERP Systems',
-    desc: 'Export structured data directly into your ERP — no manual re-entry.',
-    items: ['SAP', 'Oracle NetSuite', 'Epicor', 'JobBOSS / ECI', 'E2 Shop System', 'ProShop', 'IQMS / DELMIAworks', 'Fishbowl', 'Microsoft Dynamics'],
+    category: '📊 Export Formats',
+    desc: 'Export structured RFQ data in standard file formats for your ERP, quoting, or spreadsheet tools.',
+    items: ['CSV export', 'Excel export (.xlsx)', 'One row per extracted line item', 'Quotation PDFs for your records'],
   },
   {
-    category: '🗂️ CRM Systems',
-    desc: 'Keep your sales pipeline automatically updated with RFQ data.',
-    items: ['Salesforce — Import as opportunities', 'HubSpot — Create deals from RFQ data', 'Zoho CRM — Sync quote activities', 'Pipedrive — Track RFQ-to-quote conversion', 'Custom CRM — CSV export'],
+    category: '🗂️ Your Systems',
+    desc: 'Import the exported files into your ERP, CRM, or spreadsheet tools — the formats are standard and broadly supported.',
+    items: ['CSV/Excel import into ERP and CRM tools', 'No vendor-specific setup required', 'Data stays in your systems'],
   },
   {
     category: '🔒 Security & Compliance',
-    desc: 'Enterprise-grade security for confidential manufacturing data.',
-    items: ['TLS 1.3 encryption in transit', 'AES-256 encryption at rest', 'SOC 2 Type II certified', 'GDPR compliant', 'No permanent email storage', 'No third-party data sharing — ever'],
+    desc: 'Encryption in transit and at rest for confidential manufacturing data.',
+    items: ['TLS 1.3 encryption in transit', 'AES-256 encryption at rest', 'No permanent email storage', 'Email content not used to train AI models', 'Shared only with the providers that operate the service'],
   },
 ];
 
@@ -34,7 +34,7 @@ export default function Integration({ darkMode }: IntegrationProps) {
           <div className={`inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold border mb-6 ${
             darkMode ? 'border-blue-500/30 bg-blue-500/10 text-blue-300' : 'border-blue-200 bg-blue-50 text-blue-700'
           }`}>
-            Integrations
+            Setup & Export
           </div>
           <h2 className={`text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight mb-6 ${darkMode ? 'text-white' : 'text-gray-950'}`}>
             Fits Into Your Workflow —{' '}
@@ -42,14 +42,14 @@ export default function Integration({ darkMode }: IntegrationProps) {
           </h2>
           <p className={`text-lg max-w-3xl mx-auto leading-relaxed ${darkMode ? 'text-gray-400' : 'text-gray-600'}`}>
             No 6-month implementation. No IT project. No new platform to learn. Whether you're a{' '}
-            <a href="https://rfqautopilot.com/rfq-software-small-business" className={`underline underline-offset-2 transition-colors ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>
+            <a href="https://rfqautopilot.com/rfq-automation-software" className={`underline underline-offset-2 transition-colors ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>
               small business
             </a>
             {' '}or a large{' '}
             <a href="https://rfqautopilot.com/rfq-management-for-export-companies" className={`underline underline-offset-2 transition-colors ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>
               export company
             </a>
-            , RFQ AutoPilot plugs into the tools you already use and makes them smarter.
+            , RFQ AutoPilot works inside your inbox and exports structured data you can import into your existing systems.
           </p>
         </div>
 

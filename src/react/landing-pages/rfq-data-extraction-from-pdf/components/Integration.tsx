@@ -155,11 +155,11 @@ export default function Integration({ darkMode }: IntegrationProps) {
               <p className={`text-xs font-semibold mb-3 ${darkMode ? 'text-slate-300' : 'text-slate-700'}`}>Outlook-specific features:</p>
               <div className="grid grid-cols-2 gap-2">
                 {[
-                  'Microsoft 365 integration',
-                  'Outlook categories for RFQ tracking',
+                  'Works with Outlook on the web',
+                  'Email categories for RFQ tracking',
                   'Excel export for extracted data',
-                  'OneDrive PDF archive',
                   'Works with Outlook rules & folders',
+                  'Shared team inboxes supported',
                 ].map((f) => (
                   <div key={f} className={`flex items-center gap-2 text-xs ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
                     <span className="text-green-500">✓</span> {f}

@@ -12,14 +12,14 @@ const useCases = [
     scenario: 'A procurement manager emails a 22-page PDF containing 200+ line items with part numbers, quantities, material specs, and tolerance requirements for a custom manufacturing project.',
     manual: '2-3 hours of data entry, high error risk, multiple team members involved.',
     steps: [
-      'PDF detected and processed in 45 seconds',
+      'PDF detected and processed automatically',
       'All 200 line items extracted with part numbers, quantities, and specs',
       '187 items automatically matched to product catalog',
       '13 items flagged for manual review (new or ambiguous parts)',
       'Quotation draft generated with pricing for matched items',
       'Total processing time: 8 minutes including human review',
     ],
-    result: '95% time reduction, zero transcription errors on matched items.',
+    result: 'No manual transcription for matched items.',
     color: 'blue',
   },
   {
@@ -29,14 +29,14 @@ const useCases = [
     scenario: 'A government agency sends a scanned 35-page RFQ document with formal procurement language, compliance requirements, detailed specifications, and strict submission formatting requirements.',
     manual: '3-4 hours to read, interpret, and extract relevant data from dense bureaucratic formatting.',
     steps: [
-      'OCR processes all 35 scanned pages in 60 seconds',
+      'OCR processes the scanned pages',
       'AI identifies product requirements, quantities, and compliance criteria',
       'Delivery schedule and submission deadline extracted',
       'Required response format detected automatically',
       'Quote template formatted to match government specifications',
       'Compliance checklist auto-generated',
     ],
-    result: 'Bid preparation time cut by 75%, all compliance requirements captured.',
+    result: 'Compliance requirements captured for bid preparation.',
     color: 'violet',
   },
   {
@@ -46,7 +46,7 @@ const useCases = [
     scenario: 'A buyer sends PDF RFQs to multiple vendors simultaneously using a standardized template with 50 products. Your team needs to fill in pricing and return the same PDF format.',
     manual: '1-2 hours of looking up prices and manually typing into the PDF form or recreating the table.',
     steps: [
-      'PDF template structure recognized in 10 seconds',
+      'PDF template structure recognized',
       'All 50 products extracted and matched to catalog',
       'Pricing auto-filled based on customer tier',
       'Response formatted to match buyer\'s original template',
@@ -142,7 +142,7 @@ export default function UseCases({ darkMode }: UseCasesProps) {
             Whether you need an{' '}
             <a href="https://rfqautopilot.com/rfq-email-management-tool" className="text-blue-500 hover:underline font-medium">RFQ email management tool</a>,{' '}
             a <a href="https://rfqautopilot.com/procurement-chrome-extension" className="text-blue-500 hover:underline font-medium">procurement Chrome extension</a>, or{' '}
-            <a href="https://rfqautopilot.com/rfq-software-small-business" className="text-blue-500 hover:underline font-medium">RFQ software for small business</a> —
+            <a href="https://rfqautopilot.com/rfq-automation-software" className="text-blue-500 hover:underline font-medium">RFQ software for small business</a> —
             we've got you covered.
           </p>
         </div>

@@ -6,21 +6,21 @@ interface IntegrationsProps {
 }
 
 const integrations = [
-  { name: 'Gmail', icon: '📧', desc: 'Native Gmail integration for Google Workspace and personal accounts', link: 'https://rfqautopilot.com/gmail-chrome-extension-for-sales' },
-  { name: 'Outlook', icon: '📨', desc: 'Full Microsoft Outlook web & Microsoft 365 compatibility', link: 'https://rfqautopilot.com/outlook-add-in-for-rfq' },
-  { name: 'Salesforce', icon: '☁️', desc: 'Export RFQ data via CSV or API', link: null },
-  { name: 'HubSpot', icon: '🟠', desc: 'Push extracted data into HubSpot CRM', link: null },
-  { name: 'Zoho CRM', icon: '🔵', desc: 'Zoho CRM compatible via CSV import', link: null },
-  { name: 'Google Sheets', icon: '📊', desc: 'One-click export to Google Sheets', link: null },
-  { name: 'SAP', icon: '🏢', desc: 'ERP integration via CSV export', link: null },
-  { name: 'QuickBooks', icon: '💚', desc: 'Accounting integration for invoicing', link: null },
+  { name: 'Gmail', icon: '📧', desc: 'Works with Google Workspace and personal accounts', link: 'https://rfqautopilot.com/gmail-chrome-extension-for-sales' },
+  { name: 'Outlook', icon: '📨', desc: 'Works with Outlook on the web and Microsoft 365', link: 'https://rfqautopilot.com/outlook-add-in-for-rfq' },
+  { name: 'PDF & Excel', icon: '📄', desc: 'Line items extracted from email attachments', link: null },
+  { name: 'CSV Export', icon: '📊', desc: 'Export structured RFQ data for your systems', link: null },
+  { name: 'Word Documents', icon: '📝', desc: 'Reads .doc and .docx RFQ documents', link: null },
+  { name: 'Scanned Documents', icon: '🖼️', desc: 'OCR for scanned and image-based RFQs', link: null },
+  { name: 'Shared Inboxes', icon: '📥', desc: 'Works with shared team inboxes', link: null },
+  { name: 'Quote Templates', icon: '🧾', desc: 'Reusable branded quotation templates', link: null },
 ];
 
 const securityItems = [
   { icon: '🔒', label: 'TLS 1.3 Encryption', desc: 'All data encrypted in transit' },
-  { icon: '🛡️', label: 'AES-256 at Rest', desc: 'Enterprise-grade data encryption' },
-  { icon: '🌍', label: 'GDPR Compliant', desc: 'Your data is never stored permanently' },
-  { icon: '✅', label: 'SOC 2 Type II', desc: 'Independently audited security' },
+  { icon: '🛡️', label: 'AES-256 at Rest', desc: 'Stored data encrypted' },
+  { icon: '🌍', label: 'Data Handling', desc: 'Email content is not stored permanently' },
+  { icon: '✅', label: 'Human Review', desc: 'Drafts are reviewed before sending' },
 ];
 
 const Integrations: React.FC<IntegrationsProps> = ({ darkMode }) => {
@@ -44,7 +44,7 @@ const Integrations: React.FC<IntegrationsProps> = ({ darkMode }) => {
             <span className="gradient-text">Tools You Already Use</span>
           </h2>
           <p className={`text-lg max-w-2xl mx-auto leading-relaxed ${darkMode ? 'text-gray-400' : 'text-gray-600'}`}>
-            A lightweight <a href="https://rfqautopilot.com/procurement-chrome-extension" className={`underline underline-offset-2 hover:text-blue-500 transition-colors duration-200 ${darkMode ? 'text-gray-300 decoration-gray-600' : 'text-gray-700 decoration-gray-400'}`}>procurement Chrome Extension</a> that integrates directly into{' '}
+            RFQ response software that runs as a lightweight <a href="https://rfqautopilot.com/procurement-chrome-extension" className={`underline underline-offset-2 hover:text-blue-500 transition-colors duration-200 ${darkMode ? 'text-gray-300 decoration-gray-600' : 'text-gray-700 decoration-gray-400'}`}>procurement Chrome Extension</a> inside{' '}
             <a href="https://workspace.google.com/products/gmail/" target="_blank" rel="noopener noreferrer" className={`underline underline-offset-2 hover:text-blue-500 transition-colors duration-200 ${darkMode ? 'text-gray-300 decoration-gray-600' : 'text-gray-700 decoration-gray-400'}`}>Gmail</a> and{' '}
             <a href="https://www.microsoft.com/en-us/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook" target="_blank" rel="noopener noreferrer" className={`underline underline-offset-2 hover:text-blue-500 transition-colors duration-200 ${darkMode ? 'text-gray-300 decoration-gray-600' : 'text-gray-700 decoration-gray-400'}`}>Microsoft Outlook</a>. No new platforms to learn. No IT setup required.
           </p>
@@ -103,7 +103,7 @@ const Integrations: React.FC<IntegrationsProps> = ({ darkMode }) => {
             ))}
           </div>
           <p className={`text-center text-sm mt-4 ${darkMode ? 'text-gray-500' : 'text-gray-500'}`}>
-            No third-party data sharing — ever. You retain full control of your information at all times.
+            Data is shared only with the providers that operate the service. You retain control of your information at all times.
           </p>
         </div>
 

@@ -55,7 +55,7 @@ export default function Hero({ darkMode }: HeroProps) {
           <h1 className={`fade-in delay-100 text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-black leading-tight tracking-tight mb-6 ${
             darkMode ? 'text-white' : 'text-slate-900'
           }`}>
-            The #1 Gmail Chrome Extension{' '}
+            The Gmail Chrome Extension{' '}
             <span className="gradient-text block sm:inline">for Sales Teams</span>{' '}
             Handling RFQ Emails
           </h1>
@@ -64,7 +64,7 @@ export default function Hero({ darkMode }: HeroProps) {
           <p className={`fade-in delay-200 text-base sm:text-lg lg:text-xl font-medium leading-relaxed mb-9 max-w-2xl mx-auto ${
             darkMode ? 'text-slate-300' : 'text-slate-600'
           }`}>
-            Auto-detect quote requests, extract buyer requirements, and generate professional quotation replies —{' '}
+            RFQ AutoPilot is a Gmail RFQ extension that auto-detects quote requests, extracts buyer requirements, and generates professional quotation replies —{' '}
             <span className={`font-semibold ${darkMode ? 'text-blue-400' : 'text-blue-600'}`}>
               all without leaving Gmail.
             </span>

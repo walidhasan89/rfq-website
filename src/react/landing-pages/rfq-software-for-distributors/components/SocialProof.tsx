@@ -1,16 +1,17 @@
 interface Props { dark: boolean; }
 
+// Capability ticker. Replaces outcome metrics that could not be substantiated.
 const TICKER_ITEMS = [
-  '⚡ 11x Faster Response',
-  '📦 50,000+ SKU Support',
-  '✅ Gmail & Outlook',
-  '🏆 31% Higher Win Rate',
-  '💲 Auto Pricing',
-  '🎯 99.2% Extraction Accuracy',
-  '⏱️ 4-Min Avg. Quote Time',
-  '📊 Real-Time Analytics',
-  '🔒 Enterprise Security',
-  '🚀 Start Free Today',
+  '📥 RFQ Detection in Gmail & Outlook',
+  '📄 PDF, Excel & Word Extraction',
+  '📦 Catalog & SKU Matching',
+  '💲 Customer-Specific Pricing Rules',
+  '🧾 Quotation Drafts in Your Inbox',
+  '🔍 Human Review Before Sending',
+  '📊 Quote Tracking Dashboard',
+  '🔒 Minimal Required Permissions',
+  '✉️ Works with Your Existing Email',
+  '🚀 Free Plan Available',
 ];
 
 export default function SocialProof({ dark }: Props) {

@@ -4,15 +4,17 @@ interface AccuracyProps {
   darkMode: boolean;
 }
 
+// Per-format handling. Replaces per-format accuracy percentages that could not
+// be substantiated; describes how each document class is processed instead.
 const accuracyData = [
-  { type: 'Clean digital PDF', accuracy: '99.2%', time: '5–10 seconds', pct: 99.2 },
-  { type: 'Formatted RFQ template', accuracy: '98.9%', time: '8–15 seconds', pct: 98.9 },
-  { type: 'Scanned document (high quality)', accuracy: '97.8%', time: '15–25 seconds', pct: 97.8 },
-  { type: 'Scanned document (low quality)', accuracy: '94.3%', time: '20–35 seconds', pct: 94.3 },
-  { type: 'Multi-page BOM (50+ lines)', accuracy: '98.1%', time: '30–60 seconds', pct: 98.1 },
-  { type: 'Handwritten annotations', accuracy: '89.5%', time: '25–40 seconds', pct: 89.5 },
-  { type: 'Mixed format (tables + text)', accuracy: '97.6%', time: '15–30 seconds', pct: 97.6 },
-  { type: 'Multi-language document', accuracy: '96.4%', time: '15–30 seconds', pct: 96.4 },
+  { type: 'Clean digital PDF', handling: 'Text layer extracted directly', review: 'Spot-check totals', accent: 'green' },
+  { type: 'Formatted RFQ template', handling: 'Field patterns recognized', review: 'Spot-check totals', accent: 'green' },
+  { type: 'Scanned document (high quality)', handling: 'OCR with multi-pass processing', review: 'Check flagged fields', accent: 'blue' },
+  { type: 'Scanned document (low quality)', handling: 'OCR with image preprocessing', review: 'Low-confidence fields flagged', accent: 'amber' },
+  { type: 'Multi-page BOM (50+ lines)', handling: 'Pages merged, structure preserved', review: 'Check continuation pages', accent: 'blue' },
+  { type: 'Handwritten annotations', handling: 'Print handwriting supported', review: 'Unclear notes need manual entry', accent: 'amber' },
+  { type: 'Mixed format (tables + text)', handling: 'Segments classified and read', review: 'Check table boundaries', accent: 'blue' },
+  { type: 'Multi-language document', handling: 'Language detected automatically', review: 'Verify technical terms', accent: 'green' },
 ];
 
 const edgeCases = [
@@ -70,7 +72,7 @@ const edgeCases = [
     challenge: 'International RFQs arrive in various languages or mix multiple languages within one document, such as English headers with Chinese product descriptions.',
     solutions: [
       'Automatic language detection at document and paragraph level',
-      '40+ language support for OCR and NLP extraction',
+      'Multi-language OCR and NLP extraction',
       'Mixed-language processing within single documents',
       'Technical terminology databases across languages',
       'Translation assistance for English-speaking teams',
@@ -108,16 +110,11 @@ export default function Accuracy({ darkMode }: AccuracyProps) {
             🎯 ACCURACY & RELIABILITY
           </div>
           <h2 className={`text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight mb-6 ${darkMode ? 'text-white' : 'text-slate-900'}`}>
-            <span className="gradient-text">98.7% Extraction Accuracy</span>
-            <br />— Even on the Toughest PDF Formats
+            <span className="gradient-text">Built for the Toughest PDF Formats</span>
+            <br />— Here's How Each One Is Handled
           </h2>
           <p className={`text-lg max-w-3xl mx-auto leading-relaxed ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
-            PDF RFQs come in every imaginable format. Clean digital documents, blurry scans, hand-annotated forms, multi-page spreadsheets. RFQ AutoPilot handles them all —
-            powered by OCR technology comparable to{' '}
-            <a href="https://www.abbyy.com/ocr-sdk" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:underline font-medium">ABBYY OCR SDK</a>{' '}
-            and{' '}
-            <a href="https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/overview" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:underline font-medium">Azure Document Intelligence</a>,
-            optimized for procurement documents.
+            PDF RFQs come in every imaginable format. Clean digital documents, blurry scans, hand-annotated forms, multi-page spreadsheets. RFQ AutoPilot handles them with OCR and document-intelligence processing optimized for procurement documents — and flags anything low-confidence for human review.
           </p>
         </div>
 
@@ -126,40 +123,33 @@ export default function Accuracy({ darkMode }: AccuracyProps) {
           darkMode ? 'bg-slate-900 border border-white/8' : 'bg-white border border-slate-200 shadow-xl shadow-slate-900/5'
         }`}>
           <div className={`px-6 py-5 border-b ${darkMode ? 'border-white/8 bg-slate-950/50' : 'border-slate-100 bg-slate-50/80'}`}>
-            <h3 className={`font-bold text-lg ${darkMode ? 'text-white' : 'text-slate-900'}`}>Accuracy by Document Type</h3>
+            <h3 className={`font-bold text-lg ${darkMode ? 'text-white' : 'text-slate-900'}`}>How Each Format Is Handled</h3>
           </div>
           <div className="overflow-x-auto">
             <table className={`w-full accuracy-table text-sm`}>
               <thead>
                 <tr className={`${darkMode ? 'bg-slate-800/60' : 'bg-slate-50'}`}>
                   <th className={`text-left px-6 py-4 font-semibold ${darkMode ? 'text-slate-300' : 'text-slate-700'}`}>Document Type</th>
-                  <th className={`text-left px-6 py-4 font-semibold ${darkMode ? 'text-slate-300' : 'text-slate-700'}`}>Accuracy</th>
-                  <th className={`text-left px-6 py-4 font-semibold ${darkMode ? 'text-slate-300' : 'text-slate-700'}`}>Accuracy Bar</th>
-                  <th className={`text-left px-6 py-4 font-semibold ${darkMode ? 'text-slate-300' : 'text-slate-700'}`}>Processing Time</th>
+                  <th className={`text-left px-6 py-4 font-semibold ${darkMode ? 'text-slate-300' : 'text-slate-700'}`}>How It's Read</th>
+                  <th className={`text-left px-6 py-4 font-semibold ${darkMode ? 'text-slate-300' : 'text-slate-700'}`}>What to Review</th>
                 </tr>
               </thead>
               <tbody>
-                {accuracyData.map((row, idx) => (
+                {accuracyData.map((row) => (
                   <tr key={row.type} className={`border-t transition-colors duration-150 ${
                     darkMode ? 'border-white/5 hover:bg-white/3' : 'border-slate-100 hover:bg-slate-50/80'
                   }`}>
                     <td className={`px-6 py-4 font-medium ${darkMode ? 'text-slate-300' : 'text-slate-700'}`}>{row.type}</td>
-                    <td className={`px-6 py-4 font-bold ${row.pct >= 97 ? 'text-green-500' : row.pct >= 93 ? 'text-amber-500' : 'text-orange-500'}`}>
-                      {row.accuracy}
+                    <td className="px-6 py-4">
+                      <span className={`inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold ${
+                        row.accent === 'green'
+                          ? (darkMode ? 'bg-green-500/10 text-green-400' : 'bg-green-50 text-green-700')
+                          : row.accent === 'amber'
+                            ? (darkMode ? 'bg-amber-500/10 text-amber-400' : 'bg-amber-50 text-amber-700')
+                            : (darkMode ? 'bg-blue-500/10 text-blue-400' : 'bg-blue-50 text-blue-700')
+                      }`}>{row.handling}</span>
                     </td>
-                    <td className="px-6 py-4 w-48">
-                      <div className={`h-2 rounded-full overflow-hidden ${darkMode ? 'bg-slate-700' : 'bg-slate-100'}`}>
-                        <div
-                          className={`h-full rounded-full transition-all duration-1000 delay-${idx * 100} ${
-                            row.pct >= 97 ? 'bg-gradient-to-r from-green-500 to-emerald-400' :
-                            row.pct >= 93 ? 'bg-gradient-to-r from-amber-500 to-yellow-400' :
-                            'bg-gradient-to-r from-orange-500 to-amber-400'
-                          }`}
-                          style={{ width: `${row.pct}%` }}
-                        />
-                      </div>
-                    </td>
-                    <td className={`px-6 py-4 text-xs ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>{row.time}</td>
+                    <td className={`px-6 py-4 text-xs ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>{row.review}</td>
                   </tr>
                 ))}
               </tbody>
@@ -203,7 +193,7 @@ export default function Accuracy({ darkMode }: AccuracyProps) {
           </div>
         </div>
 
-        {/* Accuracy guarantee */}
+        {/* Review note */}
         <div className={`reveal rounded-3xl overflow-hidden relative ${
           darkMode ? 'bg-gradient-to-br from-blue-950/60 to-slate-900 border border-blue-700/30' : 'bg-gradient-to-br from-blue-50 to-white border border-blue-200'
         }`}>
@@ -212,14 +202,12 @@ export default function Accuracy({ darkMode }: AccuracyProps) {
             <div className="text-5xl flex-shrink-0">🛡️</div>
             <div>
               <h3 className={`text-xl font-bold mb-2 ${darkMode ? 'text-white' : 'text-slate-900'}`}>
-                Accuracy Guarantee
+                Human Review Before Sending
               </h3>
               <p className={`text-base leading-relaxed ${darkMode ? 'text-slate-300' : 'text-slate-700'}`}>
-                If RFQ AutoPilot's PDF extraction accuracy falls below <strong>95%</strong> on your documents within the first 30 days,
-                our team will personally optimize the AI for your specific document types — <strong>free of charge</strong>.
-                Our intelligent document processing engine is built on research-grade OCR comparable to{' '}
-                <a href="https://www.ibm.com/products/datacap" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:underline font-medium">IBM Datacap</a>,
-                purpose-tuned for <a href="https://rfqautopilot.com/rfq-software-for-manufacturers" className="text-blue-500 hover:underline font-medium">manufacturing</a> and procurement RFQ workflows.
+                Every extraction is presented for review before it is used in a quote, and low-confidence fields are flagged so your team can verify them.
+                The extraction engine is purpose-tuned for{' '}
+                <a href="https://rfqautopilot.com/rfq-software-for-manufacturers" className="text-blue-500 hover:underline font-medium">manufacturing</a> and procurement RFQ workflows.
               </p>
             </div>
           </div>

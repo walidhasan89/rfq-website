@@ -28,7 +28,7 @@ const FAQS = [
   },
   {
     q: 'How does the system handle RFQs that need manager approval before sending?',
-    a: "RFQ AutoPilot includes a built-in approval workflow. You set thresholds such as quote value above $50,000, discount exceeding 15%, or new customer first order. When a generated quote hits any threshold, it routes to the designated approver via email notification. The approver reviews, approves, or adjusts the quote — then it returns to the sender for final delivery. The entire approval process stays within email.",
+    a: "RFQ AutoPilot includes a built-in approval workflow. You set your own thresholds — for example, quote value above a chosen limit, discounts above a set percentage, or first orders from new customers. When a generated quote hits any threshold, it routes to the designated approver by email. The approver reviews, approves, or adjusts the quote, and it then returns to the sender for final delivery. The entire approval process stays within email.",
   },
   {
     q: 'Can I track which quotation emails have been opened or responded to?',

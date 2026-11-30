@@ -174,9 +174,8 @@ export default function Hero({ dark }: HeroProps) {
           }`}>
             <span className="text-2xl">📊</span>
             <p className={`text-sm sm:text-base font-semibold ${dark ? 'text-slate-200' : 'text-slate-800'}`}>
-              Distributors using RFQ AutoPilot respond to quotes{' '}
-              <span className="gradient-text font-extrabold">11x faster</span> and process{' '}
-              <span className="gradient-text font-extrabold">5x more RFQs per day</span> without adding staff.
+              RFQ AutoPilot watches Gmail and Outlook for incoming RFQs, extracts the line items, and prepares{' '}
+              <span className="gradient-text font-extrabold">quotation drafts your team reviews</span> before anything is sent.
             </p>
           </div>
         </div>
@@ -234,10 +233,10 @@ export default function Hero({ dark }: HeroProps) {
                   </div>
                   <div className="space-y-2">
                     {[
-                      { status: '✅', text: '87 line items extracted', sub: 'PDF processed in 18 sec' },
-                      { status: '✅', text: '79 items matched to catalog', sub: '91% auto-match rate' },
-                      { status: '✅', text: 'Tier pricing applied', sub: 'Customer: Platinum — 22% off' },
-                      { status: '⚡', text: 'Quote draft ready', sub: '4 min 12 sec total' },
+                      { status: '✅', text: '87 line items extracted', sub: 'PDF processed automatically' },
+                      { status: '✅', text: 'Items matched to catalog', sub: 'Unmatched items flagged' },
+                      { status: '✅', text: 'Tier pricing applied', sub: 'Your customer rules' },
+                      { status: '⚡', text: 'Quote draft ready', sub: 'Awaiting your review' },
                     ].map(item => (
                       <div key={item.text} className="flex items-start gap-2">
                         <span className="text-sm">{item.status}</span>
@@ -250,7 +249,7 @@ export default function Hero({ dark }: HeroProps) {
                   </div>
                   <div className={`mt-4 flex items-center gap-2 text-xs font-bold ${dark ? 'text-green-400' : 'text-green-700'}`}>
                     <span className="flex h-2 w-2 rounded-full bg-green-500 animate-pulse" />
-                    Quote ready to send — 42 min saved
+                    Quote draft ready for review
                   </div>
                 </div>
               </div>
@@ -260,12 +259,12 @@ export default function Hero({ dark }: HeroProps) {
           <div className={`absolute -top-4 -right-4 hidden lg:flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold shadow-xl animate-float ${
             dark ? 'bg-green-500 text-white' : 'bg-green-500 text-white'
           }`}>
-            ⚡ 11x Faster Quotes
+            ⚡ RFQ Detected Automatically
           </div>
           <div className={`absolute -bottom-4 -left-4 hidden lg:flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold shadow-xl animate-float ${
             dark ? 'bg-blue-600 text-white' : 'bg-blue-600 text-white'
           }`} style={{ animationDelay: '1.5s' }}>
-            🏆 31% Higher Win Rate
+            🧾 Draft Ready for Review
           </div>
         </div>
 
@@ -277,7 +276,7 @@ export default function Hero({ dark }: HeroProps) {
           <p className={`text-sm sm:text-base leading-relaxed text-center ${dark ? 'text-slate-400' : 'text-slate-500'}`}>
             Distribution is a speed game. The first distributor to return a professional, accurate quote wins the order.{' '}
             <a href="https://www.mckinsey.com/industries/advanced-electronics/our-insights/distribution-sales-productivity" target="_blank" rel="noopener noreferrer" className={`underline underline-offset-2 transition-colors ${dark ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>Research shows</a>{' '}
-            that suppliers spend 31% of their time on inefficient manual processes — reading emails, looking up product codes, checking inventory, and typing quotation replies one painful line item at a time.{' '}
+            that suppliers spend significant time on inefficient manual processes — reading emails, looking up product codes, checking inventory, and typing quotation replies one painful line item at a time.{' '}
             <a href="/rfq-automation-software" className={`font-medium underline underline-offset-2 transition-colors ${dark ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>RFQ AutoPilot</a>{' '}
             eliminates that overhead so you quote faster, win more, and scale without adding staff.
           </p>

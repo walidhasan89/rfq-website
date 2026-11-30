@@ -1,6 +1,7 @@
 ---
 title: "Strategic Sourcing for Small Businesses: Moving Beyond Operational Purchasing"
-description: "Learn how strategic sourcing helps small businesses reduce procurement costs, strengthen supplier relationships, and build a more efficient, long-term purchasing strategy."
+metaTitle: "Strategic Sourcing for Small Businesses | RFQ AutoPilot"
+description: "Learn how strategic sourcing helps small businesses reduce procurement costs, strengthen supplier relationships, and build a long-term purchasing strategy."
 pubDate: 2026-09-04
 author: "Walid Hasan"
 category: "RFQ Automation"
@@ -676,9 +677,9 @@ This supports a more strategic approach by giving skilled employees more time fo
 <!-- AUTO BLOG LINKS START -->
 ## Helpful RFQ and Procurement Resources
 
-- [RFQ automation software](https://rfqautopilot.com/rfq-automation-software/)
-- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool/)
-- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers/)
+- [RFQ automation software](https://rfqautopilot.com/rfq-automation-software)
+- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool)
+- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers)
 
 <!-- AUTO BLOG LINKS END -->
 

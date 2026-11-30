@@ -155,7 +155,7 @@ export default function Features({ darkMode }: FeaturesProps) {
           </h2>
           <p className={`text-lg leading-relaxed ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
             Your quotation emails represent your company. Our{' '}
-            <a href="https://rfqautopilot.com/ai-rfq-generator" className={`underline underline-offset-2 font-medium ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-800'}`}>
+            <a href="https://rfqautopilot.com/ai-rfq-processing-tool" className={`underline underline-offset-2 font-medium ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-800'}`}>
               AI RFQ generator
             </a>{' '}
             and{' '}

@@ -12,10 +12,10 @@ const useCases = [
     benefits: [
       'Auto-labels every RFQ the moment it arrives',
       'Start quoting within minutes, not hours',
-      'AI-generated replies let you respond 5x faster',
+      'AI-generated replies ready for your review',
       'Follow-up reminders ensure no quote goes unanswered',
     ],
-    result: 'More quotes sent, faster responses, higher close rates — without working longer hours.',
+    result: 'More quotes handled without working longer hours.',
   },
   {
     icon: <Globe2 size={22} />,

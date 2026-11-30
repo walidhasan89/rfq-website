@@ -1,6 +1,7 @@
 ---
 title: "Procurement Burnout: The Hidden Costs of Manual Data Entry and Spreadsheets"
-description: "Learn how repetitive manual data entry, spreadsheets, and RFQ processing contribute to procurement burnout, lower productivity, and slower quotation turnaround."
+metaTitle: "Procurement Burnout and Manual Data Entry | RFQ AutoPilot"
+description: "Discover the hidden costs of manual data entry and spreadsheets in procurement, and how a structured intake process reduces buyer and seller burnout."
 pubDate: 2026-08-08
 author: "Walid Hasan"
 category: "RFQ Automation"
@@ -526,9 +527,9 @@ The goal is simple:
 <!-- AUTO BLOG LINKS START -->
 ## Helpful RFQ and Procurement Resources
 
-- [RFQ automation software](https://rfqautopilot.com/rfq-automation-software/)
-- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool/)
-- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers/)
+- [RFQ automation software](https://rfqautopilot.com/rfq-automation-software)
+- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool)
+- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers)
 
 <!-- AUTO BLOG LINKS END -->
 

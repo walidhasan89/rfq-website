@@ -18,9 +18,9 @@ const steps = [
     num: '02',
     icon: '🗂️',
     title: 'AI Learns Your Catalog',
-    description: 'Import your product list or connect your ERP system. The AI maps customer terminology to your SKUs and learns your unique pricing structure within hours.',
+    description: 'Import your product list from a CSV or Excel file. The AI maps customer terminology to your SKUs and applies your pricing structure.',
     color: '#8b5cf6',
-    detail: 'Integrates with SAP, Oracle, NetSuite & more',
+    detail: 'Works with standard CSV and Excel catalog exports',
   },
   {
     num: '03',
@@ -87,10 +87,10 @@ export default function HowItWorks({ darkMode }: Props) {
         {/* Platform logos row */}
         <div className={`mt-16 text-center`}>
           <p className={`text-sm font-medium mb-5 ${darkMode ? 'text-slate-500' : 'text-slate-400'}`}>
-            Works seamlessly with your existing tools
+            Works where your RFQs arrive
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
-            {['Gmail', 'Outlook', 'Salesforce', 'HubSpot', 'SAP', 'NetSuite'].map((tool) => (
+            {['Gmail', 'Outlook', 'Office 365', 'IMAP', 'CSV', 'Excel'].map((tool) => (
               <div
                 key={tool}
                 className={`px-5 py-2.5 rounded-xl text-sm font-semibold border transition-all duration-200
@@ -243,7 +243,7 @@ function InstallCTA({ darkMode }: { darkMode: boolean }) {
           </span>
           <span className="flex items-center gap-1.5">
             <span className="text-blue-500 font-bold">✓</span>
-            <span className={darkMode ? 'text-slate-400' : 'text-slate-600'}>60-day money-back guarantee</span>
+            <span className={darkMode ? 'text-slate-400' : 'text-slate-600'}>Human review before sending</span>
           </span>
         </div>
       </div>

@@ -12,10 +12,10 @@ const stats = [
 ];
 
 const checks = [
-  { text: 'Extract RFQ details from Gmail, Outlook, PDFs, and web pages', href: '/rfq-email-automation' },
+  { text: 'Extract RFQ details from Gmail, Outlook, PDFs, and web pages', href: '/rfq-email-management-tool' },
   { text: 'Build accurate quotes with editable line items and totals', href: '/quotation-builder' },
   { text: 'Apply your logo, brand color, notes, and terms', href: '/quotation-builder' },
-  { text: 'Export branded PDF, Excel, and CSV files', href: '/rfq-response-software' },
+  { text: 'Export branded PDF, Excel, and CSV files', href: '/rfq-automation-software' },
 ];
 
 export default function Hero() {

@@ -1,6 +1,7 @@
 ---
 title: "How to Build a Simple Quote Management Process for a Small Team"
-description: "Learn how to create a simple quote management process that helps small teams organize RFQs, standardize quotations, improve follow-ups, and close more business."
+metaTitle: "Simple Quote Management for Small Teams | RFQ AutoPilot"
+description: "Learn how small sales teams can build a simple quote management process that keeps RFQ responses, follow-ups, and revisions consistently on track."
 pubDate: 2026-08-26
 author: "Walid Hasan"
 category: "RFQ Automation"
@@ -694,9 +695,9 @@ The result is:
 <!-- AUTO BLOG LINKS START -->
 ## Helpful RFQ and Procurement Resources
 
-- [RFQ automation software](https://rfqautopilot.com/rfq-automation-software/)
-- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool/)
-- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers/)
+- [RFQ automation software](https://rfqautopilot.com/rfq-automation-software)
+- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool)
+- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers)
 
 <!-- AUTO BLOG LINKS END -->
 

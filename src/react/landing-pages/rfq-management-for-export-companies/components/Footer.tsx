@@ -82,7 +82,7 @@ const Footer: React.FC<FooterProps> = ({ darkMode }) => {
               </span>
             </a>
             <p className={`text-sm leading-relaxed mb-5 ${darkMode ? 'text-gray-400' : 'text-gray-500'}`}>
-              AI-powered RFQ management for export companies. Respond to global buyers faster in 40+ languages with multi-currency pricing.
+              AI-powered RFQ management for export companies. Respond to global buyers with multi-language extraction and multi-currency pricing.
             </p>
             <a
               href="https://chromewebstore.google.com/detail/rfq-autopilot/akeilceddenpdgocpcmoiemfhpaofebl"

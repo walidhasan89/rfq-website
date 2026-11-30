@@ -6,24 +6,24 @@ interface BeforeAfterProps {
 }
 
 const BEFORE_STEPS = [
-  { time: '0:00', activity: 'RFQ email arrives in inbox' },
-  { time: '0:00–2:00', activity: 'Read and understand the request' },
-  { time: '2:00–8:00', activity: 'Open attachment, identify line items' },
-  { time: '8:00–15:00', activity: 'Switch to ERP/spreadsheet, look up each product' },
-  { time: '15:00–25:00', activity: 'Check pricing, calculate discounts, compute totals' },
-  { time: '25:00–35:00', activity: 'Open email, type quotation reply manually' },
-  { time: '35:00–42:00', activity: 'Format table, add terms, proofread' },
-  { time: '42:00–45:00', activity: 'Attach documents, double-check numbers' },
-  { time: '45:00–47:00', activity: 'Send and log in CRM' },
+  { time: 'Step 1', activity: 'RFQ email arrives in inbox' },
+  { time: 'Step 2', activity: 'Read and understand the request' },
+  { time: 'Step 3', activity: 'Open attachment, identify line items' },
+  { time: 'Step 4', activity: 'Switch to ERP/spreadsheet, look up each product' },
+  { time: 'Step 5', activity: 'Check pricing, calculate discounts, compute totals' },
+  { time: 'Step 6', activity: 'Open email, type quotation reply manually' },
+  { time: 'Step 7', activity: 'Format table, add terms, proofread' },
+  { time: 'Step 8', activity: 'Attach documents, double-check numbers' },
+  { time: 'Step 9', activity: 'Send and log in CRM' },
 ];
 
 const AFTER_STEPS = [
-  { time: '0:00', activity: 'RFQ email arrives in inbox' },
-  { time: '0:01', activity: 'AI detects RFQ and begins extraction' },
-  { time: '0:30', activity: 'All data extracted, products matched, pricing applied' },
-  { time: '1:00', activity: 'Professional quotation email drafted in your inbox' },
-  { time: '1:00–3:00', activity: 'You review the quote, make any adjustments' },
-  { time: '3:00–4:00', activity: 'Click send — quote delivered' },
+  { time: 'Step 1', activity: 'RFQ email arrives in inbox' },
+  { time: 'Step 2', activity: 'AI detects the RFQ and begins extraction' },
+  { time: 'Step 3', activity: 'Data extracted, products matched, pricing applied' },
+  { time: 'Step 4', activity: 'Quotation email drafted in your inbox' },
+  { time: 'Step 5', activity: 'You review the quote and adjust anything needed' },
+  { time: 'Step 6', activity: 'Click send — delivered from your own address' },
 ];
 
 const BEFORE_PAINS = [
@@ -31,7 +31,7 @@ const BEFORE_PAINS = [
   'Copy-paste errors between systems',
   'Inconsistent formatting across team members',
   'Forgotten terms or missing line items',
-  'Customer waiting 2-4 hours (or longer) for response',
+  'Customer left waiting for a reply',
   'Repetitive work draining sales team energy',
 ];
 
@@ -40,19 +40,19 @@ const AFTER_BENEFITS = [
   'Zero context switching',
   'Consistent, professional formatting every time',
   'All terms and conditions included automatically',
-  'Customer receives quote in minutes',
+  'Customer gets a faster reply',
   'Sales team focuses on relationships, not data entry',
 ];
 
 const COMPARISON_ROWS = [
-  { factor: 'Time per quote', before: '47 minutes', after: '4 minutes' },
-  { factor: 'Quotes per day (per person)', before: '8-10', after: '60-80' },
-  { factor: 'Error rate', before: '8-12%', after: '<1.5%' },
-  { factor: 'Formatting consistency', before: 'Varies by person', after: '100% consistent' },
-  { factor: 'Terms included', before: 'Sometimes forgotten', after: 'Always included' },
-  { factor: 'Customer wait time', before: '2-8 hours', after: '5-15 minutes' },
-  { factor: 'After-hours capability', before: 'None', after: 'AI drafts ready for morning review' },
-  { factor: 'Team satisfaction', before: 'Low (repetitive work)', after: 'High (strategic work)' },
+  { factor: 'RFQ detection', before: 'Manual inbox scanning', after: 'Flagged automatically' },
+  { factor: 'Data entry', before: 'Typed by hand', after: 'Extracted from attachments' },
+  { factor: 'Product matching', before: 'Manual catalog lookup', after: 'Matched to your catalog' },
+  { factor: 'Pricing', before: 'Looked up per customer', after: 'Your pricing rules applied' },
+  { factor: 'Formatting', before: 'Varies by person', after: 'Consistent templates' },
+  { factor: 'Terms included', before: 'Sometimes forgotten', after: 'Included in the template' },
+  { factor: 'Final check', before: 'Manual proofreading', after: 'Human review before sending' },
+  { factor: 'After-hours capability', before: 'None', after: 'Drafts ready for morning review' },
 ];
 
 export default function BeforeAfter({ darkMode }: BeforeAfterProps) {
@@ -100,7 +100,7 @@ export default function BeforeAfter({ darkMode }: BeforeAfterProps) {
             <span className="gradient-text">One-Click Quotation Reply</span>
           </h2>
           <p className={`text-lg leading-relaxed ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
-            Experience the transformation from painful manual quoting to effortless automated quotation emails.
+            See what changes when quotation emails are drafted for you instead of typed by hand.
           </p>
         </div>
 
@@ -121,7 +121,7 @@ export default function BeforeAfter({ darkMode }: BeforeAfterProps) {
                   BEFORE
                 </span>
                 <h3 className={`text-xl font-bold ${darkMode ? 'text-white' : 'text-slate-900'}`}>
-                  The Old Way — 47 Minutes Per Quote
+                  The Old Way — Manual, Step by Step
                 </h3>
               </div>
             </div>
@@ -181,7 +181,7 @@ export default function BeforeAfter({ darkMode }: BeforeAfterProps) {
                   AFTER
                 </span>
                 <h3 className={`text-xl font-bold ${darkMode ? 'text-white' : 'text-slate-900'}`}>
-                  The New Way — 4 Minutes Per Quote
+                  The New Way — Inbox-Native, Step by Step
                 </h3>
               </div>
             </div>

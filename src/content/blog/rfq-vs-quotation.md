@@ -1,6 +1,7 @@
 ---
 title: "RFQ vs Quotation: The Supplier Workflow Explained"
-description: "Understand the difference between a buyer RFQ and a supplier quotation, including the information each document should contain."
+metaTitle: "RFQ vs Quotation: The Supplier Workflow | RFQ AutoPilot"
+description: "Understand the difference between an RFQ and a quotation, and how the supplier-side workflow turns a buyer request into a clear priced response."
 pubDate: 2026-07-10
 updatedDate: 2026-07-12
 category: "RFQ Basics"

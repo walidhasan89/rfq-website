@@ -1,6 +1,7 @@
 ---
 title: "How RFQ Automation Transforms Daily Workflows in Construction and Manufacturing"
-description: "Discover how RFQ automation helps construction and manufacturing teams process RFQs faster, reduce manual data entry, improve quotation accuracy, and streamline daily workflows."
+metaTitle: "RFQ Automation in Construction and Manufacturing"
+description: "Discover how RFQ automation helps construction and manufacturing teams process RFQs faster, cut manual data entry, and improve quotation accuracy."
 pubDate: 2026-09-25
 author: "Walid Hasan"
 category: "RFQ Automation"
@@ -22,7 +23,7 @@ This process may work for a few simple requests.
 
 It becomes difficult when the business handles dozens of RFQs, large bills of materials, revised drawings, changing quantities, and urgent submission deadlines.
 
-[RFQ automation](https://rfqautopilot.com/rfq-automation-software/) transforms the workflow by reducing repetitive administration between the incoming request and the final quotation.
+[RFQ automation](https://rfqautopilot.com/rfq-automation-software) transforms the workflow by reducing repetitive administration between the incoming request and the final quotation.
 
 It helps employees organize RFQ information, create structured line items, reuse company details, generate professional documents, and prepare responses faster.
 
@@ -251,7 +252,7 @@ The sales representative can spend more time on product alternatives, availabili
 
 ## How RFQ Automation Helps Manufacturing Sales Teams
 
-[Manufacturing RFQs](https://rfqautopilot.com/rfq-software-for-manufacturers/) often require technical and commercial coordination.
+[Manufacturing RFQs](https://rfqautopilot.com/rfq-software-for-manufacturers) often require technical and commercial coordination.
 
 A sales representative may need support from:
 
@@ -720,7 +721,7 @@ Employees remain responsible for:
 <!-- AUTO BLOG LINKS START -->
 ## Helpful RFQ and Procurement Resources
 
-- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool/)
+- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool)
 
 <!-- AUTO BLOG LINKS END -->
 

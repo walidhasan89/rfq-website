@@ -12,6 +12,8 @@ interface Props {
   description?: string;
   canonical?: string;
   image?: string;
+  type?: 'website' | 'article';
+  publishedTime?: string;
   noindex?: boolean;
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
   hideFooter?: boolean;
@@ -22,6 +24,8 @@ const {
   description = 'RFQ AutoPilot helps businesses automate RFQ workflows, organize quotation requests, and manage supplier responses more efficiently.',
   canonical = '/',
   image = '/og-rfq-autopilot.png',
+  type = 'website',
+  publishedTime,
   noindex = false,
   jsonLd,
   hideFooter = false,
@@ -50,12 +54,13 @@ const schemas = Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd] : [];
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={type} />
     <meta property="og:site_name" content={site.name} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
     <meta property="og:image" content={imageUrl} />
+    {publishedTime && <meta property="article:published_time" content={publishedTime} />}
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />

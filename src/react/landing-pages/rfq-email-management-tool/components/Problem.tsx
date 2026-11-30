@@ -12,7 +12,7 @@ const problems = [
   {
     icon: '🔤',
     title: 'No Standardized Identification',
-    desc: 'Buyers write "Pricing Request," "Tender Invitation," "Can you quote on this?" Basic filters miss 40%+ of genuine RFQs — every missed email is a missed deal.',
+    desc: 'Buyers write "Pricing Request," "Tender Invitation," "Can you quote on this?" Basic keyword filters miss genuine RFQs that never match a keyword — every missed email is a missed deal.',
   },
   {
     icon: '📎',
@@ -27,7 +27,7 @@ const problems = [
   {
     icon: '⏱️',
     title: 'Slow Responses Kill Win Rates',
-    desc: 'Harvard Business Review: companies responding within 1 hour are 7x more likely to qualify the lead. In RFQ-driven industries, the first accurate quote wins 60% of the time.',
+    desc: 'Research on lead response consistently shows that responding sooner dramatically improves win rates — and a manual RFQ process is the slowest link in that chain.',
   },
 ];
 

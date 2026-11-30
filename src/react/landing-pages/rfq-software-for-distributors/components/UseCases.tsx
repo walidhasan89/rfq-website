@@ -2,12 +2,14 @@ import { useEffect, useRef } from 'react';
 
 interface Props { dark: boolean; }
 
+// Capability table. Replaces per-format accuracy percentages and automated-time
+// claims that could not be substantiated.
 const EXTRACTION_TABLE = [
-  { complexity: 'Quick quote', items: '1–5 items', manual: '10–15 min', auto: '30 sec', accuracy: '99.2%', accent: 'green' },
-  { complexity: 'Standard RFQ', items: '6–25 items', manual: '25–45 min', auto: '45–90 sec', accuracy: '98.9%', accent: 'blue' },
-  { complexity: 'Large RFQ', items: '26–100 items', manual: '1–2 hours', auto: '2–3 min', accuracy: '98.4%', accent: 'blue' },
-  { complexity: 'Project BOM', items: '101–300 items', manual: '3–5 hours', auto: '5–8 min', accuracy: '97.8%', accent: 'indigo' },
-  { complexity: 'Enterprise RFQ', items: '300–500+ items', manual: 'Full day', auto: '10–15 min', accuracy: '97.1%', accent: 'purple' },
+  { complexity: 'Quick quote', items: '1–5 items', manual: '10–15 min', auto: 'Flagged & extracted', accuracy: 'Reviewed', accent: 'green' },
+  { complexity: 'Standard RFQ', items: '6–25 items', manual: '25–45 min', auto: 'Extracted & matched', accuracy: 'Reviewed', accent: 'blue' },
+  { complexity: 'Large RFQ', items: '26–100 items', manual: '1–2 hours', auto: 'Structured preview', accuracy: 'Reviewed', accent: 'blue' },
+  { complexity: 'Project BOM', items: '101–300 items', manual: '3–5 hours', auto: 'Multi-level BOM parsed', accuracy: 'Reviewed', accent: 'indigo' },
+  { complexity: 'Enterprise RFQ', items: '300–500+ items', manual: 'Full day', auto: 'Low-confidence fields flagged', accuracy: 'Reviewed', accent: 'purple' },
 ];
 
 const EXTRACTED_FIELDS = [
@@ -81,7 +83,7 @@ export default function UseCases({ dark }: Props) {
           </div>
           <h2 className={`reveal delay-100 text-3xl sm:text-4xl lg:text-5xl font-extrabold mb-4 ${dark ? 'text-white' : 'text-slate-900'}`}>
             Handle 10, 100, or 500 Line Items —{' '}
-            <span className="gradient-text">Extracted in Seconds</span>
+            <span className="gradient-text">Without Manual Data Entry</span>
           </h2>
           <p className={`reveal delay-200 text-lg max-w-2xl mx-auto ${dark ? 'text-slate-400' : 'text-slate-600'}`}>
             Multi-line item RFQs are the daily reality for distributors. RFQ AutoPilot's{' '}
@@ -99,7 +101,7 @@ export default function UseCases({ dark }: Props) {
             <table className="w-full styled-table">
               <thead className={dark ? 'bg-slate-800' : 'bg-slate-50'}>
                 <tr>
-                  {['RFQ Complexity', 'Line Items', 'Manual Time', 'RFQ AutoPilot', 'Accuracy'].map(h => (
+                  {['RFQ Complexity', 'Line Items', 'Manual Time', 'With RFQ AutoPilot', 'Review'].map(h => (
                     <th key={h} className={`${dark ? 'text-slate-400' : 'text-slate-500'}`}>{h}</th>
                   ))}
                 </tr>
@@ -187,8 +189,8 @@ export default function UseCases({ dark }: Props) {
           <div className={`px-6 py-4 border-b flex items-center gap-3 ${dark ? 'border-blue-500/20' : 'border-blue-200'}`}>
             <span className="text-2xl">🏭</span>
             <div>
-              <p className={`font-bold ${dark ? 'text-white' : 'text-slate-900'}`}>Real Distributor Example</p>
-              <p className={`text-sm ${dark ? 'text-slate-400' : 'text-slate-500'}`}>87-Line Item Electrical Supply RFQ — Processed in 6 Minutes</p>
+              <p className={`font-bold ${dark ? 'text-white' : 'text-slate-900'}`}>Multi-Line Item Electrical Supply RFQ — Workflow Example</p>
+              <p className={`text-sm ${dark ? 'text-slate-400' : 'text-slate-500'}`}>How each approach handles the same RFQ</p>
             </div>
           </div>
           <div className="p-6 grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -196,10 +198,10 @@ export default function UseCases({ dark }: Props) {
               <p className={`text-sm font-bold mb-3 ${dark ? 'text-red-400' : 'text-red-600'}`}>❌ Manual Approach</p>
               <div className="space-y-1.5">
                 {[
-                  '15 min reading the PDF',
-                  '2 min per item × 87 items = ~3 hours ERP lookup',
-                  '45 min building the quotation email',
-                  <span key="total" className="font-bold">Total: ~4 hours per RFQ</span>,
+                  'Reading the PDF to identify line items',
+                  'ERP lookup for each item, one at a time',
+                  'Building the quotation email by hand',
+                  <span key="total" className="font-bold">Total: hours of hands-on data entry</span>,
                 ].map((item, i) => (
                   <div key={i} className={`flex items-center gap-2 text-sm ${dark ? 'text-slate-300' : 'text-slate-600'}`}>
                     <span className="text-red-500">→</span> {item}
@@ -211,13 +213,12 @@ export default function UseCases({ dark }: Props) {
               <p className={`text-sm font-bold mb-3 ${dark ? 'text-green-400' : 'text-green-600'}`}>✅ RFQ AutoPilot</p>
               <div className="space-y-1.5">
                 {[
-                  'PDF processed in 18 seconds',
-                  '87 line items extracted with descriptions',
-                  '79 items matched to catalog (91% auto-match)',
-                  '8 items flagged for review',
-                  'Pricing applied using contractor\'s volume tier',
-                  'Rep resolves 8 flagged items in 4 minutes',
-                  <span key="total" className="font-bold text-green-500">Total: 6 minutes — 3 hr 54 min saved</span>,
+                  'PDF processed and line items extracted',
+                  'Items matched to the catalog automatically',
+                  'Unmatched items flagged for review',
+                  'Your pricing rules applied to matched items',
+                  'Reviewed and sent from your inbox',
+                  <span key="total" className="font-bold text-green-500">Total: a review pass instead of manual entry</span>,
                 ].map((item, i) => (
                   <div key={i} className={`flex items-center gap-2 text-sm ${dark ? 'text-slate-300' : 'text-slate-600'}`}>
                     <span className="text-green-500">→</span> {item}

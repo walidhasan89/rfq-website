@@ -3,22 +3,23 @@ import { useReveal } from '../hooks/useReveal';
 
 interface Props { darkMode: boolean }
 
+// Process comparison. Replaces performance metrics that could not be substantiated.
 const metrics = [
-  { metric: 'Average RFQ Processing Time', manual: '25-45 minutes', ai: '2-3 minutes', better: true },
-  { metric: 'Data Entry Errors', manual: '8-12% error rate', ai: '<1.3% error rate', better: true },
-  { metric: 'Daily RFQ Capacity (per person)', manual: '10-15 RFQs', ai: '80-120 RFQs', better: true },
-  { metric: 'Multi-page PDF Processing', manual: '15-30 min/document', ai: '45-90 seconds', better: true },
-  { metric: 'After-hours Processing', manual: 'Not available', ai: '24/7 automated', better: true },
-  { metric: 'Data Validation Checks', manual: 'Manual, inconsistent', ai: 'Automated, every field', better: true },
-  { metric: 'Response Time (simple RFQs)', manual: '2-4 hours', ai: '5-10 minutes', better: true },
-  { metric: 'Staff Training Time', manual: '2-3 weeks', ai: '1 day', better: true },
+  { metric: 'RFQ handling', manual: 'Manual inbox scanning', ai: 'Detected automatically', better: true },
+  { metric: 'Data entry', manual: 'Typed by hand', ai: 'Extracted from attachments', better: true },
+  { metric: 'Line item matching', manual: 'Manual catalog lookup', ai: 'Matched to your catalog', better: true },
+  { metric: 'Attachment formats', manual: 'Opened and read one by one', ai: 'PDF, Excel, Word & scans', better: true },
+  { metric: 'After-hours processing', manual: 'Not available', ai: 'Drafts ready for morning review', better: true },
+  { metric: 'Validation checks', manual: 'Manual and inconsistent', ai: 'Low-confidence fields flagged', better: true },
+  { metric: 'Quotation drafting', manual: 'Written from scratch', ai: 'Draft prepared for review', better: true },
+  { metric: 'Team onboarding', manual: 'Process training required', ai: 'Works inside your inbox', better: true },
 ];
 
 const stats = [
-  { icon: '⚡', value: '12x', label: 'Faster RFQ processing on average' },
-  { icon: '🎯', value: '98.7%', label: 'Extraction accuracy across all formats' },
-  { icon: '📈', value: '5.5x', label: 'More quotes per sales rep per day' },
-  { icon: '💰', value: '34%', label: 'Higher win rate from faster responses' },
+  { icon: '⚡', value: 'Auto', label: 'RFQ detection in your inbox' },
+  { icon: '🎯', value: 'Multi-format', label: 'Extraction from emails & attachments' },
+  { icon: '📈', value: 'Structured', label: 'Line items ready for review' },
+  { icon: '🧾', value: 'Reviewed', label: 'Human sign-off before sending' },
 ];
 
 export default function ComparisonSection({ darkMode }: Props) {
@@ -143,12 +144,12 @@ function TestimonialCallout({ darkMode }: { darkMode: boolean }) {
         <div className="absolute top-0 right-0 w-64 h-64 opacity-10">
           <div className="text-9xl select-none">💡</div>
         </div>
-        <p className="text-sm font-semibold text-blue-500 mb-3">💡 Real Customer Results</p>
+        <p className="text-sm font-semibold text-blue-500 mb-3">💡 How the Workflow Fits Together</p>
         <blockquote className={`text-xl lg:text-2xl font-semibold leading-snug mb-4 max-w-3xl ${darkMode ? 'text-white' : 'text-slate-900'}`}>
-          "We reduced quote turnaround time by 87% and increased our quote volume by 340% without adding headcount."
+          "RFQ emails are detected on arrival, line items are extracted and matched against your catalog, and a quotation draft is prepared for your team to review and send."
         </blockquote>
         <p className={`text-sm font-medium ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
-          — Operations Manager, Industrial Distributor
+          — Workflow example: AI RFQ processing in practice
         </p>
       </div>
     </div>

@@ -1,6 +1,7 @@
 ---
 title: "How Autonomous AI Agents Are Reshaping Procurement and Supply Chain Operations"
-description: "Discover how autonomous AI agents are transforming procurement and supply chain operations by automating decisions, streamlining workflows, and improving sourcing efficiency."
+metaTitle: "Autonomous AI Agents in Procurement and Supply Chain"
+description: "Discover how autonomous AI agents are transforming procurement and supply chain operations by automating decisions and streamlining sourcing workflows."
 pubDate: 2026-09-16
 author: "Walid Hasan"
 category: "RFQ Automation"
@@ -600,9 +601,9 @@ This is a practical model for adopting AI responsibly:
 <!-- AUTO BLOG LINKS START -->
 ## Helpful RFQ and Procurement Resources
 
-- [RFQ automation software](https://rfqautopilot.com/rfq-automation-software/)
-- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool/)
-- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers/)
+- [RFQ automation software](https://rfqautopilot.com/rfq-automation-software)
+- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool)
+- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers)
 
 <!-- AUTO BLOG LINKS END -->
 

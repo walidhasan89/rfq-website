@@ -106,7 +106,7 @@ export default function Pricing({ darkMode }: Props) {
           </h2>
           <p className={`fade-up stagger-2 text-base leading-relaxed mb-8 ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
             All paid plans include a 14-day free trial. No credit card required to start. Ideal for{' '}
-            <a href="https://rfqautopilot.com/rfq-software-small-business" className="text-blue-500 hover:text-blue-600 underline decoration-blue-400/40 transition-colors">
+            <a href="https://rfqautopilot.com/rfq-automation-software" className="text-blue-500 hover:text-blue-600 underline decoration-blue-400/40 transition-colors">
               small businesses
             </a>
             {' '}and{' '}
@@ -251,7 +251,7 @@ export default function Pricing({ darkMode }: Props) {
             >
               Contact us for enterprise pricing →
             </a>
-            {' '}Includes dedicated support, custom integrations, and SLA guarantees.
+            {' '}Includes dedicated support and guided setup.
           </p>
         </div>
 

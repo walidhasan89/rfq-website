@@ -1,6 +1,7 @@
 ---
 title: "How to Create a Winning RFQ Template: Free Email Templates Included"
-description: "Learn how to create a professional RFQ template with best practices, essential sections, and free email templates to help your business request accurate supplier quotations."
+metaTitle: "How to Create a Winning RFQ Template | RFQ AutoPilot"
+description: "Learn how to create a professional RFQ template with best practices, essential sections, and free email templates for accurate supplier quotations."
 pubDate: 2026-07-14
 author: "Walid Hasan"
 category: "RFQ Automation"
@@ -739,7 +740,7 @@ A strong quotation workflow helps suppliers respond and win the deal.
 
 Templates improve consistency, but employees may still spend hours manually transferring information between email, spreadsheets, quotation documents, and PDFs.
 
-[RFQ automation](https://rfqautopilot.com/rfq-automation-software/) can reduce this repetitive work.
+[RFQ automation](https://rfqautopilot.com/rfq-automation-software) can reduce this repetitive work.
 
 A practical RFQ automation tool can help teams:
 
@@ -777,8 +778,8 @@ Instead of moving repeatedly between email, spreadsheets, document templates, an
 <!-- AUTO BLOG LINKS START -->
 ## Helpful RFQ and Procurement Resources
 
-- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool/)
-- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers/)
+- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool)
+- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers)
 
 <!-- AUTO BLOG LINKS END -->
 

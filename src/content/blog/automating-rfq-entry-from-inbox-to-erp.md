@@ -1,6 +1,7 @@
 ---
 title: "Automating RFQ Entry from Inbox to ERP: A Guide for Sales Reps"
-description: "Learn how to automate RFQ data entry from Gmail or Outlook into your ERP system, reducing manual work, improving accuracy, and helping sales teams respond faster."
+metaTitle: "Automating RFQ Entry from Inbox to ERP | RFQ AutoPilot"
+description: "Learn how to automate RFQ data entry from Gmail or Outlook into your ERP, reducing manual work, improving accuracy, and helping sales respond faster."
 pubDate: 2026-09-13
 author: "Walid Hasan"
 category: "RFQ Automation"
@@ -30,7 +31,7 @@ Automation should organize and validate RFQ information without creating duplica
 
 ## What Is Inbox-to-ERP RFQ Automation?
 
-**Inbox-to-ERP [RFQ automation](https://rfqautopilot.com/rfq-automation-software/) is the process of capturing information from incoming quotation requests and transferring structured data into an enterprise resource planning system with less manual entry.**
+**Inbox-to-ERP [RFQ automation](https://rfqautopilot.com/rfq-automation-software) is the process of capturing information from incoming quotation requests and transferring structured data into an enterprise resource planning system with less manual entry.**
 
 The workflow may connect:
 
@@ -765,7 +766,7 @@ For businesses planning a future ERP integration, a structured RFQ intake proces
 <!-- AUTO BLOG LINKS START -->
 ## Helpful RFQ and Procurement Resources
 
-- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool/)
+- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool)
 
 <!-- AUTO BLOG LINKS END -->
 
@@ -805,7 +806,7 @@ No. It reduces data entry so sales reps can focus on customer requirements, pric
 
 ### Do small businesses need a full ERP integration?
 
-Not always. Small teams may begin with structured RFQ intake and [quotation automation](https://rfqautopilot.com/quotation-email-automation/), then add direct integration when volume and process maturity justify it.
+Not always. Small teams may begin with structured RFQ intake and [quotation automation](https://rfqautopilot.com/quotation-email-automation), then add direct integration when volume and process maturity justify it.
 
 ### Does RFQ AutoPilot connect directly to every ERP?
 

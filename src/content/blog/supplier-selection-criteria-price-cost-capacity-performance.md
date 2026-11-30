@@ -1,6 +1,7 @@
 ---
 title: "Supplier Selection Criteria: Balancing Price, Cost, Capacity, and Past Performance"
-description: "Learn how to evaluate suppliers beyond price by balancing total cost, production capacity, quality, delivery performance, and reliability to make better procurement decisions."
+metaTitle: "Supplier Selection: Price & Capacity | RFQ AutoPilot"
+description: "Learn how to evaluate suppliers beyond price by balancing total cost, production capacity, quality, delivery performance, and reliability."
 pubDate: 2026-08-29
 author: "Walid Hasan"
 category: "RFQ Automation"
@@ -702,7 +703,7 @@ A supplier may need to:
 * Generate a PDF
 * Prepare the response email
 
-[RFQ automation](https://rfqautopilot.com/rfq-automation-software/) can reduce these repetitive steps.
+[RFQ automation](https://rfqautopilot.com/rfq-automation-software) can reduce these repetitive steps.
 
 This helps suppliers send more complete and professional quotations, giving buyers better information for evaluation.
 
@@ -732,8 +733,8 @@ RFQ AutoPilot reduces the repetitive administrative work around those decisions.
 <!-- AUTO BLOG LINKS START -->
 ## Helpful RFQ and Procurement Resources
 
-- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool/)
-- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers/)
+- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool)
+- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers)
 
 <!-- AUTO BLOG LINKS END -->
 

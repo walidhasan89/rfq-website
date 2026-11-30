@@ -9,7 +9,7 @@ const features = [
     desc: 'Turn incoming buyer emails and attachments into structured RFQ details for review, including buyer information, line items, quantities, dates, and important requirements.',
     gradient: 'from-blue-500 to-indigo-600',
     badge: 'AI',
-    link: '/rfq-response-software',
+    link: '/rfq-automation-software',
     linkLabel: 'Explore RFQ Responses →',
   },
   {
@@ -18,7 +18,7 @@ const features = [
     desc: 'Capture RFQ information from email content, forwarded threads, PDFs, and related attachments so your team can review requirements in one structured workflow.',
     gradient: 'from-violet-500 to-purple-600',
     badge: 'Automation',
-    link: '/rfq-email-automation',
+    link: '/rfq-email-management-tool',
     linkLabel: 'See Email Automation →',
   },
   {
@@ -54,7 +54,7 @@ const features = [
     desc: 'Prepare consistent buyer responses using reusable email templates and dynamic quotation details. Preview and edit the message before opening the final compose workflow.',
     gradient: 'from-rose-500 to-pink-600',
     badge: 'Smart',
-    link: '/rfq-email-automation',
+    link: '/rfq-email-management-tool',
     linkLabel: 'Explore Email Responses →',
   },
   {
@@ -63,7 +63,7 @@ const features = [
     desc: 'Support RFQ response work around Gmail and Outlook without replacing your normal inbox. Keep quotation preparation close to the buyer conversation.',
     gradient: 'from-blue-500 to-cyan-600',
     badge: 'Universal',
-    link: '/gmail-rfq-extension',
+    link: '/gmail-chrome-extension-for-sales',
     linkLabel: 'See Gmail Workflow →',
   },
   {

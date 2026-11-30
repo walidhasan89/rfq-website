@@ -1,51 +1,23 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef } from 'react';
 
 interface Props { darkMode: boolean; }
 
+// Capability tiles. The previous market-size and outcome metrics could not be
+// substantiated and were replaced with product facts.
 const stats = [
-  { value: 400, suffix: 'M+', label: 'Outlook Users Worldwide' },
-  { value: 50, suffix: '%', label: 'Faster Quote Processing' },
-  { value: 40, suffix: '+', label: 'Languages Supported' },
-  { value: 5, suffix: ' min', label: 'RFQ to Quote Time' },
+  { value: 'Free', label: 'Plan to start' },
+  { value: 'Inbox', label: 'RFQ detection inside Outlook' },
+  { value: 'Drafted', label: 'Quotation replies prepared' },
+  { value: 'Reviewed', label: 'Human approval before sending' },
 ];
-
-function Counter({ target, suffix, started }: { target: number; suffix: string; started: boolean }) {
-  const [count, setCount] = useState(0);
-
-  useEffect(() => {
-    if (!started) return;
-    const duration = 2000;
-    const steps = 60;
-    const increment = target / steps;
-    let current = 0;
-    const timer = setInterval(() => {
-      current += increment;
-      if (current >= target) {
-        setCount(target);
-        clearInterval(timer);
-      } else {
-        setCount(Math.floor(current));
-      }
-    }, duration / steps);
-    return () => clearInterval(timer);
-  }, [started, target]);
-
-  return (
-    <span>
-      {count}{suffix}
-    </span>
-  );
-}
 
 export default function StatsBar({ darkMode }: Props) {
   const ref = useRef<HTMLDivElement>(null);
-  const [started, setStarted] = useState(false);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
-          setStarted(true);
           entry.target.querySelectorAll('.fade-up').forEach(el => el.classList.add('visible'));
           observer.disconnect();
         }
@@ -68,7 +40,7 @@ export default function StatsBar({ darkMode }: Props) {
           {stats.map((stat, i) => (
             <div key={i} className={`fade-up stagger-${i + 1} text-center`}>
               <div className={`text-4xl lg:text-5xl font-black mb-2 gradient-text`}>
-                <Counter target={stat.value} suffix={stat.suffix} started={started} />
+                {stat.value}
               </div>
               <div className={`text-sm font-medium ${darkMode ? 'text-slate-500' : 'text-slate-500'}`}>
                 {stat.label}

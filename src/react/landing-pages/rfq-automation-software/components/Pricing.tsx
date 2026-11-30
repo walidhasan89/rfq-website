@@ -68,7 +68,7 @@ const plans = [
       { text: 'Full analytics + team reporting', included: true },
       { text: 'Priority support (< 4-hour response)', included: true },
       { text: 'Multi-account support', included: true },
-      { text: 'API access + Dedicated onboarding', included: true },
+      { text: 'Dedicated onboarding session', included: true },
     ],
   },
 ];
@@ -234,8 +234,8 @@ const Pricing: React.FC<PricingProps> = ({ darkMode }) => {
           darkMode ? 'border-blue-900/40 bg-[#0d1b3e]/40' : 'border-gray-200 bg-gray-50'
         }`}>
           <p className={`text-base font-medium ${darkMode ? 'text-gray-300' : 'text-gray-700'}`}>
-            💡 Need a custom enterprise plan? For teams processing 1,000+ RFQs/month with custom integration, SSO, and SLA requirements —{' '}
-            <a href="#contact" onClick={e => { e.preventDefault(); document.querySelector('#contact')?.scrollIntoView({ behavior: 'smooth' }); }}
+            💡 Need a custom enterprise plan? For teams processing 1,000+ RFQs/month with higher-volume or custom requirements —{' '}
+            <a href="mailto:support@rfqautopilot.com?subject=Enterprise Plan Inquiry"
               className="text-blue-500 hover:text-blue-400 font-semibold underline underline-offset-2">
               Contact Sales →
             </a>

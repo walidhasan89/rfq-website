@@ -152,7 +152,7 @@ export default function HowItWorks({ darkMode }: Props) {
           </p>
           <p className={`text-sm mt-3 ${darkMode ? 'text-slate-600' : 'text-slate-400'}`}>
             Explore the{' '}
-            <a href="https://rfqautopilot.com/ai-rfq-generator" className="text-brand-500 hover:text-brand-600 transition-colors font-medium">
+            <a href="https://rfqautopilot.com/ai-rfq-processing-tool" className="text-brand-500 hover:text-brand-600 transition-colors font-medium">
               AI RFQ generator
             </a>
             {' '}→

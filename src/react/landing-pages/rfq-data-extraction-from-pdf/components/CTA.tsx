@@ -5,11 +5,11 @@ interface CTAProps {
 }
 
 const trustElements = [
-  { icon: '⭐⭐⭐⭐⭐', text: '4.8/5 average rating' },
-  { icon: '🔒', text: 'Enterprise-grade encryption' },
+  { icon: '✅', text: 'Free plan available' },
+  { icon: '🔒', text: 'Minimal required permissions' },
   { icon: '💳', text: 'No credit card for free plan' },
-  { icon: '✅', text: 'Gmail & Outlook compatible' },
-  { icon: '📄', text: 'Handles any PDF format' },
+  { icon: '📬', text: 'Gmail & Outlook compatible' },
+  { icon: '📄', text: 'Handles digital & scanned PDFs' },
 ];
 
 export default function CTA({ darkMode }: CTAProps) {
@@ -110,7 +110,7 @@ export default function CTA({ darkMode }: CTAProps) {
               darkMode ? 'text-slate-400' : 'text-blue-100'
             }`}>
               The painful ritual of manually reading PDF RFQs, copying line items, and formatting cells ends today.
-              RFQ AutoPilot's <a href="https://rfqautopilot.com/ai-rfq-generator" className={`underline font-medium ${darkMode ? 'text-blue-400' : 'text-blue-200'}`}>AI RFQ generator</a> and{' '}
+              RFQ AutoPilot's <a href="https://rfqautopilot.com/ai-rfq-processing-tool" className={`underline font-medium ${darkMode ? 'text-blue-400' : 'text-blue-200'}`}>AI RFQ generator</a> and{' '}
               <a href="https://rfqautopilot.com/quotation-email-automation" className={`underline font-medium ${darkMode ? 'text-blue-400' : 'text-blue-200'}`}>quotation email automation</a>{' '}
               extracts every product name, quantity, specification, and delivery term automatically — right inside your inbox.
             </p>
@@ -166,7 +166,7 @@ export default function CTA({ darkMode }: CTAProps) {
           </div>
         </div>
 
-        {/* Accuracy guarantee */}
+        {/* Review note */}
         <div className={`reveal mt-10 rounded-2xl p-6 flex flex-col sm:flex-row items-center gap-5 text-center sm:text-left ${
           darkMode
             ? 'bg-slate-900 border border-white/8'
@@ -174,10 +174,9 @@ export default function CTA({ darkMode }: CTAProps) {
         }`}>
           <div className="text-4xl flex-shrink-0">🛡️</div>
           <div>
-            <h4 className={`font-bold mb-1 ${darkMode ? 'text-white' : 'text-slate-900'}`}>Accuracy Guarantee</h4>
+            <h4 className={`font-bold mb-1 ${darkMode ? 'text-white' : 'text-slate-900'}`}>Human Review Before Sending</h4>
             <p className={`text-sm leading-relaxed ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
-              "If RFQ AutoPilot's PDF extraction accuracy falls below 95% on your documents within the first 30 days,
-              our team will personally optimize the AI for your specific document types — <strong>free of charge.</strong>"
+              Every extraction is presented for review before it is used in a quote, and low-confidence fields are flagged for verification.
             </p>
           </div>
         </div>

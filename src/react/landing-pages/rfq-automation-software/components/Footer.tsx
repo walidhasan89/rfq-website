@@ -315,7 +315,7 @@ const Footer: React.FC<FooterProps> = ({ darkMode }) => {
               </li>
               <li>
                 <a
-                  href="https://rfqautopilot.com/ai-rfq-generator"
+                  href="https://rfqautopilot.com/ai-rfq-processing-tool"
                   className={`text-sm ${linkClass} transition-colors duration-200`}
                 >
                   AI RFQ Generator
@@ -343,7 +343,7 @@ const Footer: React.FC<FooterProps> = ({ darkMode }) => {
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
               All systems operational
             </span>
-            <span>Trusted by 2,000+ teams in 45 countries</span>
+            <span>RFQ automation for Gmail & Outlook</span>
           </div>
         </div>
       </div>

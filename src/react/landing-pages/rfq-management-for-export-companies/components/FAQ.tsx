@@ -48,7 +48,7 @@ const FAQ: React.FC<FAQProps> = ({ darkMode }) => {
     },
     {
       q: 'How accurate are the automatic currency conversions?',
-      a: 'Exchange rates are sourced from reliable financial data providers and updated multiple times daily. Conversion accuracy is within 0.1% of live market rates. For quotation purposes, you can choose to apply a currency buffer (for example, adding 1-2% to protect against rate fluctuations during the quote validity period). You can also lock exchange rates at the time of quoting, ensuring the price remains consistent if the buyer accepts within the validity window. All conversions are transparent — the quote shows the exchange rate used and the date it was applied.',
+      a: 'Exchange rates are sourced from reliable financial data providers and updated multiple times daily. Conversion uses current market rates, shown transparently on the quote. For quotation purposes, you can choose to apply a currency buffer — a small margin you define to protect against rate fluctuations during the quote validity period. You can also lock exchange rates at the time of quoting, ensuring the price remains consistent if the buyer accepts within the validity window. All conversions are transparent — the quote shows the exchange rate used and the date it was applied.',
     },
     {
       q: 'Does the system understand international trade terms like Incoterms?',

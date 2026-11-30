@@ -1,6 +1,7 @@
 ---
 title: "Top RFQ Mistakes When Sending Product Data and Drawings to Your Supplier"
-description: "Learn the most common RFQ mistakes when sending product data, technical specifications, and engineering drawings, and discover how to help suppliers provide faster, more accurate quotations."
+metaTitle: "Top RFQ Mistakes When Sharing Product Data | RFQ AutoPilot"
+description: "Learn the most common RFQ mistakes when sending product data, specifications, and engineering drawings, and how to help suppliers quote accurately."
 pubDate: 2026-07-29
 author: "Walid Hasan"
 category: "RFQ Automation"
@@ -670,7 +671,7 @@ When this process is manual, it can create slow turnaround and data entry burnou
 
 Important attachments may also become buried inside Gmail or [Outlook](https://outlook.live.com/) conversations.
 
-[RFQ automation](https://rfqautopilot.com/rfq-automation-software/) can reduce the repetitive parts of the workflow.
+[RFQ automation](https://rfqautopilot.com/rfq-automation-software) can reduce the repetitive parts of the workflow.
 
 A practical RFQ tool can help suppliers:
 
@@ -714,8 +715,8 @@ The result is:
 <!-- AUTO BLOG LINKS START -->
 ## Helpful RFQ and Procurement Resources
 
-- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool/)
-- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers/)
+- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool)
+- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers)
 
 <!-- AUTO BLOG LINKS END -->
 

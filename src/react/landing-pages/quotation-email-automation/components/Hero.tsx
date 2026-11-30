@@ -184,11 +184,9 @@ export default function Hero({ darkMode }: HeroProps) {
               <p
                 className={`text-sm sm:text-base font-medium leading-relaxed ${darkMode ? 'text-slate-200' : 'text-slate-700'}`}
               >
-                Companies using quotation email automation respond{' '}
-                <strong className="gradient-text text-xl font-black">11x faster</strong>{' '}
-                and win{' '}
-                <strong className="gradient-text text-xl font-black">34% more deals</strong>{' '}
-                than competitors relying on manual quote replies.
+                RFQ emails become{' '}
+                <strong className="gradient-text text-xl font-black">reviewed quotation drafts</strong>{' '}
+                inside your inbox — detection, extraction, catalog matching, and drafting handled for you.
               </p>
             </div>
           </div>
@@ -197,10 +195,10 @@ export default function Hero({ darkMode }: HeroProps) {
         {/* Stats Row */}
         <div className="reveal grid grid-cols-2 lg:grid-cols-4 gap-4 max-w-4xl mx-auto">
           {[
-            { icon: Clock, value: '4 min', label: 'Avg. quote reply time', color: 'text-blue-500', bg: darkMode ? 'bg-blue-950/40' : 'bg-blue-50', border: darkMode ? 'border-blue-900/40' : 'border-blue-100' },
-            { icon: TrendingUp, value: '34%', label: 'More deals won', color: 'text-emerald-500', bg: darkMode ? 'bg-emerald-950/40' : 'bg-emerald-50', border: darkMode ? 'border-emerald-900/40' : 'border-emerald-100' },
-            { icon: Zap, value: '11x', label: 'Faster than manual', color: 'text-violet-500', bg: darkMode ? 'bg-violet-950/40' : 'bg-violet-50', border: darkMode ? 'border-violet-900/40' : 'border-violet-100' },
-            { icon: CheckCircle2, value: '500+', label: 'Sales teams trust us', color: 'text-orange-500', bg: darkMode ? 'bg-orange-950/40' : 'bg-orange-50', border: darkMode ? 'border-orange-900/40' : 'border-orange-100' },
+            { icon: Clock, value: 'Auto', label: 'RFQ detection in your inbox', color: 'text-blue-500', bg: darkMode ? 'bg-blue-950/40' : 'bg-blue-50', border: darkMode ? 'border-blue-900/40' : 'border-blue-100' },
+            { icon: TrendingUp, value: 'Structured', label: 'Line items extracted', color: 'text-emerald-500', bg: darkMode ? 'bg-emerald-950/40' : 'bg-emerald-50', border: darkMode ? 'border-emerald-900/40' : 'border-emerald-100' },
+            { icon: Zap, value: 'Inbox-native', label: 'Drafts where you work', color: 'text-violet-500', bg: darkMode ? 'bg-violet-950/40' : 'bg-violet-50', border: darkMode ? 'border-violet-900/40' : 'border-violet-100' },
+            { icon: CheckCircle2, value: 'Reviewed', label: 'Human sign-off before sending', color: 'text-orange-500', bg: darkMode ? 'bg-orange-950/40' : 'bg-orange-50', border: darkMode ? 'border-orange-900/40' : 'border-orange-100' },
           ].map(({ icon: Icon, value, label, color, bg, border }) => (
             <div
               key={label}

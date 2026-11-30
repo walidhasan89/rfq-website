@@ -1,6 +1,7 @@
 ---
 title: "How to Calculate the ROI of Procurement Automation in 2026"
-description: "Learn how to calculate the ROI of procurement automation by measuring time savings, cost reductions, productivity gains, and faster RFQ processing for your business."
+metaTitle: "How to Calculate Procurement Automation ROI | RFQ AutoPilot"
+description: "Learn how to calculate the ROI of procurement automation by measuring time savings, cost reductions, and faster RFQ processing for your business."
 pubDate: 2026-09-19
 author: "Walid Hasan"
 category: "RFQ Automation"
@@ -337,7 +338,7 @@ Use real business outcomes.
 
 ### Revenue contribution formula
 
-For sales-side [RFQ automation](https://rfqautopilot.com/rfq-automation-software/):
+For sales-side [RFQ automation](https://rfqautopilot.com/rfq-automation-software):
 
 **Additional annual contribution margin = Additional wins per month × Average contribution margin per order × 12**
 
@@ -847,8 +848,8 @@ Even small time savings can become significant when they are repeated across hun
 <!-- AUTO BLOG LINKS START -->
 ## Helpful RFQ and Procurement Resources
 
-- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool/)
-- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers/)
+- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool)
+- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers)
 
 <!-- AUTO BLOG LINKS END -->
 

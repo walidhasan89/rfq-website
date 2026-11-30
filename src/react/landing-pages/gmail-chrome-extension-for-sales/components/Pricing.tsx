@@ -56,7 +56,6 @@ const plans = [
       'Unlimited quote templates',
       'Analytics dashboard',
       'Team management',
-      'API access',
     ],
     cta: 'Start Free Trial',
     ctaStyle: 'primary',
@@ -212,14 +211,14 @@ export default function Pricing({ darkMode }: PricingProps) {
           })}
         </div>
 
-        {/* Guarantee */}
+        {/* Review note */}
         <div className={`slide-up rounded-3xl p-8 sm:p-10 text-center border animated-border ${
           darkMode ? 'bg-slate-900/50 border-blue-900/50' : 'bg-gradient-to-br from-blue-50 to-indigo-50 border-blue-100'
         }`}>
           <div className="text-4xl mb-4">🛡️</div>
-          <h3 className={`text-xl font-bold mb-3 ${darkMode ? 'text-white' : 'text-slate-900'}`}>Adoption Guarantee</h3>
+          <h3 className={`text-xl font-bold mb-3 ${darkMode ? 'text-white' : 'text-slate-900'}`}>Human Review Before Sending</h3>
           <p className={`text-sm sm:text-base max-w-2xl mx-auto leading-relaxed ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
-            If your sales team does not actively use RFQ AutoPilot within 14 days of installation, our customer success team will provide a personalized onboarding session — <strong>free of charge</strong> — to ensure your team gets full value from the extension.
+            Every generated quotation is presented to your rep as a draft for review. Prices, terms, and the final send stay with your team.
           </p>
         </div>
       </div>

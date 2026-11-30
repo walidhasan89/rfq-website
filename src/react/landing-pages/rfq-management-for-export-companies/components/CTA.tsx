@@ -66,7 +66,7 @@ const CTA: React.FC<CTAProps> = ({ darkMode }) => {
             darkMode ? 'text-gray-300' : 'text-gray-600'
           }`}>
             Your global buyers are not waiting for your office hours. They are sending RFQs right now — from Shanghai, from Riyadh, from Lagos, from São Paulo. RFQ AutoPilot's{' '}
-            <a href="https://rfqautopilot.com/ai-rfq-generator" className={`font-semibold underline underline-offset-2 ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>
+            <a href="https://rfqautopilot.com/ai-rfq-processing-tool" className={`font-semibold underline underline-offset-2 ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>
               AI RFQ generator
             </a>{' '}
             ensures every international quote request is detected, processed, and ready for your response the moment you open your inbox. Explore our full guide on{' '}
@@ -148,12 +148,12 @@ const CTA: React.FC<CTAProps> = ({ darkMode }) => {
             darkMode ? 'text-gray-400' : 'text-gray-500'
           }`}>
             <div className="flex items-center gap-1.5">
-              <span>⭐⭐⭐⭐⭐</span>
-              <span>4.8/5 average rating</span>
+              <span>✅</span>
+              <span>Free plan available</span>
             </div>
             <div className="flex items-center gap-1.5">
               <span>🌍</span>
-              <span>Used by exporters in 45+ countries</span>
+              <span>Built for export & international sales teams</span>
             </div>
             <div className="flex items-center gap-1.5">
               <span>💳</span>
@@ -165,7 +165,7 @@ const CTA: React.FC<CTAProps> = ({ darkMode }) => {
             </div>
             <div className="flex items-center gap-1.5">
               <span>🔒</span>
-              <span>Enterprise-grade security</span>
+              <span>Encryption in transit & at rest</span>
             </div>
           </div>
         </div>

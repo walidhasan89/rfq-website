@@ -1,6 +1,7 @@
 ---
 title: "Mastering the RFQ Process for Small Business Success"
-description: "Learn how to build an efficient RFQ process that helps small businesses respond faster, improve quotation accuracy, streamline procurement workflows, and win more business."
+metaTitle: "Mastering the RFQ Process for Small Business | RFQ AutoPilot"
+description: "Learn how to build an efficient RFQ process that helps small businesses respond faster, improve quotation accuracy, and win more business."
 pubDate: 2026-08-23
 author: "Walid Hasan"
 category: "RFQ Automation"
@@ -565,7 +566,7 @@ These metrics show where the workflow needs improvement.
 
 Automation should remove repetitive work without removing human judgment.
 
-A practical [RFQ automation](https://rfqautopilot.com/rfq-automation-software/) tool may help employees:
+A practical [RFQ automation](https://rfqautopilot.com/rfq-automation-software) tool may help employees:
 
 * Organize incoming email information
 * Structure customer details
@@ -623,8 +624,8 @@ The result is:
 <!-- AUTO BLOG LINKS START -->
 ## Helpful RFQ and Procurement Resources
 
-- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool/)
-- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers/)
+- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool)
+- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers)
 
 <!-- AUTO BLOG LINKS END -->
 

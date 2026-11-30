@@ -10,11 +10,11 @@ const industries = [
     icon: '🏭',
     title: 'Manufacturing & Industrial Distribution',
     challenge: 'Complex multi-line RFQs with technical specifications, varied formats from different buyers, high quote volume from distributor networks.',
-    solution: 'AI extracts data from RFQ emails and PDF BOMs automatically, matches part numbers to inventory, applies customer-specific pricing, generates quotes in minutes.',
+    solution: 'AI extracts data from RFQ emails and PDF BOMs automatically, matches part numbers to inventory, applies customer-specific pricing, and prepares quotation drafts for review.',
     results: [
-      '67% faster quote turnaround',
-      '89% reduction in data entry errors',
-      '4x more RFQ handling capacity',
+      'RFQs detected as they arrive',
+      'Line items extracted from emails & attachments',
+      'Catalog matching with customer-specific pricing',
     ],
     color: '#3b82f6',
   },
@@ -24,9 +24,9 @@ const industries = [
     challenge: 'Daily flood of pricing requests, simple but numerous line items, competitive pressure to respond first.',
     solution: 'Intelligent RFQ parsing processes batch requests, AI quotation generator applies volume discounts and customer tiers automatically.',
     results: [
-      'First-to-quote advantage',
-      '5.2x increase in daily quote capacity',
-      '41% improvement in win rates',
+      'Batch pricing requests parsed automatically',
+      'Volume discounts and customer tiers applied',
+      'Quotation drafts prepared for review',
     ],
     color: '#10b981',
   },
@@ -36,9 +36,9 @@ const industries = [
     challenge: 'Project-based RFQs with detailed specifications, mixed formats (plans + quantities), tight bid deadlines.',
     solution: 'AI PDF data extraction reads takeoff sheets and project specs, maps materials to product catalog, includes delivery scheduling.',
     results: [
-      'Meet more bid deadlines',
-      '78% faster material quote preparation',
-      'Fewer missed line items',
+      'Takeoff sheets and specs read from PDFs',
+      'Materials mapped to your catalog',
+      'Fewer missed line items at review',
     ],
     color: '#f59e0b',
   },
@@ -48,9 +48,9 @@ const industries = [
     challenge: 'Highly technical RFQs with precise part specifications, global suppliers with language variations, compliance requirements.',
     solution: 'NLP understands technical terminology across languages, validates compliance requirements, cross-references datasheets automatically.',
     results: [
-      '83% reduction in specification errors',
-      'Global RFQ handling',
-      'Automated compliance checking',
+      'Technical terminology handled across languages',
+      'Compliance requirements captured for review',
+      'Draft quotations prepared for your team',
     ],
     color: '#8b5cf6',
   },
@@ -107,9 +107,9 @@ export default function UseCases({ darkMode }: Props) {
             <a href="https://rfqautopilot.com/rfq-management-for-export-companies" className="text-blue-500 hover:text-blue-400 underline underline-offset-2 transition-colors">
               export company
             </a>
-            {' '}— if you process more than 20 RFQs per week, AI RFQ automation can transform your operations. See what{' '}
-            <a href="https://www.forrester.com/research/intelligent-automation" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:text-blue-400 underline underline-offset-2 transition-colors">
-              Forrester says about intelligent automation
+            {' '}— if you process more than 20 RFQs per week, AI RFQ automation can transform your operations. Read more in{' '}
+            <a href="https://www.forrester.com/research/" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:text-blue-400 underline underline-offset-2 transition-colors">
+              Forrester research
             </a>
             .
           </p>
@@ -211,20 +211,20 @@ function ROIBox({ darkMode: _darkMode }: { darkMode: boolean }) {
       </div>
       <div className="relative">
         <div className="text-4xl mb-4">💰</div>
-        <h3 className="text-2xl font-bold text-white mb-3">Calculate Your ROI</h3>
+        <h3 className="text-2xl font-bold text-white mb-3">See How It Fits Your Workflow</h3>
         <p className="text-blue-100 text-base leading-relaxed mb-6">
-          Find out exactly how much time and money you'll save by automating your RFQ processing with AI. Ideal for{' '}
-          <a href="https://rfqautopilot.com/rfq-software-small-business" className="text-white underline underline-offset-2 font-medium hover:text-blue-100 transition-colors">
+          RFQ emails are detected, line items are extracted, and quotation drafts are prepared for review. Ideal for{' '}
+          <a href="https://rfqautopilot.com/rfq-automation-software" className="text-white underline underline-offset-2 font-medium hover:text-blue-100 transition-colors">
             small businesses
           </a>{' '}
-          and large enterprises alike. Most teams see ROI within the first week.
+          and large enterprises alike — start on the free plan and try it on your own RFQs.
         </p>
         <div className="grid grid-cols-2 gap-4 mb-8">
           {[
-            { val: '87%', label: 'Avg. time saved' },
-            { val: '340%', label: 'More quotes sent' },
-            { val: '34%', label: 'Higher win rate' },
-            { val: '< 1 week', label: 'Time to ROI' },
+            { val: 'Auto', label: 'RFQ detection' },
+            { val: 'Multi-format', label: 'Data extraction' },
+            { val: 'Structured', label: 'Line items' },
+            { val: 'Reviewed', label: 'Before sending' },
           ].map((s, i) => (
             <div key={i} className="text-center p-3 rounded-xl bg-white/10 border border-white/15">
               <p className="text-2xl font-black text-white">{s.val}</p>
@@ -235,7 +235,7 @@ function ROIBox({ darkMode: _darkMode }: { darkMode: boolean }) {
       </div>
       <a href={CHROME_EXTENSION_URL} target="_blank" rel="noopener noreferrer"
         className="relative inline-flex items-center justify-center gap-2 bg-white text-blue-700 font-bold text-base px-6 py-3.5 rounded-xl hover:bg-blue-50 transition-colors duration-200 text-center">
-        See Your ROI — Start Free →
+        See How It Works — Start Free →
       </a>
     </div>
   );

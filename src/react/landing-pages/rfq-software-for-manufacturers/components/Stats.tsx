@@ -2,11 +2,12 @@ interface StatsProps {
   darkMode: boolean;
 }
 
+// Capability tiles. Replaces outcome/ROI metrics that could not be substantiated.
 const stats = [
-  { value: '10x', label: 'Faster Quoting', sub: 'vs. manual RFQ processing' },
-  { value: '60+', label: 'Min Saved/RFQ', sub: 'Conservative estimate per quote' },
-  { value: '97%', label: 'AI Accuracy', sub: 'On manufacturing documents' },
-  { value: '156x', label: 'Average ROI', sub: 'Annual return on investment' },
+  { value: 'Auto', label: 'RFQ Detection', sub: 'Flags RFQ emails as they arrive' },
+  { value: 'Any Format', label: 'Data Extraction', sub: 'PDF, Excel, Word & scans' },
+  { value: 'Your Catalog', label: 'Product Matching', sub: 'Part numbers matched to your list' },
+  { value: 'Reviewed', label: 'Quote Drafts', sub: 'Human review before sending' },
   { value: '<60s', label: 'Setup Time', sub: 'From install to first RFQ' },
   { value: '$0', label: 'To Start', sub: 'Free plan, no card needed' },
 ];

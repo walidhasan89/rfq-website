@@ -1,6 +1,7 @@
 ---
 title: "RFI vs. RFP vs. RFQ: A Simple Guide for Small Businesses"
-description: "Learn the differences between RFI, RFP, and RFQ, when each is used, and how small businesses can respond effectively to improve procurement success."
+metaTitle: "RFI vs RFP vs RFQ for Small Businesses | RFQ AutoPilot"
+description: "Learn when to use an RFI, RFP, or RFQ, understand the key differences, and choose the right procurement document for small business purchasing."
 pubDate: 2026-07-11
 author: "Walid Hasan"
 category: "RFQ Automation"
@@ -519,7 +520,7 @@ RFI and RFP responses often require custom research and writing.
 
 RFQs are usually more structured, making them especially suitable for automation.
 
-An [RFQ automation](https://rfqautopilot.com/rfq-automation-software/) tool can help teams:
+An [RFQ automation](https://rfqautopilot.com/rfq-automation-software) tool can help teams:
 
 * Organize RFQ email information
 * Extract customer details
@@ -567,8 +568,8 @@ The result is:
 <!-- AUTO BLOG LINKS START -->
 ## Helpful RFQ and Procurement Resources
 
-- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool/)
-- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers/)
+- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool)
+- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers)
 
 <!-- AUTO BLOG LINKS END -->
 

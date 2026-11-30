@@ -1,6 +1,7 @@
 ---
 title: "Eliminating Waste in the RFQ Process: A Guide to Lean Sourcing"
-description: "Learn how lean sourcing helps eliminate waste from the RFQ process by reducing manual work, improving quotation accuracy, and accelerating procurement workflows."
+metaTitle: "Eliminating Waste in the RFQ Process | RFQ AutoPilot"
+description: "Learn how lean sourcing helps eliminate waste from the RFQ process by reducing manual work, improving quotation accuracy, and accelerating procurement."
 pubDate: 2026-08-20
 author: "Walid Hasan"
 category: "RFQ Automation"
@@ -619,7 +620,7 @@ Their answers can reveal practical improvements quickly.
 
 Automation is useful when it removes repetitive work without hiding important decisions.
 
-A practical [RFQ automation](https://rfqautopilot.com/rfq-automation-software/) tool can help teams:
+A practical [RFQ automation](https://rfqautopilot.com/rfq-automation-software) tool can help teams:
 
 * Organize incoming RFQ information
 * Structure customer details
@@ -677,8 +678,8 @@ This supports the main goals of lean sourcing:
 <!-- AUTO BLOG LINKS START -->
 ## Helpful RFQ and Procurement Resources
 
-- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool/)
-- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers/)
+- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool)
+- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers)
 
 <!-- AUTO BLOG LINKS END -->
 

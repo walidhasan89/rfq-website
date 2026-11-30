@@ -412,11 +412,11 @@ export default function Pricing({ darkMode }: PricingProps) {
               {/* Stats */}
               <div className="grid grid-cols-2 sm:grid-cols-5 gap-4 max-w-3xl mx-auto mb-10">
                 {[
-                  { icon: '⚡', value: '11x', label: 'Faster response' },
-                  { icon: '📈', value: '34%', label: 'Higher win rate' },
-                  { icon: '🎯', value: '92%', label: 'Fewer errors' },
-                  { icon: '😊', value: '4.5h', label: 'Saved per rep/day' },
-                  { icon: '🔄', value: '100%', label: 'Consistent quotes' },
+                  { icon: '⚡', value: 'Auto', label: 'RFQ detection' },
+                  { icon: '📈', value: 'Catalog', label: 'Product matching' },
+                  { icon: '🎯', value: 'Structured', label: 'Extracted line items' },
+                  { icon: '📝', value: 'Drafts', label: 'Ready for review' },
+                  { icon: '🔄', value: 'Templates', label: 'Consistent formatting' },
                 ].map((stat) => (
                   <div
                     key={stat.label}
@@ -448,11 +448,11 @@ export default function Pricing({ darkMode }: PricingProps) {
               {/* Trust */}
               <div className="flex flex-wrap items-center justify-center gap-4">
                 {[
-                  '⭐⭐⭐⭐⭐ 4.8/5 rating',
-                  '🔒 Enterprise-grade security',
                   '💳 No credit card for trial',
-                  '✅ Gmail & Outlook',
-                  '🏆 500+ sales teams',
+                  '🔒 Minimal required permissions',
+                  '📬 Gmail & Outlook support',
+                  '✅ Free plan available',
+                  '🧾 Human review before sending',
                 ].map((item) => (
                   <span key={item} className={`text-sm ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>
                     {item}
@@ -460,7 +460,7 @@ export default function Pricing({ darkMode }: PricingProps) {
                 ))}
               </div>
 
-              {/* Guarantee */}
+              {/* Review note */}
               <div
                 className={`mt-8 p-5 rounded-2xl border text-left max-w-2xl mx-auto ${
                   darkMode ? 'bg-slate-900/50 border-slate-700' : 'bg-white border-slate-200'
@@ -470,10 +470,10 @@ export default function Pricing({ darkMode }: PricingProps) {
                   <span className="text-2xl">🛡️</span>
                   <div>
                     <p className={`text-sm font-bold mb-1 ${darkMode ? 'text-white' : 'text-slate-900'}`}>
-                      Speed Guarantee
+                      Human Review Before Sending
                     </p>
                     <p className={`text-sm leading-relaxed ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
-                      If your average quotation reply time does not drop by at least 60% within 30 days of using RFQ AutoPilot, we will extend your trial for another 30 days free — plus provide dedicated setup assistance.
+                      Every quotation draft is presented for your team to review. Prices, terms, and the final send stay with you.
                     </p>
                   </div>
                 </div>

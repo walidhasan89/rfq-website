@@ -1,6 +1,7 @@
 ---
 title: "Stop Losing RFQ Attachments: A Smarter Way to Manage Vendor Quotes"
-description: "A customer may send a product list in Excel, technical specifications in a PDF, drawings in another message, and revised quantities later in the same email thread. By the time your team prepares the quote, the most important attachment may be buried under several replies and forwarded messages."
+metaTitle: "A Smarter Way to Manage Vendor Quotes | RFQ AutoPilot"
+description: "Product lists, specs, drawings, and revised quantities often arrive across separate emails and attachments. Learn how to keep vendor quotes organized."
 pubDate: 2026-07-01
 author: "Walid Hasan"
 category: "RFQ Automation"
@@ -409,9 +410,9 @@ Before sending the quote, confirm:
 
 This final check may take only a few minutes, but it can prevent expensive errors.
 
-## How [RFQ automation](/rfq-email-automation) Improves Attachment Management
+## How [RFQ automation](/rfq-email-management-tool) Improves Attachment Management
 
-[RFQ automation](/rfq-email-automation) reduces the amount of manual work required to process files and build quotations.
+[RFQ automation](/rfq-email-management-tool) reduces the amount of manual work required to process files and build quotations.
 
 It can help your team identify RFQ emails, organize customer information, extract line items, and keep the quotation workflow connected to the inbox.
 
@@ -457,7 +458,7 @@ Many small and medium-sized businesses need something simpler.
 
 They need a tool that works with the email platforms they already use and removes the most repetitive parts of the RFQ-to-quote process.
 
-A lightweight [Chrome extension](/[Gmail](https://workspace.google.com/gmail/)-rfq-extension) can provide that middle ground.
+A lightweight [Chrome extension](/gmail-chrome-extension-for-sales) can provide that middle ground.
 
 It allows teams to improve RFQ management without completely changing how customers send requests or how employees work.
 
@@ -467,7 +468,7 @@ You do not need to stop customers from sending RFQs by email.
 
 You need a smarter way to handle the information after it arrives.
 
-**[RFQ AutoPilot](/) is a lightweight [Chrome extension](/[Gmail](https://workspace.google.com/gmail/)-rfq-extension) designed to help SMBs manage RFQ-to-quote workflows directly inside [Gmail](https://workspace.google.com/gmail/) and [Outlook](https://www.microsoft.com/microsoft-365/outlook/).**
+**[RFQ AutoPilot](/) is a lightweight [Chrome extension](/gmail-chrome-extension-for-sales) designed to help SMBs manage RFQ-to-quote workflows directly inside [Gmail](https://workspace.google.com/gmail/) and [Outlook](https://www.microsoft.com/microsoft-365/outlook/).**
 
 It helps businesses organize RFQ details, build quotation line items, add company information, create branded PDF quotes, preview emails, and prepare professional customer responses.
 
@@ -512,11 +513,11 @@ Keep all versions in one central RFQ record and clearly mark older documents as 
 
 Using an outdated attachment can lead to incorrect quantities, specifications, pricing, shipping costs, and delivery dates. This may produce an inaccurate or unprofitable quote.
 
-### How does [RFQ automation](/rfq-email-automation) reduce manual work?
+### How does [RFQ automation](/rfq-email-management-tool) reduce manual work?
 
-[RFQ automation](/rfq-email-automation) helps organize incoming requests, extract important details, build quote line items, and generate [professional quotation](/quotation-builder) documents. Employees spend less time copying information and searching through email threads.
+[RFQ automation](/rfq-email-management-tool) helps organize incoming requests, extract important details, build quote line items, and generate [professional quotation](/quotation-builder) documents. Employees spend less time copying information and searching through email threads.
 
-### Is [RFQ automation](/rfq-email-automation) suitable for small businesses?
+### Is [RFQ automation](/rfq-email-management-tool) suitable for small businesses?
 
 Yes. Small businesses often benefit the most because they have limited staff and cannot afford to spend hours processing every RFQ manually.
 
@@ -536,4 +537,4 @@ When those files are buried inside long email threads, your team spends more tim
 
 A smarter RFQ process keeps attachments, customer details, line items, pricing, and final documents connected.
 
-**Download the [RFQ AutoPilot](/) [Chrome extension](/[Gmail](https://workspace.google.com/gmail/)-rfq-extension) and manage [Gmail](https://workspace.google.com/gmail/) or [Outlook](https://www.microsoft.com/microsoft-365/outlook/) RFQs with fewer missed attachments, less manual data entry, and faster quote turnaround.**
+**Download the [RFQ AutoPilot](/) [Chrome extension](/gmail-chrome-extension-for-sales) and manage [Gmail](https://workspace.google.com/gmail/) or [Outlook](https://www.microsoft.com/microsoft-365/outlook/) RFQs with fewer missed attachments, less manual data entry, and faster quote turnaround.**

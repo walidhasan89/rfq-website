@@ -102,7 +102,7 @@ export default function Hero({ darkMode }: HeroProps) {
               'Free forever plan',
               'Gmail & Outlook compatible',
               'No email data stored',
-              '2,000+ teams trust RFQ AutoPilot',
+              'Human review before sending',
             ].map((item) => (
               <span key={item} className="flex items-center gap-1.5">
                 <CheckCircle2 size={14} className="text-green-500 flex-shrink-0" />
@@ -175,9 +175,9 @@ export default function Hero({ darkMode }: HeroProps) {
                   {/* Stats Row */}
                   <div className="grid grid-cols-3 gap-3 mb-4">
                     {[
-                      { label: 'RFQs Today', value: '12', change: '+3', up: true },
-                      { label: 'Avg Response', value: '47min', change: '-82%', up: true },
-                      { label: 'Win Rate', value: '68%', change: '+19%', up: true },
+                      { label: 'RFQs Today', value: '12', change: 'Detected automatically' },
+                      { label: 'Quotes Drafted', value: '8', change: 'Ready for review' },
+                      { label: 'Status', value: 'Tracked', change: 'Dashboard view' },
                     ].map((stat) => (
                       <div key={stat.label} className={`rounded-xl p-3 ${
                         darkMode ? 'bg-slate-800 border border-slate-700' : 'bg-white border border-slate-100 shadow-sm'

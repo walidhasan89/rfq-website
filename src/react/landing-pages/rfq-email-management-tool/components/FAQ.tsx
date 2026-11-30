@@ -17,18 +17,18 @@ const faqs: FaqItem[] = [
   },
   {
     q: 'How is RFQ AutoPilot different from Gmail filters or Outlook rules?',
-    a: 'Gmail filters rely on exact keyword matching — they only catch emails containing specific words like "RFQ." Buyers use dozens of different phrases: "pricing request," "please quote," "bid invitation," "tender inquiry," or industry-specific terminology. These variations — plus RFQs in other languages — slip through basic filters entirely. RFQ AutoPilot uses AI-based multi-signal analysis examining subject lines, body content, sender patterns, and attachment types simultaneously. It catches 40–65% more RFQs than keyword-based filters, and it also extracts data, tracks deadlines, manages pipeline status, and generates quotation replies.',
+    a: 'Gmail filters rely on exact keyword matching — they only catch emails containing specific words like "RFQ." Buyers use dozens of different phrases: "pricing request," "please quote," "bid invitation," "tender inquiry," or industry-specific terminology. These variations — plus RFQs in other languages — can slip through basic filters. RFQ AutoPilot uses AI-based multi-signal analysis examining subject lines, body content, sender patterns, and attachment types simultaneously. It also extracts data, tracks deadlines, manages pipeline status, and generates quotation replies.',
   },
   {
     q: 'Can RFQ AutoPilot parse and extract data from PDF attachments?',
-    a: 'Yes. RFQ AutoPilot\'s extraction engine automatically processes PDF attachments the moment an RFQ email is detected. It extracts product names, part numbers, quantities, specifications, delivery dates, buyer contact information, and commercial terms — from text-based PDFs and scanned documents (using OCR). It also supports Microsoft Excel, Word, CSV files, and image-based attachments. Extracted data is presented in a structured, editable format within your email interface. Extraction accuracy ranges from 94–98% on standard procurement documents.',
+    a: 'Yes. RFQ AutoPilot\'s extraction engine automatically processes PDF attachments the moment an RFQ email is detected. It extracts product names, part numbers, quantities, specifications, delivery dates, buyer contact information, and commercial terms — from text-based PDFs and scanned documents (using OCR). It also supports Microsoft Excel, Word, CSV files, and image-based attachments. Extracted data is presented in a structured, editable format within your email interface, and low-confidence fields are flagged for review before the data is used in a quote.',
   },
   {
     q: 'Does RFQ AutoPilot store or read my email content?',
-    a: 'RFQ AutoPilot processes your email content in real time to detect RFQs and extract data. However, your email content is never permanently stored on our servers. All processing happens through encrypted channels (TLS 1.3 in transit, AES-256 at rest for temporary cache), and we are fully GDPR compliant and SOC 2 Type II certified. We never share, sell, or provide access to your email data to any third party. We follow cybersecurity best practices aligned with SBA guidelines and full GDPR regulation compliance.',
+    a: 'RFQ AutoPilot processes your email content in real time to detect RFQs and extract data. However, your email content is never permanently stored on our servers. All processing happens through encrypted channels (TLS 1.3 in transit, AES-256 at rest for temporary cache). We never share, sell, or provide access to your email data to any third party.',
     links: [
       { text: 'SBA Cybersecurity Guidelines', href: 'https://www.sba.gov/business-guide/manage-your-business/strengthen-your-cybersecurity' },
-      { text: 'GDPR Compliance', href: 'https://gdpr.eu/' },
+      { text: 'Privacy Policy', href: 'https://rfqautopilot.com/privacy' },
     ],
   },
   {
@@ -37,15 +37,18 @@ const faqs: FaqItem[] = [
   },
   {
     q: 'Can my whole sales team use RFQ AutoPilot together?',
-    a: 'Yes. On the Pro plan, you can connect multiple Gmail and Outlook accounts to a shared RFQ AutoPilot environment. Team features include: shared RFQ pipeline visibility, RFQ assignment and ownership, shared quotation templates, team analytics and performance reporting, and collaborative notes on individual RFQs. For teams of 10+ users, enterprise plans with SSO, admin controls, and custom onboarding are available through our sales team.',
+    a: 'Yes. On the Pro plan, you can connect multiple Gmail and Outlook accounts to a shared RFQ AutoPilot environment. Team features include: shared RFQ pipeline visibility, RFQ assignment and ownership, shared quotation templates, team analytics and performance reporting, and collaborative notes on individual RFQs. For teams of 10+ users, enterprise plans with custom onboarding are available through our sales team.',
   },
   {
     q: 'What happens if RFQ AutoPilot misclassifies an email?',
-    a: 'If RFQ AutoPilot labels a non-RFQ email as an RFQ (false positive), you can dismiss it with one click. If it misses a genuine RFQ (false negative), you can manually tag it. Both actions feed back into the AI learning system, improving detection accuracy over time. Users typically report false positive rates below 3% and false negative rates below 5% within the first two weeks of use. After a month of continuous learning, accuracy improves further based on your email patterns.',
+    a: 'If RFQ AutoPilot labels a non-RFQ email as an RFQ (false positive), you can dismiss it with one click. If it misses a genuine RFQ (false negative), you can manually tag it. Both actions feed back into the AI learning system, improving detection over time as it learns your email patterns.',
+    links: [
+      { text: 'RFQ Workflow Automation Guide', href: 'https://rfqautopilot.com/blog/rfq-workflow-automation' },
+    ],
   },
   {
     q: 'Can I export extracted RFQ data to my CRM or ERP?',
-    a: 'Absolutely. RFQ AutoPilot supports one-click data export to CSV and Excel formats, which can be imported into virtually any CRM (Salesforce, HubSpot, Zoho, Pipedrive) or ERP system (SAP, Oracle, NetSuite, QuickBooks). The Pro plan also includes API access for building direct integrations with your existing systems, enabling automated data flow from RFQ detection to your CRM pipeline without manual exports.',
+    a: 'Absolutely. RFQ AutoPilot supports one-click data export to CSV and Excel formats, which can be imported into your CRM, ERP, or spreadsheet tools.',
   },
   {
     q: 'How quickly can I get started?',
@@ -92,9 +95,6 @@ export default function FAQ({ darkMode }: Props) {
             {faqs.map((faq, i) => (
               <div
                 key={i}
-                itemScope
-                itemProp="mainEntity"
-                itemType="https://schema.org/Question"
                 className={`rounded-2xl border overflow-hidden transition-all duration-200 ${
                   openIndex === i
                     ? darkMode
@@ -107,9 +107,10 @@ export default function FAQ({ darkMode }: Props) {
               >
                 <button
                   onClick={() => setOpenIndex(openIndex === i ? null : i)}
+                  aria-expanded={openIndex === i}
                   className="w-full flex items-start justify-between gap-4 px-6 py-5 text-left cursor-pointer"
                 >
-                  <span itemProp="name" className={`text-sm font-semibold leading-snug ${darkMode ? 'text-white' : 'text-slate-900'}`}>
+                  <span className={`text-sm font-semibold leading-snug ${darkMode ? 'text-white' : 'text-slate-900'}`}>
                     {faq.q}
                   </span>
                   <ChevronDown
@@ -120,17 +121,16 @@ export default function FAQ({ darkMode }: Props) {
                   />
                 </button>
 
+                {/* Microdata was removed here: the page already publishes FAQPage JSON-LD,
+                    and duplicating the same Q&As as microdata gave two disagreeing
+                    representations (12 microdata items vs 4 JSON-LD entries). */}
                 <div
-                  itemScope
-                  itemProp="acceptedAnswer"
-                  itemType="https://schema.org/Answer"
                   className={`overflow-hidden transition-all duration-300 ${
                     openIndex === i ? 'max-h-96' : 'max-h-0'
                   }`}
                 >
                   <div className="px-6 pb-5">
                     <p
-                      itemProp="text"
                       className={`text-sm leading-relaxed ${darkMode ? 'text-slate-400' : 'text-slate-600'} ${faq.links ? 'mb-3' : ''}`}
                     >
                       {faq.a}

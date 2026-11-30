@@ -19,11 +19,8 @@ const featureRows = [
   'Quote tracking & analytics',
   'Follow-up reminders',
   'Team collaboration',
-  'CRM integration',
-  'ERP data sync',
   'Approval workflows',
   'Data export (Excel/CSV)',
-  'API access',
 ];
 
 const featureCards = [
@@ -35,8 +32,8 @@ const featureCards = [
   },
   {
     icon: Globe,
-    title: '40+ Language Support',
-    description: 'Process RFQs from global buyers in any language. Our AI extracts structured data from emails and documents in over 40 languages.',
+    title: 'Multi-Language Support',
+    description: 'Process RFQs from global buyers. The AI extracts structured data from emails and documents in multiple languages.',
     gradient: 'from-indigo-500 to-indigo-700',
   },
   {
@@ -53,14 +50,14 @@ const featureCards = [
   },
   {
     icon: Link,
-    title: 'CRM & ERP Integration',
-    description: 'Quote data syncs to Salesforce, HubSpot, Dynamics 365, and major ERP systems. No double data entry, ever.',
+    title: 'Export to Your Systems',
+    description: 'Export quote and RFQ data in CSV or Excel for import into your CRM or ERP — no retyping required.',
     gradient: 'from-indigo-600 to-blue-700',
   },
   {
     icon: Shield,
-    title: 'Enterprise Security',
-    description: 'SOC 2 Type II certified. TLS 1.3 encryption. OAuth 2.0 via Microsoft identity. GDPR compliant. Your data never trains our AI models.',
+    title: 'Data Protection',
+    description: 'TLS 1.3 encryption in transit and AES-256 at rest. OAuth 2.0 sign-in. Your data never trains our AI models.',
     gradient: 'from-blue-700 to-indigo-900',
   },
 ];
@@ -99,19 +96,19 @@ export default function Features({ darkMode }: Props) {
           <div className="fade-up flex justify-center mb-4">
             <span className={`inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-medium badge-gradient ${darkMode ? 'text-blue-300' : 'text-blue-700'}`}>
               <Check size={14} className="text-blue-500" />
-              100% Feature Parity
+              Gmail & Outlook Workflows
             </span>
           </div>
           <h2 className={`fade-up stagger-1 text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight mb-5 ${darkMode ? 'text-white' : 'text-slate-900'}`}>
-            Every Gmail Feature —{' '}
-            <span className="gradient-text">Now Inside Outlook</span>
+            The RFQ Workflow —{' '}
+            <span className="gradient-text">Inside Outlook</span>
           </h2>
           <p className={`fade-up stagger-2 text-base leading-relaxed ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
-            We built the Outlook add-in with complete feature parity — every capability available in the{' '}
+            See how the RFQ workflow maps across the{' '}
             <a href="https://rfqautopilot.com/gmail-chrome-extension-for-sales" className="text-blue-500 hover:text-blue-600 underline decoration-blue-400/40 transition-colors">
               Gmail Chrome extension for sales
             </a>{' '}
-            is available in the Microsoft Outlook quote add-in. No compromises. No missing features. No second-class experience.
+            and the Microsoft Outlook quote workflow — detection, extraction, quotation drafting, and tracking, all handled inside your inbox.
           </p>
         </div>
 
@@ -144,7 +141,7 @@ export default function Features({ darkMode }: Props) {
             {/* Table header */}
             <div className={`px-6 py-5 ${darkMode ? 'bg-slate-800' : 'bg-slate-50'} border-b ${darkMode ? 'border-slate-700' : 'border-slate-200'}`}>
               <h3 className={`text-xl font-bold mb-1 ${darkMode ? 'text-white' : 'text-slate-900'}`}>Gmail Extension vs. Outlook Add-in — Feature Comparison</h3>
-              <p className={`text-sm ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>✅ 100% feature parity — every feature, setting, and capability is identically available on both platforms.</p>
+              <p className={`text-sm ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>✅ The core RFQ workflow — detection, extraction, quotation drafting, and tracking — is available on both platforms.</p>
             </div>
             <div className="overflow-x-auto table-scroll">
               <table className={`w-full text-sm feature-table ${darkMode ? 'text-slate-300' : 'text-slate-700'}`}>

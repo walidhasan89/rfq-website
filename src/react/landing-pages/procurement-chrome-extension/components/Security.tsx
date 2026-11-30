@@ -13,7 +13,7 @@ const securityItems = [
   },
   {
     icon: Lock,
-    title: 'End-to-End Encryption',
+    title: 'Encryption in Transit & At Rest',
     description: 'Encrypted in transit with TLS 1.3 and at rest with AES-256. Your commercially sensitive procurement data stays protected at every step.',
     link: null,
     linkLabel: null,
@@ -27,17 +27,17 @@ const securityItems = [
   },
   {
     icon: Award,
-    title: 'SOC 2 Type II Certified',
-    description: 'Our infrastructure and processes are audited annually for security, availability, and confidentiality by independent auditors per AICPA standards.',
-    link: 'https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2',
-    linkLabel: 'Learn about SOC 2',
+    title: 'Human Review Before Sending',
+    description: 'Every quotation is presented as a draft for review. Prices, terms, and the final send stay with your team.',
+    link: null,
+    linkLabel: null,
   },
   {
     icon: FileCheck,
-    title: 'GDPR Compliant',
-    description: 'Full data subject rights, EU data residency options, and transparent data processing agreements available on request.',
-    link: 'https://gdpr.eu/',
-    linkLabel: 'GDPR compliance details',
+    title: 'Data Handling',
+    description: 'Email content is processed in real time and is not stored permanently. Privacy requests are handled per our privacy policy.',
+    link: null,
+    linkLabel: null,
   },
   {
     icon: Server,
@@ -84,26 +84,7 @@ export default function Security({ darkMode }: Props) {
             <span className="gradient-text">Full Transparency.</span>
           </h2>
           <p className={`text-lg ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
-            We understand that procurement data is commercially sensitive.
-            Here's exactly how RFQ AutoPilot handles your information — with full{' '}
-            <a
-              href="https://gdpr.eu/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-brand-500 hover:text-brand-600 transition-colors font-medium"
-            >
-              GDPR
-            </a>{' '}
-            and{' '}
-            <a
-              href="https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-brand-500 hover:text-brand-600 transition-colors font-medium"
-            >
-              SOC 2 Type II
-            </a>{' '}
-            compliance.
+            We understand that procurement data is commercially sensitive. Here is how RFQ AutoPilot handles your information — encryption in transit and at rest, minimal permissions, and no AI training on your data.
           </p>
         </div>
 
@@ -155,8 +136,8 @@ export default function Security({ darkMode }: Props) {
         }`}>
           <div className="flex flex-wrap items-center justify-center gap-6">
             {[
-              { label: 'SOC 2 Type II', icon: '🔒', desc: 'Annually Audited', href: 'https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2' },
-              { label: 'GDPR Compliant', icon: '🇪🇺', desc: 'EU Data Residency', href: 'https://gdpr.eu/' },
+              { label: 'Minimum Permissions', icon: '🔐', desc: 'Only What Is Needed', href: null },
+              { label: 'No Permanent Storage', icon: '🗂️', desc: 'Of Email Content', href: null },
               { label: 'TLS 1.3', icon: '🛡️', desc: 'Transit Encryption', href: null },
               { label: 'AES-256', icon: '🔐', desc: 'At-Rest Encryption', href: null },
               { label: 'Zero Data Training', icon: '🧠', desc: 'No AI Training', href: null },

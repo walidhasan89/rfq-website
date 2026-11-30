@@ -3,35 +3,24 @@ import { Check, Monitor, Shield, Layers } from 'lucide-react';
 
 interface Props { darkMode: boolean; }
 
-const outlookVersions = [
-  { version: 'Outlook for Windows (Desktop)', support: 'Full support', note: 'Classic and new Outlook' },
-  { version: 'Outlook for Mac (Desktop)', support: 'Full support', note: 'macOS 12 and later' },
-  { version: 'Outlook on the Web (OWA)', support: 'Full support', note: 'Any modern browser' },
-  { version: 'Outlook for iOS', support: 'Core features', note: 'Detection and review' },
-  { version: 'Outlook for Android', support: 'Core features', note: 'Detection and review' },
-  { version: 'Outlook 2019 (Perpetual)', support: 'Full support', note: 'With Exchange connectivity' },
-  { version: 'Outlook 2021 (Perpetual)', support: 'Full support', note: 'With Exchange connectivity' },
-  { version: 'New Outlook for Windows', support: 'Full support', note: 'Latest Microsoft release' },
+const workSurfaces = [
+  { version: 'Outlook on the web', support: 'Supported', note: 'Works alongside your existing setup' },
+  { version: 'Gmail (Google Workspace & personal)', support: 'Supported', note: 'Works inside your inbox' },
+  { version: 'Shared team inboxes', support: 'Supported', note: 'sales@, quotes@, rfq@' },
+  { version: 'Delegated & alias accounts', support: 'Supported', note: 'Common team configurations' },
 ];
 
-const m365Plans = [
-  { plan: 'Microsoft 365 Business Basic', deployment: 'User self-install or admin deploy' },
-  { plan: 'Microsoft 365 Business Standard', deployment: 'User self-install or admin deploy' },
-  { plan: 'Microsoft 365 Business Premium', deployment: 'User self-install or admin deploy' },
-  { plan: 'Microsoft 365 E3', deployment: 'Admin centralized deployment' },
-  { plan: 'Microsoft 365 E5', deployment: 'Admin centralized deployment' },
-  { plan: 'Microsoft 365 F1/F3 (Frontline)', deployment: 'Admin centralized deployment' },
-  { plan: 'Office 365 E1/E3/E5', deployment: 'Admin centralized deployment' },
-  { plan: 'Exchange Online (Standalone)', deployment: 'Admin or user install' },
+const attachmentFormats = [
+  { plan: 'PDF documents', deployment: 'Text-based and scanned (OCR)' },
+  { plan: 'Excel workbooks', deployment: '.xlsx and .csv line items' },
+  { plan: 'Word documents', deployment: '.doc and .docx RFQ files' },
+  { plan: 'Images & scans', deployment: 'Screenshots and photos of RFQs' },
 ];
 
-const msIntegrations = [
-  { name: 'Microsoft Teams', icon: '💬', items: ['RFQ notifications to Teams channels', 'Quote approval workflows in Teams', 'Bot integration for quick status checks'] },
-  { name: 'Microsoft Excel', icon: '📊', items: ['One-click export to Excel', 'Pricing workbooks sync', 'Quote comparison spreadsheets auto-generated'] },
-  { name: 'OneDrive / SharePoint', icon: '☁️', items: ['Quotes auto-saved to OneDrive', 'Shared quote library on SharePoint', 'Full version history for audit compliance'] },
-  { name: 'Power Automate', icon: '⚡', items: ['Custom workflow triggers', 'Automated stakeholder notifications', 'Third-party connectors via Power Automate'] },
-  { name: 'Dynamics 365', icon: '🔄', items: ['Quote data synced to Dynamics CRM', 'Customer records updated automatically', 'Pipeline visibility in Dynamics dashboards'] },
-  { name: 'Power BI', icon: '📈', items: ['RFQ analytics for Power BI dashboards', 'Custom KPI visualizations', 'Executive reporting on team performance'] },
+const ourSystems = [
+  { name: 'Microsoft Excel', icon: '📊', items: ['Export extracted line items to Excel', 'CSV export for your spreadsheets', 'Quote comparison sheets from your data'] },
+  { name: 'Email Attachments', icon: '📎', items: ['PDF, Excel, Word and scanned documents parsed', 'Line items extracted into a structured view', 'Low-confidence fields flagged for review'] },
+  { name: 'Quotation Drafts', icon: '📝', items: ['Quotation replies prepared as drafts', 'Your existing email signature stays in place', 'You review and send from your own address'] },
 ];
 
 export default function Compatibility({ darkMode }: Props) {
@@ -63,34 +52,15 @@ export default function Compatibility({ darkMode }: Props) {
           <div className="fade-up flex justify-center mb-4">
             <span className={`inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-medium badge-gradient ${darkMode ? 'text-blue-300' : 'text-blue-700'}`}>
               <Layers size={14} className="text-blue-500" />
-              Microsoft 365 Ecosystem
+              Email & File Workflow
             </span>
           </div>
           <h2 className={`fade-up stagger-1 text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight mb-5 ${darkMode ? 'text-white' : 'text-slate-900'}`}>
-            Built for{' '}
-            <span className="gradient-text">Microsoft 365</span>
-            {' '}— Fully Compatible
+            Works With{' '}
+            <span className="gradient-text">Your Existing Setup</span>
           </h2>
           <p className={`fade-up stagger-2 text-base leading-relaxed ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
-            Built on the{' '}
-            <a
-              href="https://learn.microsoft.com/en-us/office/dev/add-ins/outlook/outlook-add-ins-overview"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-blue-500 hover:text-blue-600 underline decoration-blue-400/40 transition-colors"
-            >
-              Microsoft Office Add-in platform
-            </a>
-            , ensuring native compatibility with every version of{' '}
-            <a
-              href="https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-business-premium"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-blue-500 hover:text-blue-600 underline decoration-blue-400/40 transition-colors"
-            >
-              Microsoft 365
-            </a>{' '}
-            and seamless integration with the broader Microsoft ecosystem your enterprise already relies on.
+            RFQ AutoPilot works with the email setup your team already uses — including Outlook on the web — alongside your existing Microsoft 365 configuration. There is nothing new for your IT team to install or configure.
           </p>
         </div>
 
@@ -104,19 +74,19 @@ export default function Compatibility({ darkMode }: Props) {
                   <Monitor size={18} className="text-white" />
                 </div>
                 <div>
-                  <h3 className={`font-bold ${darkMode ? 'text-white' : 'text-slate-900'}`}>Outlook Version Compatibility</h3>
-                  <p className={`text-xs ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>Works everywhere Outlook works</p>
+                  <h3 className={`font-bold ${darkMode ? 'text-white' : 'text-slate-900'}`}>Where RFQ AutoPilot Works</h3>
+                  <p className={`text-xs ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>Inside the tools your team already uses</p>
                 </div>
               </div>
               <div className="overflow-x-auto table-scroll">
                 <table className={`w-full text-sm ${darkMode ? 'text-slate-300' : 'text-slate-700'}`}>
                   <tbody className={`divide-y ${darkMode ? 'divide-slate-800' : 'divide-slate-100'}`}>
-                    {outlookVersions.map((row, i) => (
+                    {workSurfaces.map((row, i) => (
                       <tr key={i} className={`transition-colors ${darkMode ? 'hover:bg-slate-800/40' : 'hover:bg-blue-50/20'}`}>
                         <td className={`px-5 py-3.5 font-medium ${darkMode ? 'text-slate-200' : 'text-slate-800'}`}>{row.version}</td>
                         <td className="px-5 py-3.5">
                           <span className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold ${
-                            row.support === 'Full support'
+                            row.support === 'Supported'
                               ? darkMode ? 'bg-green-500/10 text-green-400' : 'bg-green-50 text-green-700'
                               : darkMode ? 'bg-blue-500/10 text-blue-400' : 'bg-blue-50 text-blue-700'
                           }`}>
@@ -141,14 +111,14 @@ export default function Compatibility({ darkMode }: Props) {
                   <Shield size={18} className="text-white" />
                 </div>
                 <div>
-                  <h3 className={`font-bold ${darkMode ? 'text-white' : 'text-slate-900'}`}>Microsoft 365 Plan Compatibility</h3>
-                  <p className={`text-xs ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>Every business and enterprise plan</p>
+                  <h3 className={`font-bold ${darkMode ? 'text-white' : 'text-slate-900'}`}>Attachment Formats</h3>
+                  <p className={`text-xs ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>What the extraction engine reads</p>
                 </div>
               </div>
               <div className="overflow-x-auto table-scroll">
                 <table className={`w-full text-sm ${darkMode ? 'text-slate-300' : 'text-slate-700'}`}>
                   <tbody className={`divide-y ${darkMode ? 'divide-slate-800' : 'divide-slate-100'}`}>
-                    {m365Plans.map((row, i) => (
+                    {attachmentFormats.map((row, i) => (
                       <tr key={i} className={`transition-colors ${darkMode ? 'hover:bg-slate-800/40' : 'hover:bg-blue-50/20'}`}>
                         <td className={`px-5 py-3.5 font-medium ${darkMode ? 'text-slate-200' : 'text-slate-800'}`}>{row.plan}</td>
                         <td className="px-5 py-3.5">
@@ -167,10 +137,10 @@ export default function Compatibility({ darkMode }: Props) {
         {/* Microsoft Ecosystem Integration */}
         <div className="fade-up">
           <h3 className={`text-xl font-bold text-center mb-8 ${darkMode ? 'text-white' : 'text-slate-900'}`}>
-            Connects with the <span className="gradient-text">Microsoft Tools</span> Your Team Already Uses
+            Works With <span className="gradient-text">Your Files and Systems</span>
           </h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {msIntegrations.map((integration, i) => (
+            {ourSystems.map((integration, i) => (
               <div key={i} className={`fade-up stagger-${(i % 3) + 1} card-3d p-6 rounded-2xl border transition-all duration-300 ${
                 darkMode
                   ? 'bg-slate-900/50 border-slate-800 hover:border-blue-500/30'
@@ -200,18 +170,18 @@ export default function Compatibility({ darkMode }: Props) {
               <Shield size={22} className="text-white" />
             </div>
             <div>
-              <h3 className={`text-xl font-bold mb-3 ${darkMode ? 'text-white' : 'text-slate-900'}`}>Meets Microsoft's Own Security Standards</h3>
+              <h3 className={`text-xl font-bold mb-3 ${darkMode ? 'text-white' : 'text-slate-900'}`}>How Your Data Is Handled</h3>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
                 {[
-                  'Microsoft AppSource certified',
-                  'OAuth 2.0 via Microsoft identity',
+                  'TLS 1.3 encryption in transit',
+                  'AES-256 encryption at rest',
+                  'OAuth 2.0 sign-in',
                   'No password storage',
-                  'Data residency compliant',
-                  'Conditional Access compatible',
-                  'Azure AD integration',
-                  'DLP policy aware',
-                  'SOC 2 Type II certified',
-                  'GDPR compliant',
+                  'Minimal required permissions',
+                  'No access to contacts or calendar',
+                  'RFQ content not used to train AI models',
+                  'No permanent email storage',
+                  'Human review before sending',
                 ].map((item, i) => (
                   <div key={i} className={`flex items-center gap-2 text-sm ${darkMode ? 'text-slate-300' : 'text-slate-700'}`}>
                     <Check size={13} className="text-green-500 flex-shrink-0" />

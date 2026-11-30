@@ -142,7 +142,7 @@ export default function Hero({ darkMode }: HeroProps) {
         <div className={`flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-6 text-sm font-medium ${
           darkMode ? 'text-slate-400' : 'text-slate-500'
         }`}>
-          {['Processes 1000+ RFQs daily', '98.7% extraction accuracy', 'Enterprise-grade security'].map((item) => (
+          {['Detects RFQs automatically', 'Extracts from PDF, Excel & scans', 'Human review before sending'].map((item) => (
             <span key={item} className="flex items-center gap-1.5">
               <svg className="text-blue-500 shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
                 <polyline points="20 6 9 17 4 12"/>
@@ -180,16 +180,16 @@ export default function Hero({ darkMode }: HeroProps) {
             <div className="p-6 lg:p-8">
               <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 mb-6">
                 {[
-                  { label: 'RFQs Processed Today', value: '247', change: '+34%', up: true },
-                  { label: 'Avg Processing Time', value: '2.1 min', change: '-91%', up: true },
-                  { label: 'Quotes Generated', value: '189', change: '+340%', up: true },
+                  { label: 'RFQs Processed Today', value: '247', change: 'Detected' },
+                  { label: 'Avg Processing Time', value: '2.1 min', change: 'Extracted' },
+                  { label: 'Quotes Generated', value: '189', change: 'Drafted' },
                 ].map((stat) => (
                   <div key={stat.label} className={`rounded-xl p-4 ${darkMode ? 'bg-white/[0.04] border border-white/[0.06]' : 'bg-white border border-slate-200/60'}`}>
                     <p className={`text-xs font-medium mb-1 ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>{stat.label}</p>
                     <div className="flex items-end justify-between">
                       <span className={`text-2xl font-bold ${darkMode ? 'text-white' : 'text-slate-900'}`}>{stat.value}</span>
                       <span className="text-xs font-semibold text-emerald-500 flex items-center gap-0.5">
-                        {stat.up ? '↑' : '↓'} {stat.change}
+                        {stat.change}
                       </span>
                     </div>
                   </div>
@@ -244,15 +244,15 @@ export default function Hero({ darkMode }: HeroProps) {
             style={{ animationDelay: '0.5s' }}
           >
             <p className="text-xs font-medium text-emerald-500 mb-0.5">✓ Extracted</p>
-            <p className={`text-sm font-bold ${darkMode ? 'text-white' : 'text-slate-900'}`}>98.7% accuracy</p>
+            <p className={`text-sm font-bold ${darkMode ? 'text-white' : 'text-slate-900'}`}>Structured for review</p>
           </div>
           <div className={`absolute -right-4 lg:-right-12 bottom-16 px-4 py-3 rounded-2xl shadow-xl animate-float
             ${darkMode ? 'bg-slate-800/90 border border-white/[0.08]' : 'bg-white border border-slate-200/80 shadow-slate-200/50'}
             hidden lg:block`}
             style={{ animationDelay: '1.5s' }}
           >
-            <p className="text-xs font-medium text-blue-500 mb-0.5">⚡ 12x faster</p>
-            <p className={`text-sm font-bold ${darkMode ? 'text-white' : 'text-slate-900'}`}>vs. manual</p>
+            <p className="text-xs font-medium text-blue-500 mb-0.5">⚡ Drafted</p>
+            <p className={`text-sm font-bold ${darkMode ? 'text-white' : 'text-slate-900'}`}>Ready for review</p>
           </div>
         </div>
       </div>

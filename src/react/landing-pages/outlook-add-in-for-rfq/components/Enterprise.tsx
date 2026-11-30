@@ -5,46 +5,35 @@ interface Props { darkMode: boolean; }
 
 const deploymentMethods = [
   {
-    icon: Building2,
-    emoji: '🏛️',
-    method: 'Centralized Deployment',
-    subtitle: 'IT-Managed Rollout for Entire Organization',
-    description: 'IT administrator deploys via Microsoft 365 Admin Center. Select scope: entire org, specific Azure AD groups, or individual users. Add-in appears ready-to-use in everyone\'s Outlook — no individual action required.',
-    bestFor: 'Teams of 5–100 users',
-    setup: '30 minutes',
-    benefits: ['Central control over who has access', 'Group-based deployment via Azure AD', 'Automatic updates managed centrally', 'Deployment audit trail'],
-    gradient: 'from-blue-500 to-blue-700',
-  },
-  {
     icon: User,
     emoji: '👤',
-    method: 'User Self-Service',
-    subtitle: 'Individual Users Install from AppSource',
-    description: 'User opens Outlook, clicks "Get Add-ins", searches for RFQ AutoPilot, clicks Add. Active immediately. Perfect for pilots, small teams, or individuals wanting to try the product before team rollout.',
+    method: 'Individual Setup',
+    subtitle: 'Reps Up and Running in Minutes',
+    description: 'A sales rep installs the RFQ AutoPilot browser extension and connects their email account — active immediately. Perfect for pilots, small teams, or individuals trying the product before a team rollout.',
     bestFor: '1–5 users / pilots',
-    setup: '60 seconds',
-    benefits: ['Zero IT involvement needed', 'Active immediately after install', 'Available from Outlook AppSource', 'No admin approval required'],
+    setup: 'Minutes',
+    benefits: ['No IT involvement needed', 'Active immediately after install', 'Works with your existing inbox'],
     gradient: 'from-indigo-500 to-indigo-700',
   },
   {
     icon: Settings,
     emoji: '⚙️',
-    method: 'Exchange Admin Deployment',
-    subtitle: 'Exchange Server for On-Premises & Hybrid',
-    description: 'Exchange administrator deploys via Exchange Admin Center. Supports on-premises Exchange Server 2016, 2019, and Subscription Edition, as well as hybrid Exchange deployments.',
-    bestFor: 'On-prem / hybrid orgs',
-    setup: '1–2 hours',
-    benefits: ['On-premises Exchange compatible', 'Hybrid deployment support', 'Exchange-level governance control', 'Mandatory or optional deployment'],
-    gradient: 'from-violet-500 to-violet-700',
+    method: 'Team Rollout',
+    subtitle: 'Shared Catalog, Pricing and Templates',
+    description: 'Set up shared product catalogs, pricing rules, and quotation templates so every rep quotes consistently. Our team helps with catalog import and configuration.',
+    bestFor: 'Small and mid-size teams',
+    setup: 'Guided setup',
+    benefits: ['Shared catalog and pricing rules', 'Consistent quote templates', 'Guided catalog import', 'Works across Gmail and Outlook'],
+    gradient: 'from-blue-500 to-blue-700',
   },
   {
     icon: Handshake,
     emoji: '🤝',
     method: 'Managed Enterprise Setup',
     subtitle: 'White-Glove Enterprise Setup Assistance',
-    description: 'Our enterprise team works with your IT department on deployment planning, product catalog setup, pricing configuration, pilot testing, and full org rollout — with dedicated training and ongoing account management.',
+    description: 'Our team works with your business on setup planning, product catalog configuration, pricing rules, pilot testing, and full rollout — with training and ongoing account management.',
     bestFor: '50+ users',
-    setup: '1–3 weeks',
+    setup: 'Guided rollout',
     benefits: ['Dedicated implementation specialist', 'Custom workflow configuration', 'Live user training sessions', 'Quarterly business review'],
     gradient: 'from-blue-600 to-indigo-800',
     featured: true,
@@ -52,13 +41,12 @@ const deploymentMethods = [
 ];
 
 const comparisonData = [
-  { aspect: 'Deployment control', self: 'User-level', admin: 'Admin-level', exchange: 'Admin-level', managed: 'Collaborative' },
-  { aspect: 'Ideal team size', self: '1–5 users', admin: '5–100 users', exchange: '10–500 users', managed: '50+ users' },
-  { aspect: 'IT involvement', self: 'None', admin: 'Moderate', exchange: 'High', managed: 'Shared' },
-  { aspect: 'Setup time', self: '60 seconds', admin: '30 minutes', exchange: '1–2 hours', managed: '1–3 weeks' },
-  { aspect: 'Custom configuration', self: 'Basic', admin: 'Moderate', exchange: 'Full', managed: 'Full + assisted' },
-  { aspect: 'Training included', self: 'Self-service docs', admin: 'Admin guide', exchange: 'Admin guide', managed: 'Live sessions' },
-  { aspect: 'Support level', self: 'Standard', admin: 'Standard', exchange: 'Priority', managed: 'Dedicated manager' },
+  { aspect: 'Who sets it up', self: 'You', team: 'You, with our guidance', managed: 'Our team with yours' },
+  { aspect: 'Best for', self: '1–5 users / pilots', team: 'Small and mid-size teams', managed: '50+ users' },
+  { aspect: 'Catalog & pricing setup', self: 'Self-service', team: 'Shared configuration', managed: 'Configured together' },
+  { aspect: 'Quote templates', self: 'Your own', team: 'Shared team templates', managed: 'Configured with you' },
+  { aspect: 'Training', self: 'Self-service docs', team: 'Setup guides', managed: 'Live sessions' },
+  { aspect: 'Support level', self: 'Standard', team: 'Standard', managed: 'Dedicated manager' },
 ];
 
 const securityChecklist = [
@@ -69,7 +57,7 @@ const securityChecklist = [
   { allowed: false, item: 'Does NOT request access to contacts' },
   { allowed: false, item: 'Does NOT request calendar access' },
   { allowed: false, item: 'Does NOT modify or delete existing emails' },
-  { allowed: false, item: 'Does NOT access other M365 services without explicit config' },
+  { allowed: false, item: 'Does NOT access anything outside your email workflow' },
 ];
 
 export default function Enterprise({ darkMode }: Props) {
@@ -112,16 +100,7 @@ export default function Enterprise({ darkMode }: Props) {
             <span className="gradient-text">Sales Organization</span>
           </h2>
           <p className={`fade-up stagger-2 text-base leading-relaxed ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
-            Individual sales reps can install in 60 seconds. But for enterprise teams with 10, 50, or 500 users, IT administrators need{' '}
-            <a
-              href="https://learn.microsoft.com/en-us/microsoft-365/admin/manage/centralized-deployment-of-add-ins"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-blue-500 hover:text-blue-600 underline decoration-blue-400/40 transition-colors"
-            >
-              centralized deployment
-            </a>
-            , policy control, and security oversight. RFQ AutoPilot supports every enterprise deployment model Microsoft offers. Perfect for{' '}
+            Individual sales reps can get started in minutes. Teams get shared catalogs, pricing rules, and templates — and for larger organizations our team helps with planning, pilot testing, and rollout. Perfect for{' '}
             <a
               href="https://rfqautopilot.com/rfq-software-for-manufacturers"
               className="text-blue-500 hover:text-blue-600 underline decoration-blue-400/40 transition-colors"
@@ -207,9 +186,9 @@ export default function Enterprise({ darkMode }: Props) {
                 <thead>
                   <tr className={darkMode ? 'bg-slate-800' : 'bg-slate-50'}>
                     <th className={`px-5 py-4 text-left text-xs uppercase tracking-wider ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>Aspect</th>
-                    {['Self-Service', 'Admin Center', 'Exchange Admin', 'Managed (Enterprise)'].map((h, i) => (
+                    {['Individual', 'Team Rollout', 'Managed (Enterprise)'].map((h, i) => (
                       <th key={i} className={`px-5 py-4 text-center text-xs uppercase tracking-wider ${
-                        i === 3
+                        i === 2
                           ? darkMode ? 'text-blue-400' : 'text-blue-600'
                           : darkMode ? 'text-slate-400' : 'text-slate-500'
                       }`}>{h}</th>
@@ -221,8 +200,7 @@ export default function Enterprise({ darkMode }: Props) {
                     <tr key={i} className={`transition-colors ${darkMode ? 'hover:bg-slate-800/40' : 'hover:bg-blue-50/20'}`}>
                       <td className={`px-5 py-3.5 font-medium ${darkMode ? 'text-slate-200' : 'text-slate-800'}`}>{row.aspect}</td>
                       <td className={`px-5 py-3.5 text-center text-xs ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>{row.self}</td>
-                      <td className={`px-5 py-3.5 text-center text-xs ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>{row.admin}</td>
-                      <td className={`px-5 py-3.5 text-center text-xs ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>{row.exchange}</td>
+                      <td className={`px-5 py-3.5 text-center text-xs ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>{row.team}</td>
                       <td className={`px-5 py-3.5 text-center text-xs font-semibold ${darkMode ? 'text-blue-300' : 'text-blue-700'}`}>{row.managed}</td>
                     </tr>
                   ))}

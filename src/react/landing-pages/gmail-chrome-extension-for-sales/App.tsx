@@ -8,7 +8,6 @@ import Installation from './components/Installation';
 import Pricing from './components/Pricing';
 import FAQ from './components/FAQ';
 import CTA from './components/CTA';
-import SocialProof from './components/SocialProof';
 
 export default function App() {
   const [darkMode, setDarkMode] = useState(() => {
@@ -58,7 +57,6 @@ export default function App() {
         <FAQ darkMode={darkMode} />
         <CTA darkMode={darkMode} />
       </main>
-      <SocialProof darkMode={darkMode} />
     </div>
   );
 }

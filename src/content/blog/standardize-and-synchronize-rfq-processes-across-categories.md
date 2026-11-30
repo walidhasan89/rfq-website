@@ -1,6 +1,7 @@
 ---
 title: "How to Standardize and Synchronize Your RFQ Processes Across Multiple Categories"
-description: "Learn how to standardize RFQ processes across multiple purchasing categories with consistent templates, workflows, and supplier data to improve efficiency and procurement accuracy."
+metaTitle: "Standardizing RFQ Processes Across Categories"
+description: "Learn how to standardize RFQ processes across purchasing categories with consistent templates, workflows, and supplier data to improve efficiency."
 pubDate: 2026-09-01
 author: "Walid Hasan"
 category: "RFQ Automation"
@@ -804,9 +805,9 @@ The same core workflow can support different product and service categories whil
 <!-- AUTO BLOG LINKS START -->
 ## Helpful RFQ and Procurement Resources
 
-- [RFQ automation software](https://rfqautopilot.com/rfq-automation-software/)
-- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool/)
-- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers/)
+- [RFQ automation software](https://rfqautopilot.com/rfq-automation-software)
+- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool)
+- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers)
 
 <!-- AUTO BLOG LINKS END -->
 

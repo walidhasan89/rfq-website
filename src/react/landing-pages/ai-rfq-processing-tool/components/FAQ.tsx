@@ -14,7 +14,7 @@ const faqs = [
   },
   {
     q: 'How accurate is the AI quotation generator?',
-    a: 'Our AI achieves 98.7% field extraction accuracy for standard RFQ formats, 96.2% accuracy for complex or non-standard documents, and 99.1% pricing calculation accuracy when product matches are confirmed. All AI-generated quotes are presented for human review before sending. The system flags low-confidence extractions for verification. Accuracy improves over time as the AI learns your specific catalog and customer patterns.',
+    a: 'The AI reads the request and structures each field it can identify, and every generated quote is presented for human review before sending. The system flags low-confidence extractions for verification. Accuracy improves over time as the AI learns your specific catalog and customer patterns.',
   },
   {
     q: 'Can the AI handle handwritten RFQs or scanned documents?',
@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: 'Does RFQ AutoPilot integrate with our existing systems?',
-    a: 'RFQ AutoPilot works directly within your email inbox and offers Email platform integration (Gmail, Outlook, Office 365, IMAP) — see our dedicated Outlook add-in for RFQ and Gmail Chrome extension for sales. Integrations include CRM (Salesforce, HubSpot, Zoho, Pipedrive), ERP (SAP, Oracle, Microsoft Dynamics, NetSuite), Quote/CPQ tools via API, and custom webhooks to push extracted data to any system.',
+    a: 'RFQ AutoPilot works directly inside your email workflow — Gmail, Outlook, Office 365, and IMAP accounts. Extracted data can be exported in CSV and Excel formats for import into your ERP, CRM, or quoting system. For the current list of supported integrations, contact support@rfqautopilot.com.',
   },
   {
     q: 'How does intelligent RFQ parsing handle different languages?',
@@ -30,15 +30,15 @@ const faqs = [
   },
   {
     q: 'What happens if the AI can\'t extract certain data?',
-    a: 'RFQ AutoPilot uses a confidence scoring system: High confidence (>95%) — data extracted and populated automatically; Medium confidence (80-95%) — data extracted but flagged for quick review; Low confidence (<80%) — field left blank with original text highlighted for manual entry. You always maintain control. The AI speeds up processing but doesn\'t force incorrect data into your quotes.',
+    a: 'RFQ AutoPilot uses confidence scoring. High-confidence fields are populated automatically; anything less certain is extracted but flagged for a quick review; fields the system cannot read are left blank with the original text highlighted for manual entry. You always maintain control — the AI speeds up processing but does not force uncertain data into your quotes.',
   },
   {
     q: 'How long does implementation take?',
-    a: 'Typical implementation: Day 1 — email integration and initial setup (30 minutes); Days 2-3 — product catalog import and field mapping; Week 1 — AI training on your historical RFQs; Week 2 — testing and accuracy validation; Week 3 — full deployment. Most teams are processing live RFQs with AI assistance within 7-10 days.',
+    a: 'Typical implementation: Day 1 — email integration and initial setup (30 minutes); Days 2-3 — product catalog import and field mapping; Week 1 — AI training on your historical RFQs; Week 2 — testing and accuracy validation; Week 3 — full deployment. Timing depends on catalog size and the document types you receive.',
   },
   {
     q: 'Do you store our RFQ data? What about customer privacy?',
-    a: 'Data processed within your email environment when possible. Temporary storage: extracted data cached only during active processing session. You control data retention policies. Your RFQs are NEVER used to train our AI models. All data encrypted at rest and in transit. We are SOC 2 Type II certified and GDPR compliant. Customer data privacy is contractually guaranteed.',
+    a: 'Data processed within your email environment when possible. Temporary storage: extracted data cached only during active processing session. You control data retention policies. Your RFQs are NEVER used to train our AI models. All data encrypted at rest and in transit. RFQ content is not used to train AI models, and privacy requests are handled per our privacy policy.',
   },
   {
     q: 'Can we customize which fields the AI extracts?',
@@ -69,6 +69,7 @@ function FAQItem({ faq, darkMode, index }: { faq: typeof faqs[0], darkMode: bool
     >
       <button
         onClick={() => setOpen(!open)}
+        aria-expanded={open}
         className={`w-full flex items-center justify-between gap-4 p-5 lg:p-6 text-left cursor-pointer transition-colors
           ${darkMode ? 'hover:bg-white/[0.03]' : 'hover:bg-slate-50/80'}`}
       >
@@ -83,14 +84,17 @@ function FAQItem({ faq, darkMode, index }: { faq: typeof faqs[0], darkMode: bool
           </svg>
         </span>
       </button>
-      {open && (
-        <div className={`px-5 lg:px-6 pb-5 lg:pb-6 animate-slide-down text-sm leading-relaxed
-          ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
-          <div className={`border-t pt-4 ${darkMode ? 'border-white/[0.06]' : 'border-slate-100'}`}>
-            {faq.a}
-          </div>
+      {/* Answer — kept in the DOM so it is present in the initial HTML;
+          the slide animation is re-applied when the item opens. */}
+      <div
+        style={{ display: open ? 'block' : 'none' }}
+        className={`px-5 lg:px-6 pb-5 lg:pb-6 text-sm leading-relaxed
+          ${open ? 'animate-slide-down' : ''} ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}
+      >
+        <div className={`border-t pt-4 ${darkMode ? 'border-white/[0.06]' : 'border-slate-100'}`}>
+          {faq.a}
         </div>
-      )}
+      </div>
     </div>
   );
 }

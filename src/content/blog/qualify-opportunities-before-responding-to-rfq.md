@@ -1,6 +1,7 @@
 ---
 title: "Why You Need to Qualify Opportunities Before Responding to an RFQ"
-description: "Learn why qualifying RFQ opportunities before responding helps sales teams focus on high-value prospects, improve win rates, reduce wasted effort, and increase profitability."
+metaTitle: "Qualify Opportunities Before an RFQ Response | RFQ AutoPilot"
+description: "Learn why qualifying RFQ opportunities before responding helps sales teams focus on high-value prospects, reduce wasted effort, and improve win rates."
 pubDate: 2026-10-07
 author: "Walid Hasan"
 category: "RFQ Automation"
@@ -265,7 +266,7 @@ The important point is to identify the gap before creating a full quote.
 
 A product may appear to match the request while failing an important technical requirement.
 
-For construction and [manufacturing RFQs](https://rfqautopilot.com/rfq-software-for-manufacturers/), review:
+For construction and [manufacturing RFQs](https://rfqautopilot.com/rfq-software-for-manufacturers), review:
 
 * Drawings
 * Revision numbers
@@ -757,7 +758,7 @@ Important details may be spread across:
 
 Before the opportunity can be evaluated, employees must find and organize the information.
 
-[RFQ automation](https://rfqautopilot.com/rfq-automation-software/) can help teams:
+[RFQ automation](https://rfqautopilot.com/rfq-automation-software) can help teams:
 
 * Capture incoming RFQ details
 * Structure customer and product information
@@ -805,7 +806,7 @@ Once an RFQ is qualified, the team can move into quotation preparation faster.
 <!-- AUTO BLOG LINKS START -->
 ## Helpful RFQ and Procurement Resources
 
-- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool/)
+- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool)
 
 <!-- AUTO BLOG LINKS END -->
 

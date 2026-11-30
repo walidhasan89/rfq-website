@@ -55,12 +55,22 @@ const searchPosts = allPosts.map((post) => ({
             <span class="blog-search-loader" aria-hidden="true" hidden data-blog-search-loader></span>
             <button type="button" data-blog-search-clear hidden>Clear</button>
           </div>
-          <div id="blog-live-suggestions" class="blog-search-suggestions" role="listbox" hidden data-blog-search-suggestions>
+          <div id="blog-live-suggestions" class="blog-search-suggestions" role="listbox" aria-label="Article suggestions" hidden data-blog-search-suggestions>
             <div class="blog-search-suggestions-head">
               <span data-blog-suggestions-title>Suggestions</span>
               <small data-blog-suggestions-meta></small>
             </div>
             <div class="blog-search-suggestion-list" data-blog-suggestion-list></div>
+            <div class="blog-search-suggestions-empty" hidden data-blog-suggestions-empty>
+              <span><Icon name="search" size={20} /></span>
+              <strong>No matching articles</strong>
+              <p>Try a different RFQ topic, quotation workflow, or procurement keyword.</p>
+            </div>
+            <div class="blog-search-suggestions-foot" data-blog-suggestions-foot>
+              <span><kbd>↑</kbd><kbd>↓</kbd> to navigate</span>
+              <span><kbd>Enter</kbd> to open</span>
+              <span><kbd>Esc</kbd> to close</span>
+            </div>
           </div>
         </div>
       </form>
@@ -161,6 +171,8 @@ const searchPosts = allPosts.map((post) => ({
     const suggestionList = root.querySelector('[data-blog-suggestion-list]');
     const suggestionsTitle = root.querySelector('[data-blog-suggestions-title]');
     const suggestionsMeta = root.querySelector('[data-blog-suggestions-meta]');
+    const suggestionsEmpty = root.querySelector('[data-blog-suggestions-empty]');
+    const suggestionsFoot = root.querySelector('[data-blog-suggestions-foot]');
     const browse = root.querySelector('[data-blog-browse]');
     const results = root.querySelector('[data-blog-search-results]');
     const grid = root.querySelector('[data-blog-search-grid]');
@@ -272,23 +284,38 @@ const searchPosts = allPosts.map((post) => ({
       currentSuggestions = filteredPosts.slice(0, suggestionLimit);
       activeSuggestionIndex = -1;
       suggestionList.replaceChildren();
-      suggestionsTitle.textContent = filteredPosts.length ? 'Suggestions' : 'No suggestions';
-      suggestionsMeta.textContent = query ? `${filteredPosts.length} match${filteredPosts.length === 1 ? '' : 'es'}` : '';
+      input.removeAttribute('aria-activedescendant');
 
-      if (!query || currentSuggestions.length === 0) {
-        setSuggestionsOpen(Boolean(query));
+      const hasQuery = Boolean(query);
+      const hasMatches = currentSuggestions.length > 0;
+
+      suggestionsTitle.textContent = hasMatches ? 'Suggestions' : 'No matching articles';
+      suggestionsMeta.textContent = hasQuery
+        ? `${filteredPosts.length} match${filteredPosts.length === 1 ? '' : 'es'}`
+        : '';
+      suggestionsEmpty.hidden = hasMatches;
+      suggestionList.hidden = !hasMatches;
+      suggestionsFoot.hidden = !hasMatches;
+
+      if (!hasQuery || !hasMatches) {
+        setSuggestionsOpen(hasQuery);
         return;
       }
 
       currentSuggestions.forEach((post, index) => {
-        const button = document.createElement('button');
-        button.type = 'button';
-        button.className = 'blog-search-suggestion';
-        button.setAttribute('role', 'option');
-        button.setAttribute('aria-selected', 'false');
-        button.setAttribute('data-blog-suggestion', '');
-        button.style.setProperty('--suggestion-delay', `${index * 34}ms`);
-        button.innerHTML = `
+        // A real link, so clicking a suggestion opens the article instead of
+        // only re-running the search. Also keeps middle-click, ctrl/cmd-click
+        // and the right-click context menu working.
+        const option = document.createElement('a');
+        option.href = post.href;
+        option.tabIndex = -1;
+        option.id = `blog-suggestion-${index}`;
+        option.className = 'blog-search-suggestion';
+        option.setAttribute('role', 'option');
+        option.setAttribute('aria-selected', 'false');
+        option.setAttribute('data-blog-suggestion', '');
+        option.style.setProperty('--suggestion-delay', `${index * 34}ms`);
+        option.innerHTML = `
           <span class="blog-search-suggestion-icon" aria-hidden="true">
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
           </span>
@@ -297,18 +324,12 @@ const searchPosts = allPosts.map((post) => ({
             <small>${escapeHtml(post.category)} · ${escapeHtml(post.readingTime)}</small>
           </span>
         `;
-        button.addEventListener('click', () => {
-          input.value = post.title;
-          filteredPosts = [post, ...posts.filter((item) => item.id !== post.id && scorePost(item, post.title.toLowerCase()) > 0)];
-          currentSearchPage = 1;
+        option.addEventListener('click', (event) => {
+          // Modified clicks open a new tab, so leave this page's panel alone.
+          if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
           setSuggestionsOpen(false);
-          clearButton.hidden = false;
-          browse.hidden = true;
-          results.hidden = false;
-          renderSearchResults();
-          input.focus();
         });
-        suggestionList.append(button);
+        suggestionList.append(option);
       });
 
       setSuggestionsOpen(true);
@@ -389,6 +410,7 @@ const searchPosts = allPosts.map((post) => ({
       const active = suggestionList.querySelectorAll('[data-blog-suggestion]')[activeSuggestionIndex];
       active?.classList.add('is-active');
       active?.setAttribute('aria-selected', 'true');
+      if (active?.id) input.setAttribute('aria-activedescendant', active.id);
       active?.scrollIntoView({ block: 'nearest' });
     };
 

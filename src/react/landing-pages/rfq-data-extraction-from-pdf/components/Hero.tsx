@@ -108,7 +108,7 @@ export default function Hero({ darkMode }: HeroProps) {
         {/* Trust badges */}
         <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 mb-12 fade-in-up delay-500">
           {[
-            { icon: '✓', text: '98.7% extraction accuracy' },
+            { icon: '✓', text: 'Structured extraction with review flags' },
             { icon: '✓', text: 'Handles scanned & digital PDFs' },
             { icon: '✓', text: 'Works inside Gmail & Outlook' },
           ].map((badge) => (
@@ -132,10 +132,9 @@ export default function Hero({ darkMode }: HeroProps) {
         }`}>
           <span className="text-2xl">📊</span>
           <p>
-            Sales teams spend an average of{' '}
-            <strong>34 minutes per PDF RFQ</strong> on manual data entry.
-            RFQ AutoPilot reduces that to{' '}
-            <strong>under 45 seconds</strong>.
+            PDF RFQs are read automatically —{' '}
+            <strong>line items, quantities, and delivery details</strong> are extracted into a{' '}
+            <strong>structured view your team reviews</strong> before quoting.
           </p>
         </div>
 
@@ -257,8 +256,8 @@ export default function Hero({ darkMode }: HeroProps) {
           }`}>
             <span className="text-lg">🎯</span>
             <div>
-              <p>Accuracy rate</p>
-              <p className="text-green-500 font-black">98.7%</p>
+              <p>Extraction</p>
+              <p className="text-green-500 font-black">Reviewed</p>
             </div>
           </div>
         </div>

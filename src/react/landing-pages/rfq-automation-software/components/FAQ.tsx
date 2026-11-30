@@ -28,15 +28,15 @@ const faqs = [
   },
   {
     q: 'How is RFQ AutoPilot different from CRM tools like Salesforce or HubSpot?',
-    a: 'CRM tools are designed for managing customer relationships, sales pipelines, and contact databases. They are not built to detect RFQ emails, extract data from procurement PDFs, or generate quotation responses. RFQ AutoPilot is purpose-built for the RFQ-to-quote workflow. It complements your CRM — you can export extracted RFQ data and generated quotes directly into Salesforce, HubSpot, Zoho, or any CRM via CSV export or API.',
+    a: 'CRM tools are designed for managing customer relationships, sales pipelines, and contact databases. They are not built to detect RFQ emails, extract data from procurement PDFs, or generate quotation responses. RFQ AutoPilot is purpose-built for the RFQ-to-quote workflow. It complements your CRM — extracted RFQ data and generated quotes can be exported in CSV and Excel formats for import into your CRM.',
   },
   {
     q: 'How fast can I respond to an RFQ using RFQ AutoPilot?',
-    a: 'Most users report reducing their per-RFQ response time from 45–90 minutes (manual process) to 5–12 minutes with RFQ AutoPilot. The exact time depends on the complexity of the RFQ and how much customization your quote requires. For straightforward pricing requests, some users generate and send quotes in under 3 minutes.',
+    a: 'Extraction and quotation drafting happen automatically, so the time your team spends per RFQ goes into reviewing prices and customizing the quote rather than typing data. How long that takes depends on the complexity of the RFQ.',
   },
   {
     q: 'Is my email data secure with RFQ AutoPilot?',
-    a: 'Absolutely. RFQ AutoPilot encrypts all data in transit using TLS 1.3 and at rest using AES-256 encryption. We are GDPR compliant and SOC 2 Type II certified. Your email content is processed in real time and is never stored permanently on our servers. We never share your data with third parties. You retain full control of your information at all times.',
+    a: 'Absolutely. RFQ AutoPilot encrypts all data in transit using TLS 1.3 and at rest using AES-256 encryption. Your email content is processed in real time and is never stored permanently on our servers. Data is shared only with the providers that operate the service. You retain control of your information at all times.',
   },
   {
     q: 'Can I use RFQ AutoPilot with my team?',
@@ -68,6 +68,7 @@ const FAQItem: React.FC<FAQItemProps> = ({ q, a, darkMode, isOpen, onToggle }) =
   <div className={`border-b last:border-b-0 transition-colors ${darkMode ? 'border-blue-900/30' : 'border-gray-100'}`}>
     <button
       onClick={onToggle}
+      aria-expanded={isOpen}
       className={`w-full flex items-start justify-between gap-4 py-5 px-0 text-left transition-colors ${
         darkMode ? 'hover:text-white' : 'hover:text-gray-900'
       }`}

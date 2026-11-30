@@ -63,7 +63,7 @@ const STEPS = [
     emoji: '🚀',
     title: 'One-Click Review and Send from Your Inbox',
     description:
-      'The finished quotation email appears as a draft reply in your Gmail or Outlook inbox. Review the quote, make any adjustments, and hit send. Your customer receives a professional quotation in minutes — not hours or days. You maintain full control while eliminating 90% of the manual work.',
+      'The finished quotation email appears as a draft reply in your Gmail or Outlook inbox. Review the quote, make any adjustments, and hit send. Your customer receives a professional quotation in minutes — not hours or days. You maintain full control while skipping the manual data entry.',
     bullets: [
       'Draft placed in your inbox thread for seamless conversation flow',
       'Editable fields allow quick price or quantity adjustments',

@@ -92,7 +92,7 @@ export default function FinalCTA() {
               manufacturers
             </a>
             , and{' '}
-            <a href="https://rfqautopilot.com/rfq-software-small-business" className="text-blue-200 hover:text-white underline underline-offset-2 transition-colors">
+            <a href="https://rfqautopilot.com/rfq-automation-software" className="text-blue-200 hover:text-white underline underline-offset-2 transition-colors">
               small businesses
             </a>{' '}
             worldwide.

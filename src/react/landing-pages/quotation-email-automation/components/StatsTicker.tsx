@@ -4,17 +4,18 @@ interface StatsTickerProps {
   darkMode: boolean;
 }
 
+// Capability ticker. Replaces outcome metrics that could not be substantiated.
 const ITEMS = [
-  { icon: Zap, text: '11x Faster Quote Response' },
-  { icon: TrendingUp, text: '34% Higher Win Rate' },
-  { icon: Clock, text: 'Average 4 Min Per Quote' },
-  { icon: Users, text: '500+ Sales Teams' },
-  { icon: Shield, text: 'Enterprise-Grade Security' },
-  { icon: Star, text: '4.8/5 Average Rating' },
-  { icon: Zap, text: '92% Fewer Quotation Errors' },
-  { icon: TrendingUp, text: '4.5 Hours Saved Daily' },
-  { icon: Clock, text: '100% Formatting Consistency' },
+  { icon: Zap, text: 'RFQ Detection in Your Inbox' },
+  { icon: TrendingUp, text: 'Line Item Extraction' },
+  { icon: Clock, text: 'Drafts Prepared for Review' },
   { icon: Users, text: 'Gmail & Outlook Support' },
+  { icon: Shield, text: 'Minimal Required Permissions' },
+  { icon: Star, text: 'Free Plan Available' },
+  { icon: Zap, text: 'Catalog Matching' },
+  { icon: TrendingUp, text: 'Customer-Specific Pricing' },
+  { icon: Clock, text: 'Consistent Quote Templates' },
+  { icon: Users, text: 'Human Review Before Sending' },
   { icon: Shield, text: '14-Day Free Trial' },
   { icon: Star, text: 'No Credit Card Required' },
 ];

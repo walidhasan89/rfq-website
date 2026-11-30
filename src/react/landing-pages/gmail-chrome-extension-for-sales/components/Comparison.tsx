@@ -6,13 +6,13 @@ interface ComparisonProps {
 
 const tableRows = [
   { factor: 'Where you work', standalone: 'Separate web application', autopilot: 'Inside Gmail — your existing workspace', highlight: true },
-  { factor: 'Setup time', standalone: '2-4 weeks implementation', autopilot: '30 seconds Chrome install', highlight: true },
+  { factor: 'Setup time', standalone: 'Longer implementation cycles', autopilot: '30 seconds Chrome install', highlight: true },
   { factor: 'Learning curve', standalone: 'New platform, new interface', autopilot: 'Gmail interface your team already knows', highlight: false },
   { factor: 'Email forwarding', standalone: 'Yes — forward RFQs to the platform', autopilot: 'No — processes emails where they arrive', highlight: true },
   { factor: 'Context switching', standalone: 'Constant tab switching', autopilot: 'Zero — everything in one tab', highlight: false },
   { factor: 'Email continuity', standalone: 'Broken — replies from external system', autopilot: 'Preserved — quotes sent as Gmail replies', highlight: false },
-  { factor: 'Team adoption rate', standalone: '40-60%', autopilot: '90%+', highlight: true },
-  { factor: 'Monthly cost', standalone: '$200-$500+/user/month', autopilot: 'Free plan · $14.99–$29.99/month', highlight: true },
+  { factor: 'Adoption effort', standalone: 'Team must change tools', autopilot: 'Works in the tool they already use', highlight: true },
+  { factor: 'Monthly cost', standalone: 'Varies by vendor and seat count', autopilot: 'Free plan · $14.99–$29.99/month', highlight: true },
   { factor: 'IT involvement', standalone: 'Usually required', autopilot: 'Self-service installation', highlight: false },
   { factor: 'Data security', standalone: 'Data stored on third-party servers', autopilot: 'Processes within Gmail environment', highlight: false },
 ];
@@ -144,11 +144,8 @@ export default function Comparison({ darkMode }: ComparisonProps) {
         }`}>
           <div className="text-4xl mb-4">💡</div>
           <blockquote className={`text-base sm:text-lg font-medium italic max-w-2xl mx-auto mb-4 ${darkMode ? 'text-slate-300' : 'text-slate-700'}`}>
-            "The best sales technology is invisible. It enhances what reps already do rather than forcing them into new workflows. In-inbox tools consistently show 2-3x higher adoption rates than standalone platforms."
+            "The best sales technology is invisible — it enhances what reps already do rather than forcing them into new workflows. That is why RFQ AutoPilot lives inside Gmail instead of asking your team to adopt another platform."
           </blockquote>
-          <p className={`text-sm font-semibold mb-4 ${darkMode ? 'text-blue-400' : 'text-blue-600'}`}>
-            — <a href="https://www.gartner.com/en/sales/topics/sales-technology" target="_blank" rel="noopener noreferrer" className={`underline underline-offset-2 transition-colors ${darkMode ? 'hover:text-blue-300' : 'hover:text-blue-700'}`}>Sales Technology Research, Gartner</a>
-          </p>
         </div>
 
         {/* Related Resources */}

@@ -55,7 +55,7 @@ const steps = [
     description:
       'With your RFQ data extracted, our AI quotation engine drafts professional, accurate quotation responses in seconds. Choose from customizable templates, adjust pricing and terms, and send — all without leaving your inbox.',
     detail: 'Suggests pricing from historical patterns, auto-fills product details & delivery terms, generates branded cover emails, and supports multiple currencies and international Incoterms.',
-    highlight: '45–60 minutes per RFQ → under 10 minutes. Respond faster. Win more deals.',
+    highlight: 'Extraction and quotation drafting handled for you.',
     color: 'cyan',
     link: 'https://rfqautopilot.com/quotation-email-automation',
     linkLabel: 'Quotation Email Automation →',
@@ -88,7 +88,7 @@ const HowItWorks: React.FC<HowItWorksProps> = ({ darkMode }) => {
           <p className={`text-lg max-w-2xl mx-auto leading-relaxed ${darkMode ? 'text-gray-400' : 'text-gray-600'}`}>
             From the moment a request lands in your inbox to the moment your quotation goes out — our{' '}
             <a href="https://rfqautopilot.com/rfq-automation-software" className={`underline underline-offset-2 hover:text-blue-500 transition-colors duration-200 ${darkMode ? 'text-gray-300 decoration-gray-600' : 'text-gray-700 decoration-gray-400'}`}>RFQ automation software</a>{' '}
-            makes everything faster, smarter, and error-free.
+            makes the process faster and more consistent.
           </p>
         </div>
 

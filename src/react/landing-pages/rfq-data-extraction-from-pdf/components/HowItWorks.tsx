@@ -167,7 +167,7 @@ export default function HowItWorks({ darkMode }: HowItWorksProps) {
           }`}>
             <span className="text-2xl">⚡</span>
             <p className={`text-sm font-medium ${darkMode ? 'text-blue-300' : 'text-blue-700'}`}>
-              <strong>Average PDF processing time:</strong> 8–15 seconds for standard documents, 30–60 seconds for complex multi-page RFQs
+              <strong>Handling:</strong> structured extraction for standard documents and complex multi-page RFQs alike
             </p>
           </div>
         </div>

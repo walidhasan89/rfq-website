@@ -11,14 +11,14 @@ const immediateFeatures = [
   { icon: FileText, text: 'One-click quote generation as Outlook reply drafts' },
   { icon: BarChart3, text: 'Quote tracking dashboard inside the Outlook sidebar' },
   { icon: Palette, text: 'Branded templates matching your company identity' },
-  { icon: Link2, text: 'Microsoft 365 integration with Teams, Excel, OneDrive, and Dynamics' },
+  { icon: Link2, text: 'CSV and Excel export of extracted data' },
 ];
 
 const trustElements = [
-  { icon: Star, text: '4.8/5 average rating', subtext: '⭐⭐⭐⭐⭐' },
-  { icon: Shield, text: 'Microsoft AppSource certified', subtext: '✅ Reviewed by Microsoft' },
+  { icon: Star, text: 'Designed for Outlook sales teams', subtext: '📬 Inbox-native workflow' },
+  { icon: Shield, text: 'Encryption in transit & at rest', subtext: '🔒 Your data protected' },
   { icon: Zap, text: 'No credit card for free plan', subtext: '💳 Start instantly' },
-  { icon: Check, text: 'SOC 2 Type II certified', subtext: '🔒 Enterprise security' },
+  { icon: Check, text: 'Human review before sending', subtext: '🧾 You approve every quote' },
 ];
 
 export default function CTASection({ darkMode }: Props) {
@@ -169,18 +169,16 @@ export default function CTASection({ darkMode }: Props) {
           </div>
         </div>
 
-        {/* Guarantee */}
+        {/* Review note */}
         <div className={`mt-10 p-8 rounded-3xl border text-center fade-up ${
           darkMode ? 'bg-slate-900/40 border-slate-800' : 'bg-white border-slate-200 shadow-sm'
         }`}>
           <div className="text-4xl mb-4">🛡️</div>
           <h3 className={`text-xl font-bold mb-3 ${darkMode ? 'text-white' : 'text-slate-900'}`}>
-            Enterprise Satisfaction Guarantee
+            Human Review Before Sending
           </h3>
           <p className={`text-sm leading-relaxed max-w-2xl mx-auto ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
-            Deploy RFQ AutoPilot across your Outlook team. If your average quote processing time does not decrease by at least{' '}
-            <strong className={darkMode ? 'text-white' : 'text-slate-900'}>50% within 30 days</strong>, our enterprise team will provide a dedicated optimization session for your specific workflow, catalog, and pricing structure —{' '}
-            <strong className={darkMode ? 'text-white' : 'text-slate-900'}>completely free</strong>.
+            Every quotation RFQ AutoPilot prepares is presented as a draft for review. Prices, terms, and the final send stay with your team.
           </p>
         </div>
       </div>

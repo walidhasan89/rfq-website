@@ -1,6 +1,7 @@
 ---
 title: "How to Write a Professional RFQ: A Complete Guide for Small Businesses"
-description: "Learn how to write a professional RFQ that helps suppliers provide accurate quotations, reduces procurement delays, and improves purchasing decisions for small businesses."
+metaTitle: "How to Write a Professional RFQ | RFQ AutoPilot"
+description: "Learn how to write a professional RFQ that helps suppliers quote accurately, reduces procurement delays, and improves purchasing decisions."
 pubDate: 2026-07-20
 author: "Walid Hasan"
 category: "RFQ Automation"
@@ -784,9 +785,9 @@ The result is:
 <!-- AUTO BLOG LINKS START -->
 ## Helpful RFQ and Procurement Resources
 
-- [RFQ automation software](https://rfqautopilot.com/rfq-automation-software/)
-- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool/)
-- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers/)
+- [RFQ automation software](https://rfqautopilot.com/rfq-automation-software)
+- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool)
+- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers)
 
 <!-- AUTO BLOG LINKS END -->
 

@@ -39,7 +39,7 @@ const features = [
     title: 'AI-Powered Quotation Generation',
     description: 'Generate complete, professional quotation responses using AI. Customize templates with your branding, product catalog, terms & conditions, and pricing. AI learns from past quotations to improve accuracy.',
     badge: 'Generative AI',
-    link: 'https://rfqautopilot.com/ai-rfq-generator',
+    link: 'https://rfqautopilot.com/ai-rfq-processing-tool',
     linkLabel: 'AI Quote Generator →',
   },
   {
@@ -72,9 +72,9 @@ const features = [
         <path strokeLinecap="round" strokeLinejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
       </svg>
     ),
-    title: 'Export & Integration',
-    description: 'Export extracted RFQ data and generated quotes to CSV, Excel, or directly into your CRM and ERP systems. Compatible with Salesforce, HubSpot, Zoho CRM, SAP, and QuickBooks via CSV import or API.',
-    badge: 'CRM Ready',
+    title: 'Export Your Data',
+    description: 'Export extracted RFQ data and generated quotes to CSV or Excel for import into your CRM or ERP systems.',
+    badge: 'Export Ready',
     link: 'https://rfqautopilot.com/procurement-chrome-extension',
     linkLabel: 'Procurement Extension →',
   },

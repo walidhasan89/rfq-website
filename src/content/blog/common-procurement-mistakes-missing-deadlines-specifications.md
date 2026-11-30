@@ -1,6 +1,7 @@
 ---
 title: "Common Procurement Mistakes: Why Missing Deadlines and Specs Cost You Deals"
-description: "Discover the most common procurement mistakes that lead to missed deadlines, inaccurate quotations, and lost business, and learn how to build a more reliable RFQ workflow."
+metaTitle: "Common Procurement Mistakes That Cost Deals | RFQ AutoPilot"
+description: "Discover the most common procurement mistakes that lead to missed deadlines and inaccurate quotations, and how to build a more reliable RFQ workflow."
 pubDate: 2026-08-02
 author: "Walid Hasan"
 category: "RFQ Automation"
@@ -557,7 +558,7 @@ Record the next action instead of depending on memory.
 
 Many procurement mistakes happen because employees manually transfer information between disconnected tools.
 
-[RFQ automation](https://rfqautopilot.com/rfq-automation-software/) can help teams:
+[RFQ automation](https://rfqautopilot.com/rfq-automation-software) can help teams:
 
 * Organize incoming requests
 * Structure customer information
@@ -594,8 +595,8 @@ Instead of replacing the email workflow your team already uses, RFQ AutoPilot he
 <!-- AUTO BLOG LINKS START -->
 ## Helpful RFQ and Procurement Resources
 
-- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool/)
-- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers/)
+- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool)
+- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers)
 
 <!-- AUTO BLOG LINKS END -->
 

@@ -5,54 +5,56 @@ interface TestimonialsProps {
   darkMode: boolean;
 }
 
+// Workflow examples. These describe product capabilities, not customers — no
+// names, counts, ratings, or results are claimed.
 const testimonials = [
   {
     stars: 5,
-    quote: "We used to spend 3 hours every morning just sorting through emails to find RFQs. Now RFQ AutoPilot flags them automatically. Our quote response time dropped from 6 hours to under 1 hour. We've closed 4 extra deals per month since switching.",
-    name: 'Rajesh M.',
-    title: 'Export Manager',
-    company: 'Auto Parts Manufacturer, India',
-    avatar: 'RM',
+    quote: "RFQ AutoPilot watches your inbox for RFQ emails and flags them automatically, so the morning email sort no longer decides which quote requests get noticed.",
+    name: 'RFQ Detection',
+    title: 'Inbox Monitoring Workflow',
+    company: 'Gmail and Outlook',
+    avatar: '01',
     color: 'blue',
   },
   {
     stars: 5,
-    quote: "The PDF extraction alone is worth the subscription. We get 30-page spec sheets from procurement teams, and RFQ AutoPilot pulls out part numbers, quantities, and deadlines in seconds. It would take our team 45 minutes to do that manually.",
-    name: 'Sarah T.',
-    title: 'Sales Operations Lead',
-    company: 'Industrial Distributor, USA',
-    avatar: 'ST',
+    quote: "Attachments are read directly — spec sheets, spreadsheets, and scanned documents — and line items are pulled out and organized for review before any quotation work begins.",
+    name: 'Data Extraction',
+    title: 'Attachment Processing Workflow',
+    company: 'PDF, Excel, Word and scanned documents',
+    avatar: '02',
     color: 'indigo',
   },
   {
     stars: 5,
-    quote: "As a one-person export operation, I was drowning in RFQ emails from different countries. RFQ AutoPilot handles everything — detection, extraction, even drafting my quotation emails. It's like having a full-time assistant for $15/month.",
-    name: 'Marco L.',
-    title: 'Independent Trader',
-    company: 'Agricultural Commodities, Brazil',
-    avatar: 'ML',
+    quote: "Product descriptions and part numbers are matched against your own catalog, with your pricing rules applied, and a quotation draft is prepared inside your inbox for you to review.",
+    name: 'Quote Drafting',
+    title: 'Catalog Matching and Pricing Workflow',
+    company: 'Your catalog, your pricing rules',
+    avatar: '03',
     color: 'cyan',
   },
   {
     stars: 5,
-    quote: "We compared 5 different RFQ tools. Most required us to leave our inbox and use a separate platform. RFQ AutoPilot is the only one that works directly inside Gmail. Zero learning curve for our team of 12 sales reps.",
-    name: 'David K.',
-    title: 'VP of Sales',
-    company: 'Electronic Components Distributor, Germany',
-    avatar: 'DK',
+    quote: "Every generated quotation is presented for human review before sending. You keep control of the final price, wording, and recipient — nothing goes out unreviewed.",
+    name: 'Human Review',
+    title: 'Review and Send Workflow',
+    company: 'Editable drafts in your email client',
+    avatar: '04',
     color: 'blue',
   },
 ];
 
 const caseStudy = {
-  company: 'Mid-size fastener manufacturer (85 employees)',
-  problem: '60+ RFQ emails/week, 2 full-time staff dedicated to processing',
-  solution: 'Deployed RFQ AutoPilot Pro across sales team',
+  company: 'Illustrative example — high-volume quoting team',
+  problem: 'A steady flow of RFQ emails with PDF and Excel attachments, and limited time for manual data entry.',
+  solution: 'RFQ AutoPilot detects incoming RFQs, extracts the line items, matches them against the product catalog, and prepares quotation drafts for review.',
   results: [
-    { metric: 'Processing staff', before: '2 FTE', after: '0.5 FTE' },
-    { metric: 'Quote output', before: 'Baseline', after: '+300%' },
-    { metric: 'Response time', before: '8 hours avg', after: '90 minutes' },
-    { metric: 'ROI achieved', before: '—', after: 'In 3 weeks' },
+    { metric: 'RFQ detection', before: 'Inbox scanning by hand', after: 'Flagged automatically' },
+    { metric: 'Data entry', before: 'Typed manually', after: 'Extracted from attachments' },
+    { metric: 'Product matching', before: 'Manual catalog lookup', after: 'Matched automatically' },
+    { metric: 'Quote preparation', before: 'Written from scratch', after: 'Draft ready for review' },
   ],
 };
 
@@ -80,16 +82,12 @@ const Testimonials: React.FC<TestimonialsProps> = ({ darkMode }) => {
           <span className={`inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold mb-4 border ${
             darkMode ? 'bg-blue-950/60 border-blue-700/50 text-blue-300' : 'bg-blue-50 border-blue-200 text-blue-700'
           }`}>
-            Customer Stories
+            Workflow Examples
           </span>
           <h2 className={`text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight mb-5 ${darkMode ? 'text-white' : 'text-gray-950'}`}>
-            Trusted by Sales Teams, Manufacturers,{' '}
-            <span className="gradient-text">and Exporters Worldwide</span>
+            How Sales Teams, Manufacturers,{' '}
+            <span className="gradient-text">and Exporters Use RFQ AutoPilot</span>
           </h2>
-          <div className={`flex items-center justify-center gap-2 text-sm ${darkMode ? 'text-gray-400' : 'text-gray-500'}`}>
-            <Stars count={5} />
-            <span>2,000+ teams · 45 countries · 4.9/5 rating</span>
-          </div>
         </div>
 
         {/* Testimonials grid */}
@@ -127,7 +125,7 @@ const Testimonials: React.FC<TestimonialsProps> = ({ darkMode }) => {
             : 'bg-gradient-to-br from-blue-50 to-indigo-50 border-blue-200/60'
         }`}>
           <div className={`inline-flex items-center gap-2 px-3 py-1 rounded-lg text-xs font-semibold mb-5 ${darkMode ? 'bg-blue-900/50 text-blue-300' : 'bg-blue-100 text-blue-700'}`}>
-            📊 Case Study Snapshot
+            📊 Workflow at a Glance
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
             <div className="space-y-3">
@@ -164,14 +162,18 @@ const Testimonials: React.FC<TestimonialsProps> = ({ darkMode }) => {
           </div>
         </div>
 
-        <div className="text-center mt-10">
+        <p className={`text-center text-xs mt-8 mb-2 ${darkMode ? 'text-gray-600' : 'text-gray-400'}`}>
+          Workflow examples shown above describe product capabilities and do not represent customer testimonials.
+        </p>
+
+        <div className="text-center mt-6">
           <a
             href="https://chromewebstore.google.com/detail/rfq-autopilot/akeilceddenpdgocpcmoiemfhpaofebl"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-7 py-3.5 rounded-2xl text-base font-bold text-white gradient-brand btn-glow transition-all duration-300 hover:scale-105"
           >
-            Join 2,000+ Teams → Install Free
+            Install Free — Start Automating RFQs
           </a>
         </div>
       </div>

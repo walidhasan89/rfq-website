@@ -1,6 +1,7 @@
 ---
 title: "5 Things Every Manufacturing RFQ Must Include for Accurate Quotes"
-description: "Learn the five essential elements every manufacturing RFQ should include to help suppliers provide accurate pricing, reduce clarification emails, and speed up the quotation process."
+metaTitle: "Manufacturing RFQ: 5 Must-Have Elements | RFQ AutoPilot"
+description: "Learn the five essential elements every manufacturing RFQ should include to help suppliers price accurately, reduce clarification emails, and speed up quoting."
 pubDate: 2026-07-17
 author: "Walid Hasan"
 category: "RFQ Automation"
@@ -28,7 +29,7 @@ Here are the five things every manufacturing RFQ should include.
 
 It normally includes technical specifications, quantities, quality requirements, delivery expectations, and submission instructions.
 
-[Manufacturing RFQs](https://rfqautopilot.com/rfq-software-for-manufacturers/) are commonly used for:
+[Manufacturing RFQs](https://rfqautopilot.com/rfq-software-for-manufacturers) are commonly used for:
 
 * CNC-machined parts
 * Sheet metal fabrication
@@ -790,7 +791,7 @@ This creates several problems:
 * Slow quote turnaround
 * Inconsistent quotation documents
 
-[RFQ automation](https://rfqautopilot.com/rfq-automation-software/) can reduce the repetitive parts of this process.
+[RFQ automation](https://rfqautopilot.com/rfq-automation-software) can reduce the repetitive parts of this process.
 
 A lightweight tool can help teams:
 
@@ -835,7 +836,7 @@ The result is:
 <!-- AUTO BLOG LINKS START -->
 ## Helpful RFQ and Procurement Resources
 
-- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool/)
+- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool)
 
 <!-- AUTO BLOG LINKS END -->
 

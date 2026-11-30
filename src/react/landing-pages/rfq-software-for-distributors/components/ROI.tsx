@@ -11,11 +11,12 @@ const TIME_SAVINGS = [
   { activity: 'Formatting & proofreading', manual: '1.5 hrs', auto: '5 min', saved: '1 hr 25 min' },
 ];
 
+// Capability cards. Replaces outcome metrics that could not be substantiated.
 const STATS = [
-  { icon: '📊', stat: '35–50%', label: 'of RFQ awards go to the first respondent' },
-  { icon: '⚡', stat: '11x', label: 'faster average response with RFQ AutoPilot' },
-  { icon: '🏆', stat: '28–34%', label: 'win rate improvement reported' },
-  { icon: '💰', stat: '$540K+', label: 'average revenue increase per year' },
+  { icon: '📥', stat: 'Automatic', label: 'RFQ detection in Gmail and Outlook' },
+  { icon: '📄', stat: 'Multi-format', label: 'Extraction from emails and attachments' },
+  { icon: '🧾', stat: 'Reviewed', label: 'Quotation drafts with human sign-off' },
+  { icon: '📊', stat: 'Tracked', label: 'Quote status visible in the dashboard' },
 ];
 
 export default function ROI({ dark }: Props) {
@@ -89,7 +90,7 @@ export default function ROI({ dark }: Props) {
             <h3 className={`text-2xl font-bold mb-6 ${dark ? 'text-white' : 'text-slate-900'}`}>
               Daily Time Comparison
               <span className={`block text-sm font-normal mt-1 ${dark ? 'text-slate-400' : 'text-slate-500'}`}>
-                Team processing 25 RFQs/day
+                Illustrative example — team processing 25 RFQs/day
               </span>
             </h3>
             <div className={`rounded-2xl overflow-hidden border ${dark ? 'border-slate-700/50' : 'border-slate-200 shadow-sm'}`}>
@@ -121,25 +122,25 @@ export default function ROI({ dark }: Props) {
               </table>
             </div>
             <p className={`text-xs mt-3 text-center ${dark ? 'text-slate-500' : 'text-slate-400'}`}>
-              Monthly saved: 264+ hours | Annual saved: 3,168+ hours
+              Illustrative estimates of team handling time — not measured customer results.
             </p>
           </div>
 
           {/* ROI Calculator */}
           <div className="reveal-right">
             <h3 className={`text-2xl font-bold mb-6 ${dark ? 'text-white' : 'text-slate-900'}`}>
-              Monthly ROI Estimate
+              What Happens at Each Step
               <span className={`block text-sm font-normal mt-1 ${dark ? 'text-slate-400' : 'text-slate-500'}`}>
-                Based on industry averages
+                Inside your existing email client
               </span>
             </h3>
             <div className={`rounded-2xl border overflow-hidden ${dark ? 'border-slate-700/50' : 'border-slate-200 shadow-sm'}`}>
               {[
-                { label: 'Time saved', calc: '25 RFQs × 38 min × 22 days', value: '348 hrs/mo', color: 'blue' },
-                { label: 'Labor cost saved', calc: '348 hours × $35/hour', value: '$12,180/mo', color: 'green' },
-                { label: 'Additional quotes', calc: '5x more daily capacity', value: '2,750 more/mo', color: 'indigo' },
-                { label: 'Revenue from speed', calc: '34% win rate improvement', value: '$45,000+/mo', color: 'purple' },
-                { label: 'Error reduction', calc: 'Eliminate 2–4% margin leakage', value: '$8,000+/mo', color: 'teal' },
+                { label: 'RFQ arrives', calc: 'Detected and flagged in your inbox', value: 'Automatic' },
+                { label: 'Attachments', calc: 'Line items extracted from PDF, Excel and Word', value: 'Structured' },
+                { label: 'Catalog matching', calc: 'Buyer descriptions matched to your SKUs', value: 'Your catalog' },
+                { label: 'Pricing', calc: 'Customer-specific pricing rules applied', value: 'Your rules' },
+                { label: 'Quotation', calc: 'Draft prepared for review before sending', value: 'Human-reviewed' },
               ].map(row => (
                 <div key={row.label} className={`flex items-center justify-between px-5 py-3.5 border-b last:border-0 ${
                   dark ? 'border-slate-700/50' : 'border-slate-100'
@@ -148,16 +149,16 @@ export default function ROI({ dark }: Props) {
                     <p className={`text-sm font-semibold ${dark ? 'text-slate-200' : 'text-slate-800'}`}>{row.label}</p>
                     <p className={`text-xs ${dark ? 'text-slate-500' : 'text-slate-400'}`}>{row.calc}</p>
                   </div>
-                  <span className={`text-sm font-bold gradient-text`}>{row.value}</span>
+                  <span className={`text-sm font-bold gradient-text text-right`}>{row.value}</span>
                 </div>
               ))}
               <div className={`px-5 py-4 ${dark ? 'bg-blue-500/10' : 'bg-blue-50'}`}>
                 <div className="flex items-center justify-between">
-                  <p className={`font-extrabold text-base ${dark ? 'text-white' : 'text-slate-900'}`}>Total Monthly Impact</p>
-                  <p className="text-xl font-extrabold gradient-text">$65,000+</p>
+                  <p className={`font-extrabold text-base ${dark ? 'text-white' : 'text-slate-900'}`}>Ready to try it on your own RFQs?</p>
+                  <p className="text-lg font-extrabold gradient-text">Start Free</p>
                 </div>
                 <p className={`text-xs mt-1 ${dark ? 'text-slate-400' : 'text-slate-500'}`}>
-                  vs. RFQ AutoPilot cost: $14.99–$29.99/mo → <span className="font-bold text-green-500">2,000x+ ROI</span>
+                  Free plan available · no credit card required
                 </p>
               </div>
             </div>
@@ -171,14 +172,14 @@ export default function ROI({ dark }: Props) {
           <p className="font-semibold mb-2">📚 Industry Research &amp; Sources:</p>
           <div className="flex flex-wrap gap-x-6 gap-y-1">
             <a href="https://www.mckinsey.com/industries/advanced-electronics/our-insights/distribution-sales-productivity" target="_blank" rel="noopener noreferrer" className={`underline underline-offset-2 transition-colors ${dark ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>McKinsey — Distribution Sales Productivity</a>
-            <a href="https://www.naw.org/research-and-resources" target="_blank" rel="noopener noreferrer" className={`underline underline-offset-2 transition-colors ${dark ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>NAW Research &amp; Resources</a>
+            <a href="https://www.naw.org/research-reports/" target="_blank" rel="noopener noreferrer" className={`underline underline-offset-2 transition-colors ${dark ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>NAW Research &amp; Resources</a>
             <a href="https://www.supplychaindigital.com/procurement" target="_blank" rel="noopener noreferrer" className={`underline underline-offset-2 transition-colors ${dark ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>Supply Chain Digital — Procurement</a>
             <a href="https://www.distributiongroup.com/best-practices" target="_blank" rel="noopener noreferrer" className={`underline underline-offset-2 transition-colors ${dark ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>Distribution Group — Best Practices</a>
             <a href="https://www.gartner.com/en/supply-chain/topics/distribution-operations" target="_blank" rel="noopener noreferrer" className={`underline underline-offset-2 transition-colors ${dark ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>Gartner — Distribution Operations</a>
           </div>
         </div>
 
-        {/* Testimonial */}
+        {/* Workflow example */}
         <div className={`reveal rounded-2xl p-6 lg:p-10 border ${
           dark
             ? 'bg-gradient-to-br from-blue-500/5 to-indigo-500/5 border-blue-500/20'
@@ -201,13 +202,16 @@ export default function ROI({ dark }: Props) {
                 ))}
               </div>
               <blockquote className={`text-base sm:text-lg font-medium mb-4 italic ${dark ? 'text-slate-200' : 'text-slate-800'}`}>
-                "We process 40 RFQs a day across our 3 branches. Before RFQ AutoPilot, we needed 6 people dedicated to quoting. Now 2 people handle the same volume in half the time — and our response speed went from next-day to same-hour. Our win rate jumped 31% in the first quarter."
+                "RFQs arrive flagged, line items are pulled out of the attachments, and your pricing rules are applied. The team reviews the draft, adjusts if needed, and sends from their own address."
               </blockquote>
               <p className={`text-sm font-semibold ${dark ? 'text-slate-400' : 'text-slate-500'}`}>
-                — VP of Sales, Regional Industrial Distributor
+                — Workflow example: how a distributor team uses RFQ AutoPilot
               </p>
             </div>
           </div>
+          <p className={`text-center text-xs mt-8 ${dark ? 'text-slate-600' : 'text-slate-400'}`}>
+            Workflow examples shown above describe product capabilities and do not represent customer testimonials.
+          </p>
         </div>
       </div>
     </section>

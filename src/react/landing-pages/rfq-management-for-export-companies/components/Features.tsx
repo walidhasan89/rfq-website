@@ -293,10 +293,10 @@ const Features: React.FC<FeaturesProps> = ({ darkMode }) => {
         }`}>
           <div className={`px-8 py-6 border-b ${darkMode ? 'border-white/10' : 'border-gray-100'}`}>
             <h3 className={`text-xl font-bold ${darkMode ? 'text-white' : 'text-gray-900'}`}>
-              Detection Accuracy by Email Origin
+              How RFQs Are Handled by Email Origin
             </h3>
             <p className={`text-sm mt-1 ${darkMode ? 'text-gray-400' : 'text-gray-500'}`}>
-              Industry-leading accuracy across all major trading regions. Supporting{' '}
+              RFQs arrive in different languages, formats, and email styles depending on the region — here is how each is handled. Supporting{' '}
               <a href="https://www.trade.gov/export-solutions" target="_blank" rel="noopener noreferrer" className={`font-semibold underline underline-offset-2 ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>
                 U.S. export solutions
               </a>{' '}
@@ -312,36 +312,28 @@ const Features: React.FC<FeaturesProps> = ({ darkMode }) => {
               <thead>
                 <tr className={`text-xs uppercase tracking-wider ${darkMode ? 'bg-white/5 text-gray-400' : 'bg-gray-50 text-gray-500'}`}>
                   <th className="px-6 py-3 text-left font-semibold">Region</th>
-                  <th className="px-6 py-3 text-left font-semibold">Detection Accuracy</th>
+                  <th className="px-6 py-3 text-left font-semibold">How It's Handled</th>
                   <th className="px-6 py-3 text-left font-semibold hidden sm:table-cell">Languages</th>
                   <th className="px-6 py-3 text-left font-semibold hidden md:table-cell">Notes</th>
                 </tr>
               </thead>
               <tbody className={`divide-y ${darkMode ? 'divide-white/5' : 'divide-gray-100'}`}>
                 {[
-                  { region: '🇺🇸 North America', accuracy: '99.1%', langs: 'English, Spanish, French', notes: 'Standard formats', color: 'green' },
-                  { region: '🇪🇺 Europe', accuracy: '98.7%', langs: '15+ European languages', notes: 'Formal procurement style', color: 'blue' },
-                  { region: '🇸🇦 Middle East', accuracy: '97.9%', langs: 'Arabic, English, Farsi', notes: 'Mixed language common', color: 'orange' },
-                  { region: '🇨🇳 East Asia', accuracy: '97.5%', langs: 'Chinese, Japanese, Korean', notes: 'Attachment-heavy style', color: 'red' },
-                  { region: '🇮🇳 South Asia', accuracy: '97.8%', langs: 'English, Hindi, Tamil', notes: 'Forwarded chain style', color: 'yellow' },
-                  { region: '🇧🇷 Latin America', accuracy: '98.2%', langs: 'Spanish, Portuguese', notes: 'Conversational style', color: 'green' },
-                  { region: '🌍 Africa', accuracy: '97.4%', langs: 'English, French, Swahili', notes: 'Growing market focus', color: 'emerald' },
-                  { region: '🇸🇬 Southeast Asia', accuracy: '97.6%', langs: 'English, Thai, Vietnamese', notes: 'Platform-originated', color: 'cyan' },
+                  { region: '🇺🇸 North America', handling: 'Direct text extraction', langs: 'English, Spanish, French', notes: 'Standard formats', color: 'green' },
+                  { region: '🇪🇺 Europe', handling: 'OCR with language detection', langs: 'Multiple European languages', notes: 'Formal procurement style', color: 'blue' },
+                  { region: '🇸🇦 Middle East', handling: 'Mixed-language processing', langs: 'Arabic, English, Farsi', notes: 'Mixed language common', color: 'orange' },
+                  { region: '🇨🇳 East Asia', handling: 'OCR with attachment focus', langs: 'Chinese, Japanese, Korean', notes: 'Attachment-heavy style', color: 'red' },
+                  { region: '🇮🇳 South Asia', handling: 'Forwarded-chain parsing', langs: 'English, Hindi, Tamil', notes: 'Forwarded chain style', color: 'yellow' },
+                  { region: '🇧🇷 Latin America', handling: 'Conversational text parsing', langs: 'Spanish, Portuguese', notes: 'Conversational style', color: 'green' },
+                  { region: '🌍 Africa', handling: 'OCR with language detection', langs: 'English, French, Swahili', notes: 'Growing market focus', color: 'emerald' },
+                  { region: '🇸🇬 Southeast Asia', handling: 'Platform-email parsing', langs: 'English, Thai, Vietnamese', notes: 'Platform-originated', color: 'cyan' },
                 ].map((row) => (
                   <tr key={row.region} className={`table-row-hover transition-colors ${darkMode ? 'hover:bg-white/5' : 'hover:bg-gray-50'}`}>
                     <td className={`px-6 py-4 font-medium text-sm ${darkMode ? 'text-gray-200' : 'text-gray-900'}`}>
                       {row.region}
                     </td>
                     <td className="px-6 py-4">
-                      <span className="inline-flex items-center gap-1.5">
-                        <span className="text-sm font-bold gradient-text">{row.accuracy}</span>
-                        <div className={`h-1.5 w-16 rounded-full overflow-hidden ${darkMode ? 'bg-white/10' : 'bg-gray-200'}`}>
-                          <div
-                            className="h-full rounded-full gradient-brand"
-                            style={{ width: row.accuracy }}
-                          />
-                        </div>
-                      </span>
+                      <span className="text-sm font-bold gradient-text">{row.handling}</span>
                     </td>
                     <td className={`px-6 py-4 text-sm hidden sm:table-cell ${darkMode ? 'text-gray-400' : 'text-gray-600'}`}>
                       {row.langs}
