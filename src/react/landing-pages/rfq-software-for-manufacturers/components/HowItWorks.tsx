@@ -8,7 +8,7 @@ const steps = [
     emoji: '🔍',
     title: 'Instant RFQ Detection',
     subtitle: 'An RFQ Email Arrives — Identified Automatically',
-    desc: 'RFQ AutoPilot\'s AI analyzes the email subject line, body content, sender domain, and attachment types. The email is classified as an RFQ with 97% confidence within seconds.',
+    desc: 'RFQ AutoPilot\'s AI analyzes the email subject line, body content, sender domain, and attachment types. The email is classified and flagged as an RFQ within seconds.',
     bullets: [
       'Labeled "RFQ" in your inbox automatically',
       'Added to RFQ dashboard with priority level',
@@ -22,7 +22,7 @@ const steps = [
     emoji: '📄',
     title: 'Automatic Data Extraction',
     subtitle: 'Attachments Parsed — Specs & BOMs Extracted',
-    desc: 'The extraction engine processes PDF attachments and Excel BOMs simultaneously. Within 10–30 seconds, you see a structured data preview in your email sidebar.',
+    desc: 'The extraction engine processes PDF attachments and Excel BOMs, and a structured data preview appears in your email sidebar.',
     bullets: [
       'Part numbers, materials, tolerances extracted from PDFs',
       'Excel BOMs parsed with full line item detail',
@@ -162,7 +162,7 @@ export default function HowItWorks({ darkMode }: HowItWorksProps) {
 
                   {i === 1 && (
                     <div className="pt-4">
-                      <p className={`text-xs font-semibold uppercase tracking-wider mb-4 ${darkMode ? 'text-gray-500' : 'text-gray-400'}`}>Extracted in 28 seconds</p>
+                      <p className={`text-xs font-semibold uppercase tracking-wider mb-4 ${darkMode ? 'text-gray-500' : 'text-gray-400'}`}>Extracted and ready for review</p>
                       <div className="space-y-2">
                         {[
                           ['Part Number', 'CUST-HSG-6061-REV-B'],
@@ -241,13 +241,13 @@ export default function HowItWorks({ darkMode }: HowItWorksProps) {
           <p className={`text-sm font-semibold mb-4 ${darkMode ? 'text-gray-400' : 'text-gray-500'}`}>Total time: RFQ received → Quote sent</p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-8">
             <div className="text-center">
-              <div className={`text-4xl font-extrabold ${darkMode ? 'text-red-400' : 'text-red-600'}`}>3–5 days</div>
-              <div className={`text-sm font-medium mt-1 ${darkMode ? 'text-gray-500' : 'text-gray-400'}`}>Without RFQ AutoPilot</div>
+              <div className={`text-4xl font-extrabold ${darkMode ? 'text-red-400' : 'text-red-600'}`}>Manual</div>
+              <div className={`text-sm font-medium mt-1 ${darkMode ? 'text-gray-500' : 'text-gray-400'}`}>Scanning, typing, and lookup</div>
             </div>
             <div className={`text-4xl font-bold ${darkMode ? 'text-gray-600' : 'text-gray-300'}`}>→</div>
             <div className="text-center">
-              <div className={`text-4xl font-extrabold ${darkMode ? 'text-green-400' : 'text-green-600'}`}>15–45 min</div>
-              <div className={`text-sm font-medium mt-1 ${darkMode ? 'text-gray-500' : 'text-gray-400'}`}>With RFQ AutoPilot</div>
+              <div className={`text-4xl font-extrabold ${darkMode ? 'text-green-400' : 'text-green-600'}`}>Draft ready</div>
+              <div className={`text-sm font-medium mt-1 ${darkMode ? 'text-gray-500' : 'text-gray-400'}`}>Prepared for your review</div>
             </div>
           </div>
         </div>

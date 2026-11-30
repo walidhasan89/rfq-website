@@ -6,7 +6,7 @@ interface Props { darkMode: boolean; }
 const rows = [
   { feature: 'Time to value', autopilot: 'Immediate — install and start', enterprise: '4–12 weeks minimum' },
   { feature: 'Total cost of ownership', autopilot: 'Free tier + affordable plans', enterprise: '$10K–$100K+/year + implementation' },
-  { feature: 'User adoption', autopilot: 'Near-instant (it\'s in your inbox)', enterprise: '30–60% adoption rates typical' },
+  { feature: 'User adoption', autopilot: 'Near-instant (it\'s in your inbox)', enterprise: 'Depends on team rollout' },
   { feature: 'Training required', autopilot: 'Zero', enterprise: 'Days to weeks of training' },
   { feature: 'IT involvement', autopilot: 'None', enterprise: 'Security reviews, SSO, API setup' },
   { feature: 'Email integration', autopilot: 'Native — lives inside Gmail/Outlook', enterprise: 'Separate platform with email forwarding' },

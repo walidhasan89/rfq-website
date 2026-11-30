@@ -298,18 +298,18 @@ const Pricing: React.FC<PricingProps> = ({ darkMode }) => {
           ))}
         </div>
 
-        {/* Guarantee Badge */}
+        {/* Review note */}
         <div className={`slide-up mt-12 p-8 rounded-3xl border text-center max-w-3xl mx-auto ${
           darkMode ? 'bg-blue-950/30 border-blue-500/20' : 'bg-blue-50 border-blue-200'
         }`}>
           <div className="flex items-center justify-center gap-3 mb-3">
             <span className="text-3xl">🛡️</span>
             <h3 className={`text-xl font-bold ${darkMode ? 'text-white' : 'text-gray-900'}`}>
-              Global Response Guarantee
+              Human Review Before Sending
             </h3>
           </div>
           <p className={`text-sm leading-relaxed ${darkMode ? 'text-gray-300' : 'text-gray-600'}`}>
-            "If RFQ AutoPilot does not reduce your average international quote response time by at least <strong>60% within the first 30 days</strong>, our team will provide a dedicated setup session customized for your export markets, languages, and currencies — completely free."
+            "Every international quotation draft is presented for your team to review. Prices, currencies, and the final send stay with you."
           </p>
         </div>
 
@@ -318,11 +318,11 @@ const Pricing: React.FC<PricingProps> = ({ darkMode }) => {
           darkMode ? 'text-gray-400' : 'text-gray-500'
         }`}>
           {[
-            { icon: '⭐', text: '4.8/5 average rating' },
-            { icon: '🌍', text: 'Used by exporters in 45+ countries' },
+            { icon: '✅', text: 'Free plan available' },
+            { icon: '🌍', text: 'Built for export & international sales teams' },
             { icon: '💳', text: 'No credit card for free plan' },
-            { icon: '✅', text: 'Gmail & Outlook compatible' },
-            { icon: '🔒', text: 'Enterprise-grade security' },
+            { icon: '📬', text: 'Gmail & Outlook compatible' },
+            { icon: '🔒', text: 'Minimal required permissions' },
           ].map((t) => (
             <div key={t.text} className="flex items-center gap-1.5">
               <span>{t.icon}</span>

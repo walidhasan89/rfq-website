@@ -41,16 +41,6 @@ export default function FinalCTA({ darkMode }: Props) {
           </div>
 
           <div className="relative px-8 lg:px-16 py-16 lg:py-20 text-center">
-            {/* Stars */}
-            <div className="flex items-center justify-center gap-1 mb-6">
-              {[...Array(5)].map((_, i) => (
-                <svg key={i} width="20" height="20" viewBox="0 0 24 24" fill="#fbbf24">
-                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
-                </svg>
-              ))}
-              <span className="ml-2 text-blue-100 text-sm font-medium">4.8/5 from 200+ reviews</span>
-            </div>
-
             <h2 className="text-4xl lg:text-5xl font-extrabold text-white leading-tight mb-5">
               Stop Copying Data from RFQ Emails.{' '}
               <span className="text-blue-100">Let AI Do It.</span>
@@ -86,7 +76,7 @@ export default function FinalCTA({ darkMode }: Props) {
             <div className="flex flex-wrap justify-center gap-x-8 gap-y-3 text-sm text-blue-200">
               <span className="flex items-center gap-2">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                SOC 2 certified & GDPR compliant
+                Encrypted in transit & at rest
               </span>
               <span className="flex items-center gap-2">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="20 6 9 17 4 12"/></svg>
@@ -98,7 +88,7 @@ export default function FinalCTA({ darkMode }: Props) {
               </span>
               <span className="flex items-center gap-2">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-                60-day money-back guarantee
+                Human review before sending
               </span>
             </div>
           </div>

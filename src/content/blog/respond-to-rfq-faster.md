@@ -1,6 +1,7 @@
 ---
 title: "How to Respond to an RFQ Faster Without Sacrificing Accuracy"
-description: "A practical supplier-side workflow for reviewing buyer requirements, preparing pricing, creating a professional quotation, and replying faster."
+metaTitle: "How to Respond to an RFQ Faster | RFQ AutoPilot"
+description: "Learn how sales teams can respond to buyer RFQs faster without sacrificing accuracy, from inbox detection to reviewed quotation drafts."
 pubDate: 2026-07-12
 updatedDate: 2026-07-12
 category: "RFQ Workflow"

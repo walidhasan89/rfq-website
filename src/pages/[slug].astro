@@ -30,7 +30,9 @@ const pageSchema = {
 const softwareSchema = {
   '@context': 'https://schema.org',
   '@type': 'SoftwareApplication',
-  '@id': `${site.url}/#software`,
+  // Page-scoped entity id, matching the other landing-page families. A shared
+  // `${site.url}/#software` id conflicted with the per-page `url` below.
+  '@id': `${site.url}/${page.slug}#software`,
   name: site.name,
   alternateName: page.eyebrow,
   description: page.description,

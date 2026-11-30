@@ -1,6 +1,7 @@
 ---
 title: "Streamlining Goods Receipts and Sales Order Creation with Process Automation"
-description: "Learn how process automation streamlines goods receipts and sales order creation by reducing manual data entry, improving accuracy, and accelerating ERP workflows."
+metaTitle: "Streamlining Goods Receipts and Sales Orders | RFQ AutoPilot"
+description: "Learn how process automation streamlines goods receipts and sales order creation by cutting manual data entry and accelerating ERP workflows."
 pubDate: 2026-09-22
 author: "Walid Hasan"
 category: "RFQ Automation"
@@ -945,9 +946,9 @@ It helps turn an unstructured RFQ email into a clearer, more consistent quotatio
 <!-- AUTO BLOG LINKS START -->
 ## Helpful RFQ and Procurement Resources
 
-- [RFQ automation software](https://rfqautopilot.com/rfq-automation-software/)
-- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool/)
-- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers/)
+- [RFQ automation software](https://rfqautopilot.com/rfq-automation-software)
+- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool)
+- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers)
 
 <!-- AUTO BLOG LINKS END -->
 

@@ -5,10 +5,10 @@ import { useTheme } from '../context/ThemeContext';
 const CHROME_STORE_URL = 'https://chromewebstore.google.com/detail/rfq-autopilot/akeilceddenpdgocpcmoiemfhpaofebl';
 
 const platformIcons = [
-  { name: 'Gmail', abbr: 'GM', color: 'from-red-500 to-pink-500', href: '/gmail-rfq-extension', external: false },
+  { name: 'Gmail', abbr: 'GM', color: 'from-red-500 to-pink-500', href: '/gmail-chrome-extension-for-sales', external: false },
   { name: 'Outlook', abbr: 'OL', color: 'from-blue-500 to-indigo-500', href: '/outlook-rfq-workflow', external: false },
-  { name: 'Email', abbr: 'EM', color: 'from-violet-500 to-purple-600', href: '/rfq-email-automation', external: false },
-  { name: 'PDF', abbr: 'PDF', color: 'from-rose-500 to-pink-600', href: '/rfq-pdf-data-extraction', external: false },
+  { name: 'Email', abbr: 'EM', color: 'from-violet-500 to-purple-600', href: '/rfq-email-management-tool', external: false },
+  { name: 'PDF', abbr: 'PDF', color: 'from-rose-500 to-pink-600', href: '/rfq-data-extraction-from-pdf', external: false },
   { name: 'Quote Builder', abbr: 'QB', color: 'from-green-500 to-emerald-500', href: '/quotation-builder', external: false },
   { name: 'Chrome', abbr: 'CH', color: 'from-blue-600 to-cyan-600', href: null, external: false },
 ];

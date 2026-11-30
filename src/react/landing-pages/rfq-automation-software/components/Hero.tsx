@@ -90,7 +90,7 @@ const Hero: React.FC<HeroProps> = ({ darkMode }) => {
         <div className={`flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm font-medium ${
           darkMode ? 'text-gray-500' : 'text-gray-500'
         }`}>
-          {['No credit card required', 'Works with Gmail & Outlook', '30 free RFQs/month', 'SOC 2 compliant'].map((item, i) => (
+          {['No credit card required', 'Works with Gmail & Outlook', '30 free RFQs/month', 'Human review before sending'].map((item, i) => (
             <span key={i} className="flex items-center gap-1.5">
               <svg className="w-4 h-4 text-emerald-500" fill="currentColor" viewBox="0 0 20 20">
                 <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd"/>
@@ -192,7 +192,7 @@ const Hero: React.FC<HeroProps> = ({ darkMode }) => {
                     <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd"/>
                   </svg>
                   <p className={`text-xs font-medium ${darkMode ? 'text-emerald-400' : 'text-emerald-700'}`}>
-                    PDF extracted in 2.3s · 4 items found · Quote generated in 8 minutes
+                    PDF extracted · line items found · quote draft generated
                   </p>
                 </div>
               </div>
@@ -210,8 +210,8 @@ const Hero: React.FC<HeroProps> = ({ darkMode }) => {
               </svg>
             </div>
             <div>
-              <p className={`text-xs font-semibold ${darkMode ? 'text-white' : 'text-gray-900'}`}>8x Faster</p>
-              <p className={`text-[10px] ${darkMode ? 'text-gray-500' : 'text-gray-500'}`}>Quote response</p>
+              <p className={`text-xs font-semibold ${darkMode ? 'text-white' : 'text-gray-900'}`}>Auto-Extract</p>
+              <p className={`text-[10px] ${darkMode ? 'text-gray-500' : 'text-gray-500'}`}>From emails & attachments</p>
             </div>
           </div>
 
@@ -224,8 +224,8 @@ const Hero: React.FC<HeroProps> = ({ darkMode }) => {
               </svg>
             </div>
             <div>
-              <p className={`text-xs font-semibold ${darkMode ? 'text-white' : 'text-gray-900'}`}>2,000+ Teams</p>
-              <p className={`text-[10px] ${darkMode ? 'text-gray-500' : 'text-gray-500'}`}>Using RFQ AutoPilot</p>
+              <p className={`text-xs font-semibold ${darkMode ? 'text-white' : 'text-gray-900'}`}>Gmail & Outlook</p>
+              <p className={`text-[10px] ${darkMode ? 'text-gray-500' : 'text-gray-500'}`}>Works in your inbox</p>
             </div>
           </div>
         </div>

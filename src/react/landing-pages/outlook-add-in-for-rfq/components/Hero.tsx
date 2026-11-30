@@ -132,11 +132,11 @@ export default function Hero({ darkMode }: HeroProps) {
           }`}>
             <BarChart3 size={18} className="text-blue-500 flex-shrink-0" />
             <p className="text-left">
-              <strong>Over 400 million people</strong> use Microsoft Outlook worldwide. RFQ AutoPilot ensures every Outlook-based sales team can automate their{' '}
+              RFQ AutoPilot is built for Outlook-based sales teams, so incoming quote requests can be detected, extracted, and drafted inside your{' '}
               <a href="https://rfqautopilot.com/rfq-email-management-tool" className="underline decoration-blue-400/50 hover:decoration-blue-600 transition-all duration-200 font-semibold">
                 quoting workflow
               </a>{' '}
-              — just like Gmail users already do.
+              — no new platform to learn.
             </p>
           </div>
         </div>
@@ -158,7 +158,7 @@ export default function Hero({ darkMode }: HeroProps) {
               },
               {
                 icon: '⚡',
-                title: 'Quote in Under 5 Minutes',
+                title: 'Quote Without Leaving Outlook',
                 desc: 'From RFQ detection to polished quotation reply — entirely within Outlook. One inbox. One workflow. Zero context switching.',
                 link: { href: 'https://rfqautopilot.com/quotation-email-automation', text: 'See automation →' },
               },
@@ -172,7 +172,7 @@ export default function Hero({ darkMode }: HeroProps) {
                 }`}
               >
                 <div className="text-2xl mb-3">{item.icon}</div>
-                <h3 className={`text-sm font-bold mb-2 ${darkMode ? 'text-white' : 'text-slate-900'}`}>{item.title}</h3>
+                <p className={`text-sm font-bold mb-2 ${darkMode ? 'text-white' : 'text-slate-900'}`}>{item.title}</p>
                 <p className={`text-xs leading-relaxed ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
                   {item.desc}
                   {item.link && (
@@ -259,7 +259,7 @@ export default function Hero({ darkMode }: HeroProps) {
                 {/* Email body */}
                 <div className={`flex-1 p-5 ${darkMode ? 'text-slate-300' : 'text-slate-700'}`}>
                   <div className="mb-4">
-                    <h3 className={`text-sm font-semibold mb-1 ${darkMode ? 'text-white' : 'text-slate-900'}`}>RFQ — Industrial Parts Q4</h3>
+                    <p className={`text-sm font-semibold mb-1 ${darkMode ? 'text-white' : 'text-slate-900'}`}>RFQ — Industrial Parts Q4</p>
                     <p className={`text-xs ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>From: procurement@acme.com · 2 attachments</p>
                   </div>
                   <div className={`text-xs leading-5 ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>

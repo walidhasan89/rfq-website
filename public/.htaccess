@@ -3,6 +3,10 @@
 Options -Indexes
 DirectoryIndex index.html
 
+# Serve the Astro-generated 404 page for unknown routes. Without this, the host
+# default error page is shown and the branded 404 is never reached.
+ErrorDocument 404 /404.html
+
 <IfModule mod_dir.c>
   DirectorySlash Off
 </IfModule>
@@ -24,6 +28,15 @@ DirectoryIndex index.html
   RewriteCond %{REQUEST_URI} ^(.+)/$
   RewriteCond %{DOCUMENT_ROOT}%1/index.html -f
   RewriteRule ^(.+)/$ https://rfqautopilot.com/$1 [R=301,L]
+
+  # Consolidated SEO pages: permanent redirects from the retired thin duplicate
+  # pages to the surviving pages. Kept above the static-file rules so they win,
+  # and the targets are real pages, so neither rule chain-leads (the /?$ form also
+  # catches the trailing-slash variant in one hop).
+  RewriteRule ^rfq-pdf-data-extraction/?$ https://rfqautopilot.com/rfq-data-extraction-from-pdf [R=301,L]
+  RewriteRule ^gmail-rfq-extension/?$ https://rfqautopilot.com/gmail-chrome-extension-for-sales [R=301,L]
+  RewriteRule ^rfq-email-automation/?$ https://rfqautopilot.com/rfq-email-management-tool [R=301,L]
+  RewriteRule ^rfq-response-software/?$ https://rfqautopilot.com/rfq-automation-software [R=301,L]
 
   # Serve Astro's static folder output from slashless URLs.
   RewriteCond %{REQUEST_FILENAME} -d

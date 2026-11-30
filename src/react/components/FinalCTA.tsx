@@ -71,10 +71,10 @@ export default function FinalCTA() {
           {/* Internal tool links */}
           <div className="flex flex-wrap items-center justify-center gap-3 mb-8">
             {[
-              { label: 'RFQ Response Software', href: '/rfq-response-software' },
-              { label: 'Email Automation', href: '/rfq-email-automation' },
+              { label: 'RFQ Response Software', href: '/rfq-automation-software' },
+              { label: 'Email Automation', href: '/rfq-email-management-tool' },
               { label: 'Quotation Builder', href: '/quotation-builder' },
-              { label: 'PDF Extraction', href: '/rfq-pdf-data-extraction' },
+              { label: 'PDF Extraction', href: '/rfq-data-extraction-from-pdf' },
               { label: 'For Manufacturers', href: '/rfq-software-for-manufacturers' },
               { label: 'For Distributors', href: '/rfq-software-for-distributors' },
             ].map(link => (

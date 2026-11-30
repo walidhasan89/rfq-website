@@ -1,6 +1,7 @@
 ---
 title: "Free RFQ Template: 6 Steps to Streamline Your Vendor Evaluation Process"
-description: "Download a free RFQ template and learn a six-step vendor evaluation process to compare supplier quotations accurately, reduce procurement delays, and make better purchasing decisions."
+metaTitle: "Free RFQ Template for Vendor Evaluation | RFQ AutoPilot"
+description: "Download a free RFQ template and follow a six-step vendor evaluation process to compare supplier quotations accurately and avoid procurement delays."
 pubDate: 2026-07-26
 author: "Walid Hasan"
 category: "RFQ Automation"
@@ -671,7 +672,7 @@ When completed manually, this process creates:
 * Quotation errors
 * Inconsistent documents
 
-[RFQ automation](https://rfqautopilot.com/rfq-automation-software/) can reduce the repetitive work.
+[RFQ automation](https://rfqautopilot.com/rfq-automation-software) can reduce the repetitive work.
 
 A lightweight tool can help suppliers:
 
@@ -689,8 +690,8 @@ Human review remains important for pricing, availability, specifications, and co
 <!-- AUTO BLOG LINKS START -->
 ## Helpful RFQ and Procurement Resources
 
-- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool/)
-- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers/)
+- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool)
+- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers)
 
 <!-- AUTO BLOG LINKS END -->
 

@@ -4,7 +4,7 @@ import { useReveal } from '../hooks/useReveal';
 interface Props { darkMode: boolean; }
 
 const comparison = [
-  { feature: 'Setup time', autopilot: '30 seconds', enterprise: '4–12 weeks' },
+  { feature: 'Setup time', autopilot: '30 seconds', enterprise: 'Longer implementation cycles' },
   { feature: 'Total cost', autopilot: 'Free to start', enterprise: '$10K–$100K+/year' },
   { feature: 'Learning curve', autopilot: 'None — works in your inbox', enterprise: 'Weeks of training' },
   { feature: 'Email integration', autopilot: 'Native (Gmail & Outlook)', enterprise: 'Bolt-on or manual forwarding' },

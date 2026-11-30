@@ -13,18 +13,19 @@ export default function ROI({ darkMode }: ROIProps) {
   ];
 
   const volumeData = [
-    { vol: '20 RFQs/week', manual: '33 hrs', auto: '5 hrs', saved: '28 hrs', monthly: '112 hrs', value: '$3,920/mo', annual: '$47,040' },
-    { vol: '50 RFQs/week', manual: '83 hrs', auto: '12.5 hrs', saved: '70.5 hrs', monthly: '282 hrs', value: '$9,870/mo', annual: '$118,440' },
-    { vol: '100 RFQs/week', manual: '167 hrs', auto: '25 hrs', saved: '142 hrs', monthly: '568 hrs', value: '$19,880/mo', annual: '$238,560' },
+    { vol: '20 RFQs/week', manual: '33 hrs', auto: '5 hrs', monthly: '112 hrs' },
+    { vol: '50 RFQs/week', manual: '83 hrs', auto: '12.5 hrs', monthly: '282 hrs' },
+    { vol: '100 RFQs/week', manual: '167 hrs', auto: '25 hrs', monthly: '568 hrs' },
   ];
 
+  // Capability tiles. Replaces ROI/cost figures that could not be substantiated.
   const summaryStats = [
-    { label: 'Time saved per RFQ', value: '60+ min' },
-    { label: 'Monthly time saved (50 RFQs/wk)', value: '282 hrs' },
-    { label: 'Annual labor cost savings', value: '$118K+' },
-    { label: 'Additional revenue from faster response', value: '$100K+/mo' },
-    { label: 'Error-related cost reduction', value: '$500K/yr' },
-    { label: 'RFQ AutoPilot cost (Pro)', value: '$300/yr' },
+    { label: 'RFQ detection', value: 'Automatic' },
+    { label: 'Attachment parsing', value: 'Multi-format' },
+    { label: 'Product matching', value: 'Catalog-based' },
+    { label: 'Quote drafts', value: 'Human-reviewed' },
+    { label: 'Free plan', value: 'Available' },
+    { label: 'Cost to start', value: '$0' },
   ];
 
   return (
@@ -35,15 +36,14 @@ export default function ROI({ darkMode }: ROIProps) {
           <div className={`inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold border mb-6 ${
             darkMode ? 'border-green-500/30 bg-green-500/10 text-green-300' : 'border-green-200 bg-green-50 text-green-700'
           }`}>
-            ROI Calculator
+            Time Comparison
           </div>
           <h2 className={`text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight mb-6 ${darkMode ? 'text-white' : 'text-gray-950'}`}>
-            The Real ROI of{' '}
-            <span className={darkMode ? 'gradient-text-light' : 'gradient-text'}>RFQ Automation</span>
-            {' '}— Do the Math
+            From Inbox to Quotation —{' '}
+            <span className={darkMode ? 'gradient-text-light' : 'gradient-text'}>Where the Time Goes</span>
           </h2>
           <p className={`text-lg max-w-3xl mx-auto leading-relaxed ${darkMode ? 'text-gray-400' : 'text-gray-600'}`}>
-            Manufacturing executives make decisions based on numbers, not marketing promises. Here's a transparent calculation of what RFQ AutoPilot saves a typical manufacturing operation.
+            A step-by-step view of how an RFQ moves through a typical manufacturing quoting process — the manual effort at each stage, and what RFQ AutoPilot handles instead. Figures are illustrative estimates, not measured results.
           </p>
         </div>
 
@@ -84,13 +84,13 @@ export default function ROI({ darkMode }: ROIProps) {
         {/* Volume impact */}
         <div className={`scroll-animate rounded-2xl border overflow-hidden mb-8 ${darkMode ? 'border-white/8' : 'border-gray-200 shadow-sm'}`}>
           <div className={`px-6 py-4 border-b ${darkMode ? 'bg-white/5 border-white/8' : 'bg-gray-50 border-gray-100'}`}>
-            <h3 className={`text-base font-bold ${darkMode ? 'text-white' : 'text-gray-900'}`}>💰 Dollar Value of Time Saved ($35/hr fully-loaded estimator cost)</h3>
+            <h3 className={`text-base font-bold ${darkMode ? 'text-white' : 'text-gray-900'}`}>⏱ Time per Week by RFQ Volume (illustrative estimate)</h3>
           </div>
           <div className="overflow-x-auto">
             <table className="w-full text-sm">
               <thead>
                 <tr className={darkMode ? 'bg-white/3' : 'bg-gray-50/80'}>
-                  {['RFQ Volume', 'Manual Hrs/Wk', 'With AutoPilot', 'Hrs Saved/Mo', 'Monthly Value', 'Annual Value'].map(h => (
+                  {['RFQ Volume', 'Manual Hrs/Wk', 'With AutoPilot', 'Hrs Saved/Mo'].map(h => (
                     <th key={h} className={`px-5 py-3 text-left text-xs font-semibold uppercase tracking-wider border-b ${darkMode ? 'border-white/8 text-gray-500' : 'border-gray-100 text-gray-400'}`}>{h}</th>
                   ))}
                 </tr>
@@ -105,8 +105,6 @@ export default function ROI({ darkMode }: ROIProps) {
                     <td className={`px-5 py-3.5 ${darkMode ? 'text-red-400' : 'text-red-600'}`}>{row.manual}</td>
                     <td className={`px-5 py-3.5 ${darkMode ? 'text-green-400' : 'text-green-600'}`}>{row.auto}</td>
                     <td className={`px-5 py-3.5 ${darkMode ? 'text-gray-300' : 'text-gray-700'}`}>{row.monthly}</td>
-                    <td className={`px-5 py-3.5 font-semibold ${darkMode ? 'text-blue-300' : 'text-blue-600'}`}>{row.value}</td>
-                    <td className={`px-5 py-3.5 font-extrabold ${darkMode ? 'text-green-300' : 'text-green-700'}`}>{row.annual}</td>
                   </tr>
                 ))}
               </tbody>
@@ -133,14 +131,12 @@ export default function ROI({ darkMode }: ROIProps) {
         {/* Payback banner */}
         <div className={`scroll-animate rounded-2xl p-8 text-center relative overflow-hidden ${darkMode ? 'bg-gradient-to-r from-blue-900/40 to-indigo-900/40 border border-blue-500/20' : 'bg-gradient-to-r from-blue-50 to-indigo-50 border border-blue-100'}`}>
           <div className="relative z-10">
-            <div className={`text-5xl font-extrabold mb-3 ${darkMode ? 'text-white' : 'text-gray-950'}`}>
-              Payback in{' '}
-              <span className={darkMode ? 'gradient-text-light' : 'gradient-text'}>1–3 Business Days</span>
+            <div className={`text-4xl sm:text-5xl font-extrabold mb-3 ${darkMode ? 'text-white' : 'text-gray-950'}`}>
+              Start on the{' '}
+              <span className={darkMode ? 'gradient-text-light' : 'gradient-text'}>Free Plan</span>
             </div>
             <p className={`text-base max-w-2xl mx-auto ${darkMode ? 'text-gray-400' : 'text-gray-600'}`}>
-              RFQ AutoPilot Pro plan: $300/year. Even at the lowest RFQ volume, that's a{' '}
-              <strong className={darkMode ? 'text-white' : 'text-gray-900'}>156x return on investment</strong>.
-              A single won contract pays for years of usage.
+              See how RFQ AutoPilot fits your quoting process before committing to a paid plan. No credit card required to start.
             </p>
           </div>
         </div>
@@ -153,7 +149,7 @@ export default function ROI({ darkMode }: ROIProps) {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-7 py-4 rounded-2xl text-base font-bold text-white gradient-brand btn-glow shadow-xl shadow-blue-500/20"
           >
-            Start Saving 60+ Minutes Per RFQ — Add to Chrome Free
+            Add to Chrome Free — Review Your First RFQ
           </a>
         </div>
       </div>

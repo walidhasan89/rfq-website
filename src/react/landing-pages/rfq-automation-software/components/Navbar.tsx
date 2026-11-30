@@ -11,7 +11,8 @@ const navLinks = [
   { label: 'Pricing', href: '#pricing' },
   { label: 'Blog', href: '/blog' },
   { label: 'FAQs', href: '#faq' },
-  { label: 'Contact', href: '#contact' },
+  // Contact lives on the homepage; this landing page has no contact section.
+  { label: 'Contact', href: '/#contact' },
 ];
 
 export default function Navbar({ darkMode, toggleDarkMode }: NavbarProps) {

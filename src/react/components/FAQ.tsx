@@ -6,7 +6,7 @@ const faqs: { q: string; a: string; link?: { href: string; label: string; extern
   {
     q: 'What is RFQ AutoPilot?',
     a: 'RFQ AutoPilot is a Chrome extension for suppliers, distributors, manufacturers, wholesalers, and B2B sales teams that receive buyer RFQs. It helps structure incoming request details, build branded quotations, generate PDF quotes, and prepare response emails.',
-    link: { href: '/rfq-response-software', label: 'Explore the RFQ response workflow →', external: false },
+    link: { href: '/rfq-automation-software', label: 'Explore the RFQ response workflow →', external: false },
   },
   {
     q: 'What does RFQ stand for?',
@@ -16,7 +16,7 @@ const faqs: { q: string; a: string; link?: { href: string; label: string; extern
   {
     q: 'How does the RFQ-to-quote workflow work?',
     a: 'Open the incoming RFQ, review structured information from the email and attachments, complete pricing and commercial terms, apply company branding, generate the PDF quotation, and preview the buyer response before sending.',
-    link: { href: '/rfq-email-automation', label: 'See RFQ email automation →', external: false },
+    link: { href: '/rfq-email-management-tool', label: 'See RFQ email automation →', external: false },
   },
   {
     q: 'Is RFQ AutoPilot free?',
@@ -29,12 +29,12 @@ const faqs: { q: string; a: string; link?: { href: string; label: string; extern
   {
     q: 'Does it work with Gmail and Outlook?',
     a: 'RFQ AutoPilot is designed around Gmail and Outlook-oriented RFQ workflows. It supports working from buyer emails while keeping the quotation process close to your normal inbox workflow.',
-    link: { href: '/gmail-rfq-extension', label: 'See the Gmail workflow →', external: false },
+    link: { href: '/gmail-chrome-extension-for-sales', label: 'See the Gmail workflow →', external: false },
   },
   {
     q: 'Can it extract RFQ data from PDFs and attachments?',
     a: 'It is designed to help organize RFQ details from email content and common attachment workflows, including PDFs and related documents. Extracted information must be checked against the original buyer request.',
-    link: { href: '/rfq-pdf-data-extraction', label: 'Learn about PDF extraction →', external: false },
+    link: { href: '/rfq-data-extraction-from-pdf', label: 'Learn about PDF extraction →', external: false },
   },
   {
     q: 'Can I customize the quotation design?',

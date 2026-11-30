@@ -1,4 +1,4 @@
-import { Chrome, Star, Users, Clock } from 'lucide-react';
+import { Chrome, Users, Clock } from 'lucide-react';
 import { useReveal } from '../hooks/useReveal';
 
 interface Props { darkMode: boolean; }
@@ -75,25 +75,15 @@ export default function FinalCTA({ darkMode }: Props) {
             darkMode ? 'border-white/8' : 'border-slate-100'
           }`}>
             <div className="flex items-center gap-2">
-              <div className="flex items-center gap-0.5">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} size={15} fill="#f59e0b" className="text-amber-400" />
-                ))}
-              </div>
-              <span className={`text-sm font-medium ${darkMode ? 'text-slate-300' : 'text-slate-700'}`}>
-                5-star rated
-              </span>
-            </div>
-            <div className="flex items-center gap-2">
               <Users size={15} className="text-brand-500" />
               <span className={`text-sm font-medium ${darkMode ? 'text-slate-300' : 'text-slate-700'}`}>
-                500+ procurement teams
+                Built for procurement teams
               </span>
             </div>
             <div className="flex items-center gap-2">
               <Clock size={15} className="text-brand-500" />
               <span className={`text-sm font-medium ${darkMode ? 'text-slate-300' : 'text-slate-700'}`}>
-                5+ hours saved per week
+                Free plan available
               </span>
             </div>
             <div className="flex items-center gap-2">
@@ -104,9 +94,9 @@ export default function FinalCTA({ darkMode }: Props) {
             </div>
           </div>
 
-          {/* Social proof line */}
+          {/* Closing line */}
           <p className={`mt-6 text-sm ${darkMode ? 'text-slate-500' : 'text-slate-400'}`}>
-            Join 500+ procurement teams saving 5+ hours per week with the{' '}
+            Start on the free plan with the{' '}
             <a href="https://rfqautopilot.com/procurement-chrome-extension" className="text-brand-500 hover:text-brand-600 transition-colors">
               procurement Chrome extension
             </a>{' '}

@@ -40,7 +40,7 @@ html {
   gap: 22px;
   padding: 8px 10px 8px 14px;
   border: 1px solid rgba(148, 163, 184, 0.22);
-  border-radius: 999px;
+  border-radius: 22px;
   background: rgba(255, 255, 255, 0.76);
   box-shadow: 0 16px 45px rgba(15, 23, 42, 0.09), inset 0 1px 0 rgba(255, 255, 255, 0.8);
   backdrop-filter: blur(24px) saturate(150%);
@@ -146,7 +146,7 @@ html {
 
 .rfq-island-links a {
   position: relative;
-  border-radius: 999px;
+  border-radius: 10px;
   padding: 9px 13px;
   color: #64748b;
   font-size: .84rem;
@@ -185,7 +185,7 @@ html {
 .rfq-island-theme,
 .rfq-island-menu-toggle {
   border: 1px solid rgba(148, 163, 184, .24);
-  border-radius: 999px;
+  border-radius: 12px;
   color: #475569;
   background: rgba(255, 255, 255, .62);
 }
@@ -253,7 +253,7 @@ html {
   justify-content: center;
   gap: 8px;
   padding: 0 16px;
-  border-radius: 999px;
+  border-radius: 13px;
   color: #fff;
   background: var(--gradient-brand);
   background-size: 160% 160%;
@@ -500,7 +500,7 @@ html {
     width: 100%;
     min-height: 60px;
     padding: 7px 8px 7px 10px;
-    border-radius: 18px;
+    border-radius: 22px;
     overflow: visible;
   }
 

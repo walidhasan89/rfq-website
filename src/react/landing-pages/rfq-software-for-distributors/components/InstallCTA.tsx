@@ -14,10 +14,10 @@ const FEATURES = [
 ];
 
 const TRUST = [
-  { icon: '⭐', text: '4.8/5 average rating' },
-  { icon: '🔒', text: 'Enterprise-grade security' },
+  { icon: '✅', text: 'Free plan available' },
+  { icon: '🔒', text: 'Minimal required permissions' },
   { icon: '💳', text: 'No credit card for free plan' },
-  { icon: '✅', text: 'Gmail & Outlook compatible' },
+  { icon: '📬', text: 'Gmail & Outlook compatible' },
   { icon: '📦', text: 'Built for high-volume distributors' },
 ];
 
@@ -107,7 +107,7 @@ export default function InstallCTA({ dark }: Props) {
                   Your Next RFQ Is Sitting in Your Inbox Right Now.
                 </h3>
                 <p className={`text-base mb-6 ${dark ? 'text-blue-300' : 'text-blue-100'}`}>
-                  Quote it in 4 minutes.
+                  Start on the free plan.
                 </p>
 
                 <div className="space-y-3 mb-8">
@@ -169,16 +169,16 @@ export default function InstallCTA({ dark }: Props) {
 
         {/* SEO internal links */}
         <div className={`reveal mb-8 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs ${dark ? 'text-slate-500' : 'text-slate-400'}`}>
-          <a href="/rfq-software-small-business" className={`underline underline-offset-2 transition-colors ${dark ? 'text-blue-400 hover:text-blue-300' : 'text-blue-500 hover:text-blue-700'}`}>RFQ Software for Small Business</a>
+          <a href="/rfq-automation-software" className={`underline underline-offset-2 transition-colors ${dark ? 'text-blue-400 hover:text-blue-300' : 'text-blue-500 hover:text-blue-700'}`}>RFQ Software for Small Business</a>
           <span>·</span>
           <a href="/procurement-chrome-extension" className={`underline underline-offset-2 transition-colors ${dark ? 'text-blue-400 hover:text-blue-300' : 'text-blue-500 hover:text-blue-700'}`}>Procurement Chrome Extension</a>
           <span>·</span>
-          <a href="/ai-rfq-generator" className={`underline underline-offset-2 transition-colors ${dark ? 'text-blue-400 hover:text-blue-300' : 'text-blue-500 hover:text-blue-700'}`}>AI RFQ Generator</a>
+          <a href="/ai-rfq-processing-tool" className={`underline underline-offset-2 transition-colors ${dark ? 'text-blue-400 hover:text-blue-300' : 'text-blue-500 hover:text-blue-700'}`}>AI RFQ Generator</a>
           <span>·</span>
           <a href="/rfq-automation-software" className={`underline underline-offset-2 transition-colors ${dark ? 'text-blue-400 hover:text-blue-300' : 'text-blue-500 hover:text-blue-700'}`}>RFQ Automation Software</a>
         </div>
 
-        {/* Guarantee */}
+        {/* Review note */}
         <div className={`reveal rounded-2xl p-6 lg:p-8 text-center border ${
           dark
             ? 'bg-gradient-to-r from-green-500/5 to-teal-500/5 border-green-500/20'
@@ -190,13 +190,11 @@ export default function InstallCTA({ dark }: Props) {
             🛡️
           </div>
           <h3 className={`text-xl font-bold mb-2 ${dark ? 'text-white' : 'text-slate-900'}`}>
-            Distributor Performance Guarantee
+            Human Review Before Sending
           </h3>
           <p className={`max-w-2xl mx-auto text-sm leading-relaxed ${dark ? 'text-slate-400' : 'text-slate-600'}`}>
-            If RFQ AutoPilot does not reduce your average quote processing time by at least{' '}
-            <strong className={dark ? 'text-green-400' : 'text-green-700'}>50% within the first 30 days</strong>,
-            our team will provide a dedicated optimization session for your catalog and workflow —
-            completely free.
+            Every quotation draft is presented for your team to review. Prices, customer pricing rules,
+            and the final send stay with you.
           </p>
         </div>
       </div>

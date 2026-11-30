@@ -6,27 +6,27 @@ interface Props { darkMode: boolean; }
 const integrations = [
   {
     icon: Database,
-    title: 'ERP Systems',
-    description: 'Export structured RFQ data directly into SAP, Oracle, NetSuite, or any ERP that accepts CSV/Excel imports.',
-    logos: ['SAP', 'Oracle', 'NetSuite'],
+    title: 'Export Formats',
+    description: 'Export structured RFQ data as CSV or Excel files that your ERP, quoting, or spreadsheet tools can import.',
+    logos: ['CSV', 'Excel', 'Quoted PDFs'],
   },
   {
     icon: ArrowRightLeft,
-    title: 'P2P Platforms',
-    description: 'Use AutoPilot as the fast front-end that captures and organizes data before it enters your procure-to-pay workflow.',
-    logos: ['Coupa', 'Ariba', 'Jaggaer'],
+    title: 'Procure-to-Pay Workflows',
+    description: 'Use AutoPilot as the front end that captures and organizes RFQ data before it enters your existing procure-to-pay process.',
+    logos: ['Structured Data', 'Line-Item Detail', 'Export Ready'],
   },
   {
     icon: Sheet,
-    title: 'Spreadsheets & Shared Drives',
-    description: 'Prefer Google Sheets or Excel? Export with one click and maintain your current tracking methods.',
-    logos: ['Google Sheets', 'Excel', 'CSV'],
+    title: 'Spreadsheets',
+    description: 'Prefer a spreadsheet? Export with one click and keep your current tracking methods.',
+    logos: ['Excel', 'CSV', 'One Row Per Item'],
   },
   {
     icon: GitBranch,
     title: 'Approval Workflows',
-    description: 'RFQ AutoPilot accelerates the data-gathering stage so that approvals happen on clean, complete information.',
-    logos: ['Slack', 'Teams', 'Email'],
+    description: 'RFQ AutoPilot speeds up the data-gathering stage so approvals happen on clean, complete information.',
+    logos: ['Email Drafts', 'Review Before Sending', 'Structured Data'],
   },
   {
     icon: Users2,

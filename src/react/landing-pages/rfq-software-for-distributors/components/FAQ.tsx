@@ -37,11 +37,11 @@ const FAQS = [
   },
   {
     q: 'Can we track which RFQs converted to orders?',
-    a: 'Yes. The analytics dashboard tracks the complete lifecycle of each RFQ from receipt through quotation to order conversion. You can mark quotes as won, lost, or pending. Win/loss analysis shows your conversion rates by customer, product category, quote value, response time, and sales rep. This data helps identify patterns — which customers convert most often, which products win competitively, and how response speed correlates with win rates. CRM integration syncs this data automatically if you use Salesforce, HubSpot, or similar platforms.',
+    a: 'Yes. The analytics dashboard tracks the complete lifecycle of each RFQ from receipt through quotation to order conversion. You can mark quotes as won, lost, or pending. Win/loss analysis shows your conversion rates by customer, product category, quote value, response time, and sales rep. This data helps identify patterns — which customers convert most often, which products win competitively, and how response speed correlates with win rates. You can export this data for reporting in your own tools.',
   },
   {
     q: 'Is RFQ AutoPilot suitable for small distributors with 5–10 daily RFQs?',
-    a: 'Absolutely. The free plan supports 30 RFQs per month, which is perfect for small distributors processing 1–2 RFQs per day. Even at low volumes, the time savings are significant — each automated quote saves 30–40 minutes of manual work. As your business grows and RFQ volume increases, you upgrade to Solo or Pro plans seamlessly. Many of our most enthusiastic users started as small distributors who grew their capacity specifically because automation allowed them to handle more volume without hiring.',
+    a: 'Absolutely. The free plan supports 30 RFQs per month, which is perfect for small distributors processing 1–2 RFQs per day. Even at low volumes, automating detection and data entry saves time on every quote. As your business grows and RFQ volume increases, you upgrade to Solo or Pro plans seamlessly.',
   },
   {
     q: 'How quickly can our distribution sales team get started?',
@@ -211,8 +211,8 @@ export default function FAQ({ dark }: Props) {
               { label: 'Export Companies', href: '/rfq-management-for-export-companies' },
               { label: 'Outlook Add-in', href: '/outlook-add-in-for-rfq' },
               { label: 'Procurement Extension', href: '/procurement-chrome-extension' },
-              { label: 'Small Business RFQ', href: '/rfq-software-small-business' },
-              { label: 'AI RFQ Generator', href: '/ai-rfq-generator' },
+              { label: 'Small Business RFQ', href: '/rfq-automation-software' },
+              { label: 'AI RFQ Generator', href: '/ai-rfq-processing-tool' },
             ].map(link => (
               <a
                 key={link.href}

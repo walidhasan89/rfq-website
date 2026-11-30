@@ -16,10 +16,10 @@ const benefits = [
 ];
 
 const trustBadges = [
-  { icon: '⭐', text: '4.8/5 on Chrome Web Store' },
+  { icon: '✅', text: 'Free plan available' },
   { icon: '🔒', text: 'Google-reviewed & secure' },
   { icon: '💳', text: 'No credit card for free plan' },
-  { icon: '👥', text: '2,000+ sales professionals' },
+  { icon: '🧾', text: 'Human review before sending' },
   { icon: '⚡', text: '30-second installation' },
 ];
 
@@ -64,7 +64,7 @@ export default function CTA({ darkMode }: CTAProps) {
             <span className="gradient-text">Now Make Gmail Quote for Them.</span>
           </h2>
           <p className={`slide-up delay-200 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>
-            Every sales rep on your team opens Gmail first thing in the morning. RFQ AutoPilot turns that familiar inbox into a powerful quoting machine. Install in 30 seconds. Quote in 5 minutes. Win more deals today.
+            Every sales rep on your team opens Gmail first thing in the morning. RFQ AutoPilot turns that familiar inbox into a powerful quoting machine. Install in 30 seconds. Start with the free plan today.
           </p>
         </div>
 
@@ -151,13 +151,13 @@ export default function CTA({ darkMode }: CTAProps) {
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
             {[
               { label: 'RFQ Automation Software', href: 'https://rfqautopilot.com/rfq-automation-software' },
-              { label: 'AI RFQ Generator', href: 'https://rfqautopilot.com/ai-rfq-generator' },
+              { label: 'AI RFQ Generator', href: 'https://rfqautopilot.com/ai-rfq-processing-tool' },
               { label: 'RFQ Email Management', href: 'https://rfqautopilot.com/rfq-email-management-tool' },
               { label: 'Gmail Extension for Sales', href: 'https://rfqautopilot.com/gmail-chrome-extension-for-sales' },
               { label: 'PDF Data Extraction', href: 'https://rfqautopilot.com/rfq-data-extraction-from-pdf' },
               { label: 'Quotation Email Automation', href: 'https://rfqautopilot.com/quotation-email-automation' },
               { label: 'Procurement Extension', href: 'https://rfqautopilot.com/procurement-chrome-extension' },
-              { label: 'RFQ for Small Business', href: 'https://rfqautopilot.com/rfq-software-small-business' },
+              { label: 'RFQ for Small Business', href: 'https://rfqautopilot.com/rfq-automation-software' },
             ].map((link) => (
               <a
                 key={link.href}

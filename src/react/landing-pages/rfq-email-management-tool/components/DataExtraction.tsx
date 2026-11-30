@@ -19,7 +19,7 @@ const beforeAfter = [
   { without: 'Read through 5–30 pages', with: 'Key fields extracted instantly' },
   { without: 'Manually type data into spreadsheet', with: 'Structured data ready to use' },
   { without: 'Cross-reference part numbers in catalog', with: 'Auto-linked to product catalog' },
-  { without: 'Time: 15–45 minutes per RFQ', with: 'Time: 10–30 seconds per RFQ' },
+  { without: 'Typed by hand, line by line', with: 'Extracted from the attachment' },
   { without: 'Error rate: 5–12%', with: 'Error rate: under 2%' },
 ];
 
@@ -51,7 +51,7 @@ export default function DataExtraction({ darkMode }: Props) {
               <a href="https://rfqautopilot.com/rfq-data-extraction-from-pdf" className="text-blue-500 hover:text-blue-400 underline underline-offset-2">
                 RFQ data extraction from PDF
               </a>{' '}
-              engine processes attachments in seconds — achieving 94–98% accuracy on standard procurement documents.
+              engine reads attachments and structures the line items for review — text-based PDFs and scanned documents alike.
             </p>
           </div>
 
@@ -69,7 +69,7 @@ export default function DataExtraction({ darkMode }: Props) {
                   <span className={`text-sm font-semibold ${darkMode ? 'text-white' : 'text-slate-900'}`}>
                     RFQ_Specs_AcmeMfg.pdf — AI Extracted
                   </span>
-                  <span className="ml-auto px-2 py-0.5 rounded-full text-xs bg-green-500/20 text-green-400 font-semibold">97% accuracy</span>
+                  <span className="ml-auto px-2 py-0.5 rounded-full text-xs bg-green-500/20 text-green-400 font-semibold">Structured</span>
                 </div>
 
                 <div className="p-5 space-y-4">
@@ -192,9 +192,9 @@ export default function DataExtraction({ darkMode }: Props) {
               <div className={`p-5 rounded-2xl border text-center ${
                 darkMode ? 'bg-blue-950/40 border-blue-800/40' : 'bg-blue-50 border-blue-100'
               }`}>
-                <div className="text-4xl font-black text-gradient mb-1">94–98%</div>
-                <div className={`text-sm font-semibold ${darkMode ? 'text-blue-300' : 'text-blue-700'}`}>Extraction Accuracy</div>
-                <div className={`text-xs mt-1 ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>On standard procurement PDFs</div>
+                <div className="text-4xl font-black text-gradient mb-1">Preview</div>
+                <div className={`text-sm font-semibold ${darkMode ? 'text-blue-300' : 'text-blue-700'}`}>Structured Extraction</div>
+                <div className={`text-xs mt-1 ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>Low-confidence fields flagged for review</div>
               </div>
 
               <a
@@ -214,10 +214,10 @@ export default function DataExtraction({ darkMode }: Props) {
           {/* Time savings stat */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
             {[
-              { label: 'Time saved per RFQ', value: '40 min', sub: 'reduced to 30 sec' },
-              { label: 'Extraction accuracy', value: '94–98%', sub: 'on standard PDFs' },
-              { label: 'Error reduction', value: '87%', sub: 'fewer quote errors' },
-              { label: 'More RFQs caught', value: '40–65%', sub: 'vs. email filters' },
+              { label: 'RFQ detection', value: 'Auto', sub: 'no inbox scanning' },
+              { label: 'Extraction', value: 'Multi-format', sub: 'PDF, Excel, Word & scans' },
+              { label: 'Review', value: 'Flagged', sub: 'low-confidence fields' },
+              { label: 'Sending', value: 'Human', sub: 'you approve every quote' },
             ].map((stat) => (
               <div key={stat.label} className={`p-5 rounded-2xl border text-center ${
                 darkMode ? 'bg-slate-900 border-slate-800' : 'bg-white border-slate-100 shadow-sm'

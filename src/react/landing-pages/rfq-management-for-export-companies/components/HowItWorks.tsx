@@ -75,7 +75,7 @@ const HowItWorks: React.FC<HowItWorksProps> = ({ darkMode }) => {
       ),
       title: 'Track Global Performance',
       description: 'Monitor win rates by country, measure response times, track pipeline by region. See exactly which markets are converting and where to double down.',
-      highlight: '31% avg win rate improvement',
+      highlight: 'Win-rate tracking by market',
     },
   ];
 
@@ -112,7 +112,7 @@ const HowItWorks: React.FC<HowItWorksProps> = ({ darkMode }) => {
           <path strokeLinecap="round" strokeLinejoin="round" d="M5.25 14.25h13.5m-13.5 0a3 3 0 01-3-3m3 3a3 3 0 100 6h13.5a3 3 0 100-6m-16.5-3a3 3 0 013-3h13.5a3 3 0 013 3m-19.5 0a4.5 4.5 0 01.9-2.7L5.737 5.1a3.375 3.375 0 012.7-1.35h7.126c1.062 0 2.062.5 2.7 1.35l2.587 3.45a4.5 4.5 0 01.9 2.7m0 0a3 3 0 01-3 3m0 3h.008v.008h-.008v-.008zm0-6h.008v.008h-.008v-.008zm-3 6h.008v.008h-.008v-.008zm0-6h.008v.008h-.008v-.008z" />
         </svg>
       ),
-      features: ['Any IMAP provider', 'Yandex, Zoho, Mail.ru', 'Custom corp email servers', 'Web dashboard results'],
+      features: ['Any IMAP provider', 'Google Workspace & Microsoft 365', 'Custom corporate email servers', 'Web dashboard results'],
       tag: 'Universal',
       tagColor: darkMode ? 'bg-emerald-900/60 text-emerald-300' : 'bg-emerald-100 text-emerald-700',
     },
@@ -271,7 +271,7 @@ const HowItWorks: React.FC<HowItWorksProps> = ({ darkMode }) => {
                   { size: 'Solo exporter', setup: 'Gmail + Chrome extension', features: 'Full extraction, quoting, tracking' },
                   { size: 'Small team (2–5)', setup: 'Google Workspace + shared inbox', features: 'Team assignment, shared catalog' },
                   { size: 'Mid-size (5–20)', setup: 'Outlook 365 + team deployment', features: 'Multi-user, approval workflows' },
-                  { size: 'Large export house (20+)', setup: 'Enterprise deployment', features: 'Custom integration, API access' },
+                  { size: 'Large export house (20+)', setup: 'Guided team rollout', features: 'Higher volume, multi-user' },
                 ].map((row) => (
                   <tr key={row.size} className={`transition-colors ${darkMode ? 'hover:bg-white/5' : 'hover:bg-gray-50'}`}>
                     <td className={`px-6 py-4 font-medium text-sm ${darkMode ? 'text-gray-200' : 'text-gray-900'}`}>{row.size}</td>

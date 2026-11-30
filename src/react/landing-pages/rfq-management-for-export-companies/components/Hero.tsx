@@ -143,17 +143,18 @@ const Hero: React.FC<HeroProps> = ({ darkMode }) => {
         }`}>
           <span className="text-2xl">🌍</span>
           <p className="text-sm sm:text-base font-medium text-left">
-            Export companies using RFQ AutoPilot respond to international buyers{' '}
-            <strong>9x faster</strong> and capture <strong>27% more orders</strong> from overseas markets.
+            RFQ AutoPilot keeps international quote requests moving —{' '}
+            <strong>detected on arrival, extracted from attachments,</strong> and prepared as{' '}
+            <strong>drafts your team reviews</strong> before sending.
           </p>
         </div>
 
         {/* Stats Row */}
         <div className="fade-in delay-500 grid grid-cols-2 sm:grid-cols-4 gap-4 mt-12 max-w-4xl mx-auto">
           {[
-            { value: '9x', label: 'Faster Response' },
-            { value: '40+', label: 'Languages Supported' },
-            { value: '150+', label: 'Currencies' },
+            { value: 'Auto', label: 'RFQ Detection' },
+            { value: 'Multi-format', label: 'Extraction' },
+            { value: 'Drafted', label: 'Quote Preparation' },
             { value: '24/7', label: 'Detection Coverage' },
           ].map((stat) => (
             <div

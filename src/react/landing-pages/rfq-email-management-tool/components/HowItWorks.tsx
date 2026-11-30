@@ -116,7 +116,7 @@ export default function HowItWorks({ darkMode }: Props) {
                 What RFQ AutoPilot Catches That Gmail Filters Miss
               </h3>
               <p className={`text-sm mt-1 ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>
-                Users report catching 40–65% more RFQ emails than their existing filter setups.
+                RFQs that basic keyword filters miss are caught by multi-signal detection.
               </p>
             </div>
 

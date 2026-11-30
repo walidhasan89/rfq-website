@@ -1,6 +1,7 @@
 ---
 title: "How to Create a Professional Branded Quotation PDF"
-description: "A practical checklist for quotation layout, line items, commercial terms, branding, PDF export, and final review."
+metaTitle: "How to Create a Professional Quotation PDF | RFQ AutoPilot"
+description: "Learn how to create a professional branded quotation PDF with the sections, terms, and layout that buyers expect from a supplier quotation."
 pubDate: 2026-07-08
 updatedDate: 2026-07-12
 category: "Quotation Design"

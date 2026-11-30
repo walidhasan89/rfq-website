@@ -1,6 +1,7 @@
 ---
 title: "The Essential Guide to Sourcing Electronic Components and Managing Bills of Materials (BOM)"
-description: "Learn how to source electronic components efficiently, manage Bills of Materials (BOM), reduce supply chain risks, and improve procurement accuracy for electronics manufacturing."
+metaTitle: "Sourcing Electronic Components & BOMs | RFQ AutoPilot"
+description: "Learn how to source electronic components efficiently, manage Bills of Materials, reduce supply chain risk, and improve procurement accuracy."
 pubDate: 2026-09-07
 author: "Walid Hasan"
 category: "RFQ Automation"
@@ -923,9 +924,9 @@ Your team remains responsible for validating components, confirming stock, revie
 <!-- AUTO BLOG LINKS START -->
 ## Helpful RFQ and Procurement Resources
 
-- [RFQ automation software](https://rfqautopilot.com/rfq-automation-software/)
-- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool/)
-- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers/)
+- [RFQ automation software](https://rfqautopilot.com/rfq-automation-software)
+- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool)
+- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers)
 
 <!-- AUTO BLOG LINKS END -->
 

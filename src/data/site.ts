@@ -110,75 +110,9 @@ export type SeoLandingPage = {
 
 export const seoLandingPages: SeoLandingPage[] = [
   {
-    slug: 'rfq-response-software',
-    title: 'RFQ Response Software for Faster, More Professional Quotations',
-    metaTitle: 'RFQ Response Software for Suppliers | RFQ AutoPilot',
-    description:
-      'Turn incoming RFQ emails and attachments into accurate, branded quotations faster with RFQ AutoPilot for suppliers, distributors, and manufacturers.',
-    eyebrow: 'RFQ Response Software',
-    audience: 'suppliers, distributors, manufacturers, wholesalers, and B2B sales teams',
-    problem:
-      'Incoming RFQs often arrive as long email threads, spreadsheets, PDFs, and mixed attachments. Sales teams must manually identify requirements, copy line items, calculate pricing, format a quotation, and write a response. That process is slow, inconsistent, and easy to get wrong.',
-    outcome:
-      'RFQ AutoPilot creates a structured workflow from incoming request to final quotation. It helps your team review extracted requirements, prepare a professional quote, apply company branding, generate a PDF, and respond without rebuilding the same documents from scratch.',
-    benefits: [
-      'Reduce manual copying from emails, PDFs, and attachments',
-      'Keep quote formatting consistent across your sales team',
-      'Respond faster without skipping the human review step',
-      'Create branded PDF quotations from a repeatable workflow',
-      'Reuse company details, terms, and email templates',
-      'Work from a lightweight Chrome extension instead of a complex ERP rollout',
-    ],
-    workflow: [
-      { title: 'Open the incoming RFQ', description: 'Start from the buyer request in your normal email workflow.' },
-      { title: 'Extract and review requirements', description: 'Organize relevant RFQ details and verify them before quoting.' },
-      { title: 'Build the quotation', description: 'Add pricing, commercial terms, branding, and reusable company information.' },
-      { title: 'Export and reply', description: 'Generate a professional PDF and prepare the response email.' },
-    ],
-    faq: [
-      { question: 'Who is RFQ response software for?', answer: 'It is designed for businesses that receive quote requests and need to turn them into accurate sales quotations, including suppliers, distributors, manufacturers, wholesalers, and export sales teams.' },
-      { question: 'Does RFQ AutoPilot send quotations automatically?', answer: 'The workflow is designed to keep the user in control. You review extracted information, pricing, terms, the PDF, and the email before sending.' },
-      { question: 'Can it work with RFQ attachments?', answer: 'RFQ AutoPilot is designed to help interpret RFQ details from email content and common attachment workflows, including PDFs and related documents.' },
-    ],
-    related: ['rfq-email-automation', 'quotation-builder', 'rfq-pdf-data-extraction'],
-  },
-  {
-    slug: 'rfq-email-automation',
-    title: 'RFQ Email Automation Without Losing Control of the Quote',
-    metaTitle: 'RFQ Email Automation for B2B Sales Teams | RFQ AutoPilot',
-    description:
-      'Simplify incoming RFQ email processing, quotation preparation, and professional responses in Gmail and Outlook workflows.',
-    eyebrow: 'RFQ Email Automation',
-    audience: 'B2B sales teams that receive RFQs through Gmail or Outlook',
-    problem:
-      'RFQ emails are rarely clean. Requirements may be split across the subject line, email body, forwarded messages, PDF files, spreadsheets, and buyer notes. Teams lose time moving details between inboxes, calculators, quote templates, and PDF tools.',
-    outcome:
-      'RFQ AutoPilot connects the major steps of the email-to-quote workflow. It helps capture request details, structure them for review, build the quotation, generate a branded PDF, and prepare a reusable response email.',
-    benefits: [
-      'Reduce repetitive copy-and-paste work',
-      'Create a more consistent quotation response process',
-      'Use dynamic email templates for faster replies',
-      'Keep the final review and sending decision with the salesperson',
-      'Support Gmail and Outlook-oriented RFQ workflows',
-      'Avoid replacing your entire inbox or CRM',
-    ],
-    workflow: [
-      { title: 'Receive the RFQ', description: 'Work from the buyer email and its attachments.' },
-      { title: 'Structure the request', description: 'Capture buyer, product, quantity, delivery, and commercial details for review.' },
-      { title: 'Prepare the quote', description: 'Add prices, terms, validity, lead time, and company branding.' },
-      { title: 'Compose the response', description: 'Preview the quotation email and attach the generated PDF before sending.' },
-    ],
-    faq: [
-      { question: 'Does RFQ AutoPilot replace Gmail or Outlook?', answer: 'No. It is designed to support the existing email workflow rather than replace your email platform.' },
-      { question: 'Can I edit the email before sending?', answer: 'Yes. The workflow is built around review and editing before the final message is sent.' },
-      { question: 'Is it useful for low RFQ volume?', answer: 'Yes. The free and Solo plans are suitable for individuals and smaller teams that want a more consistent workflow without enterprise software.' },
-    ],
-    related: ['gmail-rfq-extension', 'outlook-rfq-workflow', 'rfq-response-software'],
-  },
-  {
     slug: 'quotation-builder',
     title: 'Professional Quotation Builder for B2B Suppliers',
-    metaTitle: 'B2B Quotation Builder with Branded PDF Export | RFQ AutoPilot',
+    metaTitle: 'B2B Quotation Builder & Branded PDF Export | RFQ AutoPilot',
     description:
       'Build professional B2B quotations with company branding, line items, commercial terms, PDF export, and reusable email templates.',
     eyebrow: 'Quotation Builder',
@@ -206,7 +140,7 @@ export const seoLandingPages: SeoLandingPage[] = [
       { question: 'Can I edit line items before export?', answer: 'Yes. Extracted and entered information should be reviewed and edited before the quotation is finalized.' },
       { question: 'Does it generate a PDF?', answer: 'Yes. Professional PDF quotation generation is a core part of the workflow.' },
     ],
-    related: ['rfq-response-software', 'rfq-pdf-data-extraction', 'rfq-software-for-distributors'],
+    related: ['rfq-software-for-distributors', 'rfq-software-for-manufacturers', 'outlook-rfq-workflow'],
   },
   {
     slug: 'rfq-software-for-distributors',
@@ -239,7 +173,7 @@ export const seoLandingPages: SeoLandingPage[] = [
       { question: 'Can it handle part numbers and line items?', answer: 'The quote workflow is designed around structured RFQ line items, including descriptions, quantities, and other relevant details.' },
       { question: 'Can multiple salespeople use it?', answer: 'Plan and account capabilities should be selected based on your team size and workflow. Contact support for current team options.' },
     ],
-    related: ['rfq-software-for-manufacturers', 'quotation-builder', 'rfq-email-automation'],
+    related: ['rfq-software-for-manufacturers', 'quotation-builder', 'outlook-rfq-workflow'],
   },
   {
     slug: 'rfq-software-for-manufacturers',
@@ -272,40 +206,7 @@ export const seoLandingPages: SeoLandingPage[] = [
       { question: 'Can it process drawings?', answer: 'The extension should not replace engineering review. Supporting documents can be part of the RFQ workflow, but technical drawings and specifications must be verified by qualified staff.' },
       { question: 'Is human approval required?', answer: 'Yes. Every quotation should be reviewed for technical accuracy, pricing, terms, and buyer requirements before sending.' },
     ],
-    related: ['rfq-software-for-distributors', 'rfq-pdf-data-extraction', 'rfq-response-software'],
-  },
-  {
-    slug: 'gmail-rfq-extension',
-    title: 'Gmail RFQ Extension for Faster Quote Responses',
-    metaTitle: 'Gmail RFQ Extension for Suppliers | RFQ AutoPilot',
-    description:
-      'Capture RFQ details, build branded quotations, generate PDFs, and prepare buyer responses from a Gmail-centered workflow.',
-    eyebrow: 'Gmail RFQ Extension',
-    audience: 'sales teams that manage incoming quote requests through Gmail',
-    problem:
-      'Moving information from Gmail into spreadsheets, quote documents, PDF tools, and response templates creates unnecessary steps and inconsistent output.',
-    outcome:
-      'RFQ AutoPilot brings the quotation workflow closer to Gmail. It helps users work from the incoming request, review structured details, build the quote, generate the PDF, and open a prepared Gmail response.',
-    benefits: [
-      'Work from the buyer email instead of starting from a blank document',
-      'Reduce repeated copying between browser tabs',
-      'Use reusable email templates with dynamic information',
-      'Generate a branded quotation PDF',
-      'Preview the response before sending',
-      'Keep the salesperson in control of the final email',
-    ],
-    workflow: [
-      { title: 'Open the RFQ in Gmail', description: 'Start with the buyer message and attachments.' },
-      { title: 'Review extracted information', description: 'Check names, line items, quantities, dates, and requirements.' },
-      { title: 'Create the quotation', description: 'Complete pricing, terms, branding, and PDF output.' },
-      { title: 'Prepare Gmail compose', description: 'Use the email preview and compose integration to respond.' },
-    ],
-    faq: [
-      { question: 'Does the extension send email without review?', answer: 'The intended workflow includes preview and user confirmation before sending the final message.' },
-      { question: 'Can I customize the response email?', answer: 'Yes. Reusable email templates and dynamic variables help create consistent but editable responses.' },
-      { question: 'Do I need to leave Gmail?', answer: 'Some quotation work happens in the extension panel, but the workflow is designed to remain close to your normal Gmail process.' },
-    ],
-    related: ['rfq-email-automation', 'quotation-builder', 'outlook-rfq-workflow'],
+    related: ['rfq-software-for-distributors', 'quotation-builder', 'outlook-rfq-workflow'],
   },
   {
     slug: 'outlook-rfq-workflow',
@@ -338,39 +239,6 @@ export const seoLandingPages: SeoLandingPage[] = [
       { question: 'Can I use the PDF outside Outlook?', answer: 'Yes. The generated quotation PDF can be used in your normal buyer communication workflow.' },
       { question: 'Does it replace our quotation approval process?', answer: 'No. Internal pricing, technical, credit, and management approvals should remain part of your company process.' },
     ],
-    related: ['rfq-email-automation', 'gmail-rfq-extension', 'rfq-response-software'],
-  },
-  {
-    slug: 'rfq-pdf-data-extraction',
-    title: 'RFQ PDF Data Extraction for Faster Quotation Preparation',
-    metaTitle: 'RFQ PDF Data Extraction for Quote Workflows | RFQ AutoPilot',
-    description:
-      'Reduce manual copying from RFQ PDFs and attachments by structuring relevant information for review and quotation preparation.',
-    eyebrow: 'RFQ PDF Data Extraction',
-    audience: 'sales teams that receive buyer requirements in PDF files and attachments',
-    problem:
-      'RFQ PDFs may contain line items, buyer references, delivery requirements, terms, contact information, and notes in different layouts. Copying everything manually is slow and error-prone.',
-    outcome:
-      'RFQ AutoPilot helps identify and structure useful information from RFQ document workflows so the user can review it, correct it, and continue into the quotation builder.',
-    benefits: [
-      'Reduce repetitive copying from PDF documents',
-      'Bring important RFQ details into a structured review step',
-      'Correct extracted content before it enters the quote',
-      'Move from document review to quotation preparation faster',
-      'Keep source attachments available for verification',
-      'Avoid treating AI extraction as automatic approval',
-    ],
-    workflow: [
-      { title: 'Open the email and PDF', description: 'Start with the original buyer request and source document.' },
-      { title: 'Extract candidate details', description: 'Identify relevant line items, quantities, references, dates, and terms.' },
-      { title: 'Verify against the source', description: 'Review every important field and correct any missing or uncertain information.' },
-      { title: 'Build the quotation', description: 'Use approved data to prepare the branded quote and response.' },
-    ],
-    faq: [
-      { question: 'Is PDF extraction always perfect?', answer: 'No extraction system should be treated as perfect. Scanned files, unusual tables, low-quality documents, and complex formatting can require manual correction.' },
-      { question: 'Should I verify extracted quantities and prices?', answer: 'Yes. Quantities, part numbers, specifications, dates, prices, and commercial terms must be checked against the original RFQ before sending a quotation.' },
-      { question: 'Can it replace technical document review?', answer: 'No. It supports data handling but does not replace engineering, legal, quality, compliance, or technical review.' },
-    ],
-    related: ['quotation-builder', 'rfq-software-for-manufacturers', 'rfq-response-software'],
+    related: ['quotation-builder', 'rfq-software-for-manufacturers', 'rfq-software-for-distributors'],
   },
 ];

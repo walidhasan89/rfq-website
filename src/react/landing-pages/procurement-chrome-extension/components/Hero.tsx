@@ -1,4 +1,4 @@
-import { Chrome, Star, Users, Clock, Zap } from 'lucide-react';
+import { Chrome, Users, Clock, Zap } from 'lucide-react';
 import { useEffect, useRef } from 'react';
 
 interface HeroProps {
@@ -87,18 +87,14 @@ export default function Hero({ darkMode }: HeroProps) {
           <div className={`mt-10 flex flex-wrap items-center justify-center gap-4 sm:gap-8 reveal visible reveal-delay-3
             ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}
           >
-            <div className="flex items-center gap-2">
-              <div className="flex items-center gap-0.5">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} size={14} fill="#f59e0b" className="text-amber-400" />
-                ))}
-              </div>
-              <span className="text-sm font-medium">Trusted by 500+ teams</span>
+            <div className="flex items-center gap-1.5">
+              <Zap size={14} className="text-brand-500" />
+              <span className="text-sm font-medium">Free plan available</span>
             </div>
             <div className="hidden sm:block w-px h-4 bg-current opacity-20" />
             <div className="flex items-center gap-1.5">
               <Clock size={14} className="text-brand-500" />
-              <span className="text-sm font-medium">5+ hours saved per week</span>
+              <span className="text-sm font-medium">Human review before sending</span>
             </div>
             <div className="hidden sm:block w-px h-4 bg-current opacity-20" />
             <div className="flex items-center gap-1.5">
@@ -192,9 +188,9 @@ export default function Hero({ darkMode }: HeroProps) {
                 }`}>
                   <div className="flex items-start justify-between mb-3">
                     <div>
-                      <h3 className={`text-sm font-bold ${darkMode ? 'text-white' : 'text-slate-900'}`}>
+                      <p className={`text-sm font-bold ${darkMode ? 'text-white' : 'text-slate-900'}`}>
                         RFQ #4421 — Steel Parts Q2 2025
-                      </h3>
+                      </p>
                       <p className="text-xs opacity-60 mt-0.5">From: procurement@acme.com</p>
                     </div>
                     <span className="text-xs px-2 py-1 bg-brand-500 text-white rounded-lg font-medium">

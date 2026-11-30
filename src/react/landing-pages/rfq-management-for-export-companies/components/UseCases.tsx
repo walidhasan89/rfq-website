@@ -280,11 +280,11 @@ const UseCases: React.FC<UseCasesProps> = ({ darkMode }) => {
               📊 Daily Comparison: Sarah's Full Day
             </h3>
             <p className={`text-sm mt-1 ${darkMode ? 'text-gray-400' : 'text-gray-500'}`}>
-              100% RFQ clearance rate. Zero overnight backlog. Whether you're a{' '}
+              Every overnight RFQ surfaced and prepared for review. Whether you're a{' '}
               <a href="https://rfqautopilot.com/rfq-software-for-manufacturers" className={`font-semibold underline underline-offset-2 ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>
                 manufacturer
               </a>,{' '}
-              <a href="https://rfqautopilot.com/rfq-software-small-business" className={`font-semibold underline underline-offset-2 ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>
+              <a href="https://rfqautopilot.com/rfq-automation-software" className={`font-semibold underline underline-offset-2 ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>
                 small business
               </a>, or large export house — results are the same.
             </p>

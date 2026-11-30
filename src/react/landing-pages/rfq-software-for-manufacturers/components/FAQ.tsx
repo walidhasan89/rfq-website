@@ -22,7 +22,7 @@ const buildFaqs = (darkMode: boolean): FAQItem[] => [
     q: 'How does RFQ AutoPilot extract data from manufacturing PDFs and technical drawings?',
     a: (
       <>
-        Our <a href="https://rfqautopilot.com/rfq-data-extraction-from-pdf" className={`underline underline-offset-2 ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>RFQ data extraction from PDF</a> uses advanced OCR, natural language processing, and manufacturing-specific pattern recognition. The extraction engine is trained on thousands of manufacturing document types — specification sheets, RFQ forms, procurement templates, and PDF exports of technical drawings. It extracts part numbers, material callouts (e.g., "6061-T6 Aluminum," "304 Stainless Steel"), quantities, tolerance requirements, surface finish callouts, certification requirements, delivery dates, and commercial terms. Extraction accuracy ranges from 94–98% on standard manufacturing documents.
+        Our <a href="https://rfqautopilot.com/rfq-data-extraction-from-pdf" className={`underline underline-offset-2 ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>RFQ data extraction from PDF</a> uses advanced OCR, natural language processing, and manufacturing-specific pattern recognition. The extraction engine recognizes manufacturing document patterns from specification sheets, RFQ forms, procurement templates, and PDF exports of technical drawings. It extracts part numbers, material callouts (e.g., "6061-T6 Aluminum," "304 Stainless Steel"), quantities, tolerance requirements, surface finish callouts, certification requirements, delivery dates, and commercial terms. Low-confidence fields are flagged for review before the data is used in a quote. See our <a href="https://rfqautopilot.com/blog/manufacturing-rfq-automation" className={`underline underline-offset-2 ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>guide to manufacturing RFQ automation</a> for the complete workflow.
       </>
     ),
   },
@@ -30,7 +30,7 @@ const buildFaqs = (darkMode: boolean): FAQItem[] => [
     q: 'Can RFQ AutoPilot parse multi-level Bills of Material (BOMs)?',
     a: (
       <>
-        Yes. RFQ AutoPilot's BOM parsing engine handles both flat BOMs (single-level component lists) and multi-level <a href="https://en.wikipedia.org/wiki/Bill_of_materials" target="_blank" rel="noopener noreferrer" className={`underline underline-offset-2 ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>Bills of Material</a> (assemblies containing sub-assemblies and components). It correctly reads parent-child relationships, indentation structures, and level indicators. The engine processes BOMs with 10 line items or 500+ and supports Excel (.xlsx, .csv), PDF, and Word document formats. Parsed BOM data is exportable to your ERP system's import format with one click.
+        Yes. RFQ AutoPilot's BOM parsing engine handles both flat BOMs (single-level component lists) and multi-level <a href="https://en.wikipedia.org/wiki/Bill_of_materials" target="_blank" rel="noopener noreferrer" className={`underline underline-offset-2 ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>Bills of Material</a> (assemblies containing sub-assemblies and components). It correctly reads parent-child relationships, indentation structures, and level indicators. The engine processes both short flat lists and large multi-level assemblies, and supports Excel (.xlsx, .csv), PDF, and Word document formats. Parsed BOM data is exportable to your ERP system's import format with one click.
       </>
     ),
   },
@@ -38,7 +38,7 @@ const buildFaqs = (darkMode: boolean): FAQItem[] => [
     q: 'Does RFQ AutoPilot work with my ERP system?',
     a: (
       <>
-        RFQ AutoPilot exports extracted data in CSV and Excel formats compatible with virtually every ERP system used in manufacturing, including SAP, Oracle NetSuite, Epicor, JobBOSS (ECI), IQMS/DELMIAworks, E2 Shop System, ProShop, Fishbowl, Sage, and Microsoft Dynamics. On the Pro plan, API access enables direct integration for automated data transfer. Learn more about our <a href="https://rfqautopilot.com/rfq-automation-software" className={`underline underline-offset-2 ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>RFQ automation software</a> and ERP integrations.
+        RFQ AutoPilot exports extracted data in CSV and Excel formats that can be imported into your ERP, quoting, or spreadsheet tools. Learn more about our <a href="https://rfqautopilot.com/rfq-automation-software" className={`underline underline-offset-2 ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>RFQ automation software</a> and how it fits your quoting workflow.
       </>
     ),
   },
@@ -54,7 +54,7 @@ const buildFaqs = (darkMode: boolean): FAQItem[] => [
     q: 'Is RFQ AutoPilot suitable for small job shops with only 1–2 people handling quotes?',
     a: (
       <>
-        Absolutely. RFQ AutoPilot is ideal <a href="https://rfqautopilot.com/rfq-software-small-business" className={`underline underline-offset-2 ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>RFQ software for small businesses</a> and owner-operators. The free plan supports 30 RFQs per month, covering most small shops. The Solo plan at $14.99/month handles 300 RFQs — more than enough for shops processing 50–60 per week. With AI-generated quotes and automated data extraction, what used to take an hour per RFQ now takes 10 minutes. See resources for <a href="https://www.nist.gov/mep" target="_blank" rel="noopener noreferrer" className={`underline underline-offset-2 ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>small and medium manufacturers</a> from NIST MEP.
+        Absolutely. RFQ AutoPilot is ideal <a href="https://rfqautopilot.com/rfq-automation-software" className={`underline underline-offset-2 ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>RFQ software for small businesses</a> and owner-operators. The free plan supports 30 RFQs per month, covering most small shops. The Solo plan at $14.99/month handles 300 RFQs — more than enough for shops processing 50–60 per week. Extraction and quotation drafting are handled for you, so your time goes into confirming prices and sending the reply. See resources for <a href="https://www.nist.gov/mep" target="_blank" rel="noopener noreferrer" className={`underline underline-offset-2 ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>small and medium manufacturers</a> from NIST MEP.
       </>
     ),
   },
@@ -62,7 +62,7 @@ const buildFaqs = (darkMode: boolean): FAQItem[] => [
     q: 'How is RFQ AutoPilot different from dedicated quoting software like Paperless Parts or Quoter?',
     a: (
       <>
-        Dedicated quoting platforms focus on cost estimation and pricing — they help you calculate machining times, material costs, and labor hours. They do not typically handle RFQ email detection, email-based data extraction, or inbox management. RFQ AutoPilot is an <a href="https://rfqautopilot.com/ai-rfq-generator" className={`underline underline-offset-2 ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>AI RFQ generator</a> that focuses on the front end: detecting RFQ emails, extracting data from attachments, and organizing your pipeline. It feeds clean data into your quoting process — many manufacturers use both tools in combination.
+        Dedicated quoting platforms focus on cost estimation and pricing — they help you calculate machining times, material costs, and labor hours. They do not typically handle RFQ email detection, email-based data extraction, or inbox management. RFQ AutoPilot is an <a href="https://rfqautopilot.com/ai-rfq-processing-tool" className={`underline underline-offset-2 ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>AI RFQ generator</a> that focuses on the front end: detecting RFQ emails, extracting data from attachments, and organizing your pipeline. It feeds clean data into your quoting process — many manufacturers use both tools in combination.
       </>
     ),
   },
@@ -75,10 +75,10 @@ const buildFaqs = (darkMode: boolean): FAQItem[] => [
     ),
   },
   {
-    q: 'Does RFQ AutoPilot support ITAR-controlled or classified manufacturing RFQs?',
+    q: 'How does RFQ AutoPilot handle regulated or sensitive manufacturing documents?',
     a: (
       <>
-        RFQ AutoPilot's standard cloud processing is hosted on U.S.-based servers with SOC 2 Type II certification and AES-256 encryption. For ITAR-registered manufacturers handling controlled technical data, our Enterprise plan offers enhanced security options including U.S.-only data processing guarantees, additional access controls, and compliance documentation for your ITAR security plan. RFQ AutoPilot never stores email content permanently and never shares data with third parties.
+        RFQ AutoPilot is a business tool for RFQ and quotation workflows, with AES-256 encryption at rest and TLS 1.3 in transit. For controlled, export-restricted, or classified documents, contact us before processing so we can discuss your requirements. RFQ AutoPilot never stores email content permanently and never shares data with third parties.
       </>
     ),
   },
@@ -86,7 +86,7 @@ const buildFaqs = (darkMode: boolean): FAQItem[] => [
     q: "What's the typical payback period for a manufacturing company using RFQ AutoPilot?",
     a: (
       <>
-        Based on user data, the typical payback period for RFQ AutoPilot is 1–5 business days. A manufacturer processing 50 RFQs per week saves approximately 282 hours per month in labor — valued at ~$9,870/month at $35/hour fully-loaded. The Pro plan costs $300/year. The labor savings alone deliver a 150x+ annual ROI. This is why RFQ AutoPilot is recognized as the leading <a href="https://rfqautopilot.com/quotation-email-automation" className={`underline underline-offset-2 ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>quotation email automation</a> tool for manufacturing teams.
+        Payback depends on your RFQ volume and how much manual entry the workflow replaces. The free plan covers 30 RFQs per month, so you can measure the time savings on your own documents before paying anything; paid plans start at $14.99/month, with the Pro plan at $300/year. To see where the manual time usually goes, read about <a href="https://rfqautopilot.com/quotation-email-automation" className={`underline underline-offset-2 ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>quotation email automation</a>.
       </>
     ),
   },
@@ -209,9 +209,10 @@ export default function FAQ({ darkMode }: FAQProps) {
                   </span>
                 </button>
 
-                {/* Answer — only in DOM when open, no CSS transitions */}
-                {isOpen && (
-                  <div style={{
+                {/* Answer — kept in the DOM so it is present in the initial HTML;
+                    shown/hidden via inline display only, so the toggle behaviour is unchanged. */}
+                <div style={{
+                    display: isOpen ? 'block' : 'none',
                     padding: '0 24px 20px 24px',
                     borderTop: darkMode ? '1px solid rgba(59,130,246,0.2)' : '1px solid #dbeafe',
                     paddingTop: '16px',
@@ -226,7 +227,6 @@ export default function FAQ({ darkMode }: FAQProps) {
                       {faq.a}
                     </div>
                   </div>
-                )}
               </div>
             );
           })}

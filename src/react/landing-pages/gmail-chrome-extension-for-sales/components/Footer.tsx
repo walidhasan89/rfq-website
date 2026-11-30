@@ -57,7 +57,7 @@ export default function Footer({ darkMode }: FooterProps) {
               </span>
             </a>
             <p className={`text-sm leading-relaxed mb-4 ${darkMode ? 'text-slate-500' : 'text-slate-500'}`}>
-              The #1 Gmail Chrome Extension for sales teams handling RFQ emails. Auto-detect, extract, and quote — all inside Gmail.
+              A Gmail Chrome extension for sales teams handling RFQ emails. Auto-detect, extract, and quote — all inside Gmail.
             </p>
             <a
               href="mailto:support@rfqautopilot.com"

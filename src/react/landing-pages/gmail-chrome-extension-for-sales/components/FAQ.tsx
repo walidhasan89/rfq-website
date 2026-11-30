@@ -62,7 +62,7 @@ const faqs = [
       <>
         Tools like{' '}
         <a
-          href="https://www.streak.com/how-streak-works"
+          href="https://www.streak.com/features"
           target="_blank"
           rel="noopener noreferrer"
           className={`underline underline-offset-2 transition-colors ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}
@@ -123,7 +123,7 @@ const faqs = [
         >
           RFQ data extraction from PDF
         </a>{' '}
-        handles files up to 50MB — including files shared via Google Drive links within emails (with your permission).
+        handles files up to 50MB — including files shared via Google Drive links within emails (with your permission). For more on keeping RFQ emails organized, see our <a href="https://rfqautopilot.com/blog/rfq-email-automation" className="underline underline-offset-2 text-blue-600 hover:text-blue-700">RFQ email automation guide</a>.
       </>
     ),
   },
@@ -141,7 +141,7 @@ const faqs = [
       <>
         Yes. RFQ AutoPilot offers a permanent free plan that includes 30 RFQs per month, 10 AI credits, basic email detection, standard templates, and an analytics dashboard. No credit card required. No trial expiration. Use it for free as long as you want. This is ideal for{' '}
         <a
-          href="https://rfqautopilot.com/rfq-software-small-business"
+          href="https://rfqautopilot.com/rfq-automation-software"
           className="underline underline-offset-2 text-blue-600 hover:text-blue-700"
         >
           small business RFQ management

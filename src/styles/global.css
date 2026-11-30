@@ -2269,7 +2269,10 @@ html[data-theme='dark'] .founder-hero {
   display: none;
 }
 
-.blog-search button,
+/* Scoped to the clear control only. A bare `.blog-search button` selector has
+   higher specificity than `.blog-search-suggestion`, so it silently overrode
+   the suggestion rows' grid layout and left them centre-aligned. */
+.blog-search-input-wrap button,
 .blog-page-link,
 .blog-page-number {
   display: inline-flex;
@@ -2287,7 +2290,7 @@ html[data-theme='dark'] .founder-hero {
   transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
 }
 
-.blog-search button {
+.blog-search-input-wrap button {
   margin-right: 7px;
   padding: 0 12px;
 }
@@ -2301,20 +2304,29 @@ html[data-theme='dark'] .founder-hero {
 }
 
 .blog-search-suggestions {
+  --suggestion-accent: var(--brand-600);
+  --suggestion-tint: rgba(3, 102, 249, 0.08);
+  --suggestion-line: rgba(3, 102, 249, 0.22);
   position: absolute;
-  z-index: 20;
+  z-index: 30;
   top: calc(100% + 10px);
   left: 0;
   right: 0;
   overflow: hidden;
-  border: 1px solid rgba(3, 102, 249, 0.18);
-  border-radius: 18px;
-  background: color-mix(in srgb, var(--surface) 94%, transparent);
-  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.14);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid var(--border-strong);
+  border-radius: 20px;
+  background: var(--surface);
+  box-shadow: 0 30px 70px rgba(2, 8, 24, 0.28), 0 2px 6px rgba(2, 8, 24, 0.08);
   transform-origin: top center;
   animation: blog-suggestions-in 0.22s ease both;
+}
+
+html[data-theme='dark'] .blog-search-suggestions,
+html.dark .blog-search-suggestions {
+  --suggestion-accent: #74c9ff;
+  --suggestion-tint: rgba(74, 209, 252, 0.1);
+  --suggestion-line: rgba(74, 209, 252, 0.26);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.5), 0 2px 6px rgba(0, 0, 0, 0.3);
 }
 
 .blog-search-suggestions[hidden] {
@@ -2326,67 +2338,125 @@ html[data-theme='dark'] .founder-hero {
   align-items: center;
   justify-content: space-between;
   gap: 14px;
-  padding: 13px 14px 10px;
+  padding: 12px 16px;
   border-bottom: 1px solid var(--border);
-  color: var(--text);
-  font-size: 0.76rem;
+  color: var(--text-muted);
+  font-size: 0.66rem;
   font-weight: 850;
+  letter-spacing: 0.09em;
   text-transform: uppercase;
 }
 
 .blog-search-suggestions-head small {
-  color: var(--text-muted);
-  font-size: 0.72rem;
-  font-weight: 750;
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border: 1px solid var(--suggestion-line);
+  border-radius: 999px;
+  background: var(--suggestion-tint);
+  color: var(--suggestion-accent);
+  font-size: 0.66rem;
+  font-weight: 850;
+  letter-spacing: 0;
   text-transform: none;
 }
 
 .blog-search-suggestion-list {
   display: grid;
-  max-height: 390px;
+  gap: 2px;
+  max-height: min(400px, 62vh);
   overflow-y: auto;
-  padding: 7px;
+  overscroll-behavior: contain;
+  padding: 8px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--suggestion-line) transparent;
+}
+
+.blog-search-suggestion-list::-webkit-scrollbar {
+  width: 10px;
+}
+
+.blog-search-suggestion-list::-webkit-scrollbar-thumb {
+  border: 3px solid transparent;
+  border-radius: 999px;
+  background: var(--suggestion-line);
+  background-clip: content-box;
+}
+
+/* `display: grid` above would otherwise win over the hidden attribute. */
+.blog-search-suggestion-list[hidden] {
+  display: none;
 }
 
 .blog-search-suggestion {
   display: grid;
-  grid-template-columns: 38px minmax(0, 1fr);
-  gap: 11px;
+  grid-template-columns: 34px minmax(0, 1fr) 16px;
+  align-items: center;
+  gap: 12px;
   width: 100%;
-  min-height: 62px;
+  min-height: 0;
   margin: 0;
-  border: 0;
-  border-radius: 14px;
+  border: 1px solid transparent;
+  border-radius: 13px;
   background: transparent;
-  padding: 10px;
+  padding: 10px 12px;
   color: var(--text);
+  cursor: pointer;
   text-align: left;
+  text-decoration: none;
+  /* The resting state stays visible and the animation supplies its own hidden
+     start, so a blocked, cancelled or never-started animation cannot hide results. */
+  animation: blog-suggestion-item-in 0.28s ease var(--suggestion-delay, 0ms) backwards;
+  transition: background 0.18s ease, border-color 0.18s ease;
+}
+
+.blog-search-suggestion::after {
+  content: '';
+  width: 16px;
+  height: 16px;
+  background-color: currentColor;
   opacity: 0;
-  transform: translateY(8px);
-  animation: blog-suggestion-item-in 0.28s ease var(--suggestion-delay, 0ms) both;
+  transform: translateX(-4px);
+  transition: opacity 0.18s ease, transform 0.18s ease;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m9 18 6-6-6-6'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m9 18 6-6-6-6'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 
 .blog-search-suggestion:hover,
 .blog-search-suggestion.is-active {
-  background: rgba(3, 102, 249, 0.08);
-  color: var(--brand-700);
+  border-color: var(--suggestion-line);
+  background: var(--suggestion-tint);
   transform: translateY(0);
+}
+
+.blog-search-suggestion:hover::after,
+.blog-search-suggestion.is-active::after {
+  opacity: 0.75;
+  transform: translateX(0);
 }
 
 .blog-search-suggestion-icon {
   display: grid;
-  width: 38px;
-  height: 38px;
+  width: 34px;
+  height: 34px;
   place-items: center;
-  border: 1px solid rgba(3, 102, 249, 0.14);
-  border-radius: 12px;
-  background: rgba(3, 102, 249, 0.08);
-  color: var(--brand-700);
-  font-size: 0.82rem;
-  font-weight: 900;
+  border: 1px solid var(--suggestion-line);
+  border-radius: 10px;
+  background: var(--suggestion-tint);
+  color: var(--suggestion-accent);
+  transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+.blog-search-suggestion:hover .blog-search-suggestion-icon,
+.blog-search-suggestion.is-active .blog-search-suggestion-icon {
+  border-color: transparent;
+  background: var(--gradient-brand);
+  color: #ffffff;
 }
 
 .blog-search-suggestion-copy {
+  display: grid;
+  gap: 3px;
   min-width: 0;
 }
 
@@ -2397,25 +2467,118 @@ html[data-theme='dark'] .founder-hero {
 
 .blog-search-suggestion-copy strong {
   overflow: hidden;
-  color: inherit;
-  font-size: 0.9rem;
-  line-height: 1.35;
+  color: var(--text);
+  font-size: 0.88rem;
+  font-weight: 750;
+  line-height: 1.3;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  transition: color 0.18s ease;
+}
+
+.blog-search-suggestion-copy small {
+  overflow: hidden;
+  color: var(--text-muted);
+  font-size: 0.7rem;
+  font-weight: 700;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 
-.blog-search-suggestion-copy small {
-  margin-top: 4px;
-  color: var(--text-muted);
-  font-size: 0.72rem;
-  font-weight: 750;
+.blog-search-suggestion:hover .blog-search-suggestion-copy strong,
+.blog-search-suggestion.is-active .blog-search-suggestion-copy strong {
+  color: var(--suggestion-accent);
 }
 
 .blog-search-suggestion mark {
-  border-radius: 5px;
-  background: rgba(74, 209, 252, 0.22);
+  border-radius: 4px;
+  background: rgba(74, 209, 252, 0.26);
   color: inherit;
+  font-weight: 850;
   padding: 0 2px;
+}
+
+html[data-theme='dark'] .blog-search-suggestion mark,
+html.dark .blog-search-suggestion mark {
+  background: rgba(74, 209, 252, 0.2);
+  color: #eaf6ff;
+}
+
+/* Empty state + keyboard hints keep the panel from collapsing to a bare header. */
+.blog-search-suggestions-empty {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  padding: 30px 22px 34px;
+  text-align: center;
+}
+
+.blog-search-suggestions-empty[hidden] {
+  display: none;
+}
+
+.blog-search-suggestions-empty > span {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 4px;
+  place-items: center;
+  border: 1px solid var(--suggestion-line);
+  border-radius: 12px;
+  background: var(--suggestion-tint);
+  color: var(--suggestion-accent);
+}
+
+.blog-search-suggestions-empty strong {
+  color: var(--text);
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.blog-search-suggestions-empty p {
+  max-width: 34ch;
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+
+.blog-search-suggestions-foot {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 9px 16px;
+  border-top: 1px solid var(--border);
+  background: var(--surface-soft);
+  color: var(--text-muted);
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.blog-search-suggestions-foot span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.blog-search-suggestions-foot kbd {
+  display: inline-grid;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  place-items: center;
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.66rem;
+  font-weight: 850;
+  line-height: 1;
+}
+
+.blog-search-suggestions-foot[hidden] {
+  display: none;
 }
 
 .featured-post {
@@ -2553,10 +2716,10 @@ html[data-theme='dark'] .founder-hero {
   padding: 25px;
 }
 
+/* Resting state stays visible so search results cannot be left hidden if the
+   entry animation is blocked, cancelled or never starts. */
 .blog-search-results:not([hidden]) .post-card {
-  opacity: 0;
-  transform: translateY(14px) scale(0.985);
-  animation: blog-result-card-in 0.36s ease var(--search-card-delay, 0ms) forwards;
+  animation: blog-result-card-in 0.36s ease var(--search-card-delay, 0ms) backwards;
 }
 
 .post-card-art {
@@ -2609,7 +2772,7 @@ html[data-theme='dark'] .founder-hero {
 
 .blog-page-link:hover,
 .blog-page-number:hover,
-.blog-search button:hover {
+.blog-search-input-wrap button:hover {
   border-color: rgba(3, 102, 249, 0.36);
   color: var(--brand-700);
   transform: translateY(-1px);
@@ -2678,6 +2841,11 @@ html[data-theme='dark'] .founder-hero {
 }
 
 @keyframes blog-suggestion-item-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -2685,6 +2853,11 @@ html[data-theme='dark'] .founder-hero {
 }
 
 @keyframes blog-result-card-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+
   to {
     opacity: 1;
     transform: translateY(0) scale(1);
@@ -3699,13 +3872,7 @@ html[data-theme='dark'] .founder-hero {
     grid-template-columns: minmax(0, 1fr) auto auto;
   }
 
-  .blog-search button {
-    width: calc(100% - 14px);
-    margin: 0 7px 7px;
-  }
-
-  .blog-search button[data-blog-search-clear] {
-    width: auto;
+  .blog-search-input-wrap button {
     margin: 0 7px 0 0;
   }
 
@@ -3713,9 +3880,13 @@ html[data-theme='dark'] .founder-hero {
     max-height: min(430px, 72vh);
   }
 
-  .blog-search-suggestion {
-    width: 100%;
-    margin: 0;
+  .blog-search-suggestion-list {
+    max-height: min(340px, 54vh);
+  }
+
+  /* Keyboard hints are meaningless on touch devices. */
+  .blog-search-suggestions-foot {
+    display: none;
   }
 
   .blog-search-suggestion-copy strong {
@@ -3898,7 +4069,7 @@ html[data-theme='dark'] .rfq-static-island .rfq-static-island-bar {
 .rfq-static-island.is-scrolled .rfq-static-island-bar {
   min-height: 58px;
   padding: 6px 8px 6px 10px;
-  border-radius: 999px;
+  border-radius: 22px;
   box-shadow: 0 18px 55px rgba(15,23,42,.14), inset 0 1px 0 rgba(255,255,255,.7);
 }
 .rfq-static-island .brand { min-width: 0; }
@@ -3926,7 +4097,7 @@ html[data-theme='dark'] .rfq-static-logo-wrap { background: rgba(15,23,42,.86); 
 }
 .rfq-static-island.is-scrolled .rfq-static-brand-copy { max-width: 0; opacity: 0; transform: translateX(-8px); }
 .rfq-static-island .desktop-nav a {
-  border-radius: 999px;
+  border-radius: 10px;
   padding: 9px 13px;
   transition: color 200ms ease, background 200ms ease, padding 520ms cubic-bezier(.22,1,.36,1), transform 200ms ease;
 }
@@ -3935,7 +4106,7 @@ html[data-theme='dark'] .rfq-static-logo-wrap { background: rgba(15,23,42,.86); 
 .rfq-static-theme {
   width: 40px;
   height: 40px;
-  border-radius: 999px;
+  border-radius: 12px;
   overflow: hidden;
   transition: transform 220ms ease;
 }
@@ -3945,7 +4116,7 @@ html[data-theme='dark'] .rfq-static-logo-wrap { background: rgba(15,23,42,.86); 
   0%,100% { box-shadow: 0 0 0 0 rgba(59,130,246,0); }
   45% { box-shadow: 0 0 0 10px rgba(59,130,246,.12); }
 }
-.rfq-static-cta { border-radius: 999px; gap: 8px; }
+.rfq-static-cta { border-radius: 13px; gap: 8px; }
 .rfq-static-cta-arrow { display: inline-flex; transition: transform 220ms ease; }
 .rfq-static-cta:hover .rfq-static-cta-arrow { transform: translateX(3px); }
 .rfq-static-mobile-theme {
@@ -3983,12 +4154,12 @@ html[data-theme='dark'] .rfq-static-logo-wrap { background: rgba(15,23,42,.86); 
 
 .rfq-island-bar {
   min-height: 60px;
-  border-radius: 75px;
+  border-radius: 22px;
 }
 
 html body .rfq-island-bar {
   min-height: 60px !important;
-  border-radius: 75px !important;
+  border-radius: 22px !important;
   overflow: hidden;
 }
 
@@ -3997,17 +4168,17 @@ html body .rfq-island-bar::after {
   border-radius: inherit !important;
 }
 
-/* Keep navbar fully rounded before and after scrolling */
+/* Keep one header radius before and after scrolling, matching the site's card shape */
 html body .rfq-island-bar,
 html body .rfq-island-shell:not(.is-scrolled) .rfq-island-bar,
 html body .rfq-island-shell.is-scrolled .rfq-island-bar {
-  border-radius: 75px !important;
+  border-radius: 22px !important;
   overflow: hidden !important;
 }
 
 html body .rfq-island-bar::before,
 html body .rfq-island-bar::after {
-  border-radius: 75px !important;
+  border-radius: 22px !important;
 }
 
 /* Footer bottom 50/50 layout */

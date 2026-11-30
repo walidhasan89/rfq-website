@@ -30,7 +30,7 @@ const steps = [
     icon: '📦',
     title: 'Import Your Products',
     time: '2–5 minutes',
-    description: 'Open the extension settings panel. Upload a CSV or Excel file with your products, SKUs, and pricing. Or connect your ERP/inventory system via API. Review the imported product list.',
+    description: 'Open the extension settings panel. Upload a CSV or Excel file with your products, SKUs, and pricing. Review the imported product list.',
     note: 'Skip this step initially — the AI still extracts RFQ data while you build your catalog.',
     color: 'from-violet-500 to-violet-600',
   },
@@ -40,7 +40,7 @@ const steps = [
     title: 'Process Your First RFQ',
     time: '60 seconds',
     description: 'Open Gmail, find an email with an RFQ, notice the green RFQ badge. Click the RFQ AutoPilot icon, watch AI extract all data from email and attachments, review the generated quotation draft, click send.',
-    note: 'Most users describe it as "magic" — 15 minutes of manual work completed in seconds.',
+    note: 'The extraction and drafting run automatically — what used to be manual typing is handled for you.',
     color: 'from-green-500 to-emerald-600',
   },
 ];
@@ -201,7 +201,7 @@ export default function Installation({ darkMode }: InstallationProps) {
           </a>
           <span>·</span>
           <a
-            href="https://rfqautopilot.com/ai-rfq-generator"
+            href="https://rfqautopilot.com/ai-rfq-processing-tool"
             className={`underline underline-offset-2 transition-colors ${darkMode ? 'hover:text-blue-400' : 'hover:text-blue-600'}`}
           >
             AI RFQ Generator Guide

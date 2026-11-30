@@ -36,6 +36,8 @@ const formattedDate = post.data.pubDate.toLocaleDateString('en-US', {
   year: 'numeric',
 });
 
+const seoTitle = post.data.metaTitle ?? `${post.data.title} | RFQ AutoPilot`;
+
 const baseUrl = site.url.replace(/\/$/, '');
 const articleUrl = `${baseUrl}/blog/${post.id}`;
 
@@ -92,9 +94,11 @@ const breadcrumbSchema = {
 ---
 
 <OriginalLayout
-  title={`${post.data.title} | RFQ AutoPilot`}
+  title={seoTitle}
   description={post.data.description}
   canonical={`/blog/${post.id}`}
+  type="article"
+  publishedTime={post.data.pubDate.toISOString()}
   jsonLd={[articleSchema, breadcrumbSchema]}
 >
   <div class="rfq-premium-article">

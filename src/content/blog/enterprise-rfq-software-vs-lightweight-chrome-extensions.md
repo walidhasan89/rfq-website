@@ -1,6 +1,7 @@
 ---
 title: "Enterprise RFQ Software vs. Lightweight Chrome Extensions: What SMBs Actually Need"
-description: "Compare enterprise RFQ software and lightweight Chrome extensions to discover which solution best fits small and medium-sized businesses."
+metaTitle: "RFQ Software vs Chrome Extensions | RFQ AutoPilot"
+description: "Compare enterprise RFQ software with a lightweight Chrome extension and see what small and mid-size teams actually need for quotation workflows."
 pubDate: 2026-07-01
 author: "Walid Hasan"
 category: "RFQ Automation"

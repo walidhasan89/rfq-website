@@ -2,61 +2,63 @@ interface UseCasesProps {
   darkMode: boolean;
 }
 
+// Workflow examples for each manufacturing segment. These describe how the
+// product is used, not customers or results — no names or metrics are claimed.
 const cases = [
   {
     emoji: '🏭',
     type: 'CNC Machine Shop',
-    profile: '35 employees · Aerospace & Defense · ISO 9001 + AS9100 · 60+ RFQs/week',
-    quote: '"We were drowning in RFQs. Our guys are machinists, not data entry clerks. RFQ AutoPilot handles all the administrative grunt work so our estimators can focus on what they\'re actually good at — pricing jobs accurately. We paid for the entire year in the first week from jobs we would have missed."',
-    author: 'Mike R., General Manager',
-    company: 'Precision CNC Shop, Ohio',
+    profile: 'Aerospace & defense work · tight tolerances · drawing-heavy RFQs',
+    quote: '"The morning inbox already has RFQs flagged, with part numbers, quantities, and delivery dates pulled out of the drawings and spreadsheets — estimators spend their time pricing the job instead of retyping it."',
+    author: 'Inbox-to-quote workflow',
+    company: 'How a machine shop uses RFQ AutoPilot',
     metrics: [
-      { label: 'RFQ turnaround', before: '4 days', after: '8 hours', color: 'green' },
-      { label: 'Quotes/day (per estimator)', before: '12', after: '35', color: 'blue' },
-      { label: 'Missed RFQs/month', before: '8', after: '0', color: 'green' },
-      { label: 'Q1 new contracts won', before: '', after: '+$380K', color: 'gold' },
+      { label: 'RFQ arrival', before: 'Found by hand in the inbox', after: 'Flagged automatically', color: 'green' },
+      { label: 'Drawing & spec review', before: 'Read manually, page by page', after: 'Key data extracted for review', color: 'blue' },
+      { label: 'Estimating time', before: 'Spent on data entry', after: 'Spent on pricing decisions', color: 'green' },
+      { label: 'Final quotation', before: 'Written from scratch', after: 'Draft prepared, human-reviewed', color: 'gold' },
     ],
   },
   {
     emoji: '⚙️',
     type: 'Sheet Metal Fabrication',
-    profile: '120 employees · Automotive & HVAC OEMs · IATF 16949 · 100+ RFQs/week',
-    quote: '"The BOM parsing alone saved us from hiring two additional estimators. When you process BOMs with 150 line items, manual entry isn\'t just slow — it\'s where errors happen. RFQ AutoPilot eliminated both problems. Our OEM buyers have noticed the difference in our response speed."',
-    author: 'Jennifer L., Director of Sales',
-    company: 'Sheet Metal Fabricator, Michigan',
+    profile: 'Automotive & HVAC OEM work · large multi-level BOMs',
+    quote: '"BOMs arrive as Excel files, PDFs, or both. The line items are parsed straight out of the attachment — including multi-level assemblies — and land in a structured view the estimating team can review without retyping a single row."',
+    author: 'BOM parsing workflow',
+    company: 'How a fabricator uses RFQ AutoPilot',
     metrics: [
-      { label: 'BOM parsing time', before: '1–3 hours', after: '<1 min', color: 'green' },
-      { label: '48-hr deadline compliance', before: '62%', after: '97%', color: 'blue' },
-      { label: 'Quotation error rate', before: '11%', after: '1.5%', color: 'green' },
-      { label: 'RFQ capacity (same team)', before: '60/wk', after: '100+/wk', color: 'gold' },
+      { label: 'BOM entry', before: 'Retyped line by line', after: 'Parsed from the attachment', color: 'green' },
+      { label: 'Parent-child structure', before: 'Tracked manually', after: 'Preserved in the extract', color: 'blue' },
+      { label: 'Deadline tracking', before: 'Checked by hand', after: 'Flagged on the RFQ', color: 'green' },
+      { label: 'Error checking', before: 'Manual proofreading', after: 'Low-confidence fields flagged', color: 'gold' },
     ],
   },
   {
     emoji: '🔌',
     type: 'Contract Electronics Manufacturer',
-    profile: '80 employees · Defense & Medical OEMs · ISO 9001 + IPC-A-610 Class 3',
-    quote: '"In contract electronics manufacturing, a wrong MPN on your quote doesn\'t just lose the deal — it can cause production shutdowns if it makes it to the floor. RFQ AutoPilot\'s extraction accuracy is better than our best data entry person. And it\'s infinitely faster."',
-    author: 'Tom H., VP of Business Development',
-    company: 'Contract Electronics Manufacturer, Texas',
+    profile: 'Defense & medical OEM work · strict part-number accuracy',
+    quote: '"A wrong part number on a quote is expensive to fix. Extracted line items are matched against the catalog, and anything the system is not confident about is flagged for a human check before the quotation goes anywhere."',
+    author: 'Part-number accuracy workflow',
+    company: 'How a contract manufacturer uses RFQ AutoPilot',
     metrics: [
-      { label: '300-line BOM processing', before: '3 hours', after: '4 minutes', color: 'green' },
-      { label: 'RFQ response time', before: '5 days', after: '1.5 days', color: 'blue' },
-      { label: 'Quote accuracy improvement', before: '', after: '+92%', color: 'green' },
-      { label: 'New programs won', before: '', after: '+$1.2M/yr', color: 'gold' },
+      { label: 'Part numbers', before: 'Typed by hand', after: 'Extracted and matched', color: 'green' },
+      { label: 'Spec capture', before: 'Read page by page', after: 'Structured preview', color: 'blue' },
+      { label: 'Response prep', before: 'Built from scratch', after: 'Draft prepared for review', color: 'green' },
+      { label: 'Final check', before: 'No standard step', after: 'Human review built in', color: 'gold' },
     ],
   },
   {
     emoji: '🔧',
     type: 'Small Job Shop — Owner-Operator',
-    profile: '8 employees · General machining · Owner handles sales + quoting · 15–25 RFQs/week',
-    quote: '"I\'m a machinist who has to be a salesman too. RFQ AutoPilot is the closest thing I have to a sales assistant. It reads the emails, pulls the data, and writes the quote — I just punch in my prices and hit send. Best $15/month I\'ve ever spent on my business."',
-    author: 'Carlos D., Owner',
-    company: 'General Machine Shop, California',
+    profile: 'General machining · the owner handles sales and quoting between jobs',
+    quote: '"For a shop where the owner does the quoting, RFQs get surfaced as they arrive instead of being buried under production email. The draft is ready, the prices are yours to set, and you send it from your own address."',
+    author: 'Owner-operator workflow',
+    company: 'How a small shop uses RFQ AutoPilot',
     metrics: [
-      { label: 'Response time', before: '2–3 days', after: 'Same day', color: 'green' },
-      { label: 'Quotes sent/week', before: '10', after: '22', color: 'blue' },
-      { label: 'Monthly revenue increase', before: '', after: '+$18K', color: 'gold' },
-      { label: 'Weekly admin hours recovered', before: '', after: '12+ hrs', color: 'green' },
+      { label: 'Inbox', before: 'Checked between jobs', after: 'RFQs surfaced automatically', color: 'green' },
+      { label: 'Quoting', before: 'Evenings spent on admin', after: 'Drafts ready to price', color: 'blue' },
+      { label: 'Follow-up', before: 'Often missed', after: 'Tracked in the dashboard', color: 'green' },
+      { label: 'Setup', before: 'Separate platform to learn', after: 'Works inside Gmail & Outlook', color: 'gold' },
     ],
   },
 ];
@@ -70,14 +72,14 @@ export default function UseCases({ darkMode }: UseCasesProps) {
           <div className={`inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold border mb-6 ${
             darkMode ? 'border-blue-500/30 bg-blue-500/10 text-blue-300' : 'border-blue-200 bg-blue-50 text-blue-700'
           }`}>
-            Customer Stories
+            Workflow Examples
           </div>
           <h2 className={`text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight mb-6 ${darkMode ? 'text-white' : 'text-gray-950'}`}>
             How Manufacturers Use RFQ AutoPilot{' '}
-            <span className={darkMode ? 'gradient-text-light' : 'gradient-text'}>to Win More Business</span>
+            <span className={darkMode ? 'gradient-text-light' : 'gradient-text'}>in Their Quoting Workflow</span>
           </h2>
           <p className={`text-lg max-w-3xl mx-auto leading-relaxed ${darkMode ? 'text-gray-400' : 'text-gray-600'}`}>
-            From 5-person job shops to 500-employee contract manufacturers — real results from real manufacturing teams.
+            Different shop sizes, the same inbox-to-quote flow — here is how each segment uses RFQ AutoPilot.
           </p>
         </div>
 
@@ -147,11 +149,15 @@ export default function UseCases({ darkMode }: UseCasesProps) {
           ))}
         </div>
 
-        {/* Trust counter */}
+        {/* Note */}
         <div className={`scroll-animate mt-16 rounded-2xl p-8 border text-center ${darkMode ? 'border-blue-500/20 bg-blue-500/5' : 'border-blue-100 bg-blue-50/50'}`}>
-          <div className={`text-5xl font-extrabold mb-2 ${darkMode ? 'gradient-text-light' : 'gradient-text'}`}>10x</div>
-          <div className={`text-lg font-semibold mb-1 ${darkMode ? 'text-white' : 'text-gray-900'}`}>Faster Quoting — From Days to Minutes</div>
-          <div className={`text-sm ${darkMode ? 'text-gray-400' : 'text-gray-500'}`}>Manufacturing teams across CNC, sheet metal, electronics, and job shops are transforming their RFQ workflows</div>
+          <div className={`text-lg font-semibold mb-1 ${darkMode ? 'text-white' : 'text-gray-900'}`}>From Inbox to Reviewed Quotation Draft</div>
+          <div className={`text-sm ${darkMode ? 'text-gray-400' : 'text-gray-500'}`}>
+            RFQ AutoPilot detects RFQs, extracts line items from emails and attachments, matches them against your catalog, and prepares quotation drafts — always with human review before sending.
+          </div>
+          <div className={`text-xs mt-4 ${darkMode ? 'text-gray-600' : 'text-gray-400'}`}>
+            Workflow examples shown above describe product capabilities and do not represent customer testimonials.
+          </div>
         </div>
 
         {/* CTA */}

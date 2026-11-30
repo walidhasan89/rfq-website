@@ -21,8 +21,8 @@ const faqs = [
     ),
   },
   {
-    q: 'Will the Outlook add-in conflict with other add-ins we already use?',
-    a: 'No. RFQ AutoPilot is built on the standard Microsoft Office Add-in platform and follows all Microsoft guidelines for add-in coexistence. It operates independently of other add-ins. If you use Salesforce for Outlook, Microsoft Dynamics add-in, DocuSign, or any other Outlook add-in, RFQ AutoPilot runs alongside them without conflict. Each add-in has its own sidebar space and does not interfere with others. We have tested compatibility with the 50 most popular Outlook add-ins and confirmed zero conflicts.',
+    q: 'Will RFQ AutoPilot conflict with the other tools we already use?',
+    a: 'RFQ AutoPilot works alongside the other tools in your inbox. It does not modify, move, or delete existing emails, and it does not interfere with other extensions or add-ins your team already uses.',
   },
   {
     q: 'Can our IT admin control which users get access to the add-in?',
@@ -50,19 +50,21 @@ const faqs = [
     a: 'RFQ AutoPilot works harmoniously with your existing Outlook rules and folder structure. If you have rules that automatically move emails to specific folders, the add-in detects RFQs in those destination folders as well — not just the main inbox. You can configure the add-in to monitor specific folders, all folders, or only the inbox. Outlook categories applied by the add-in can be used in your own rules for further organization. The add-in never overrides or conflicts with your existing rule configurations.',
   },
   {
-    q: 'Is the Outlook sales productivity add-in available on Microsoft AppSource?',
+    q: 'How do we get RFQ AutoPilot set up for our Outlook team?',
     a: (
       <>
-        Yes. RFQ AutoPilot is listed on{' '}
+        RFQ AutoPilot is distributed as a browser extension — install it from the{' '}
         <a
-          href="https://appsource.microsoft.com"
+          href="https://chromewebstore.google.com/detail/rfq-autopilot/akeilceddenpdgocpcmoiemfhpaofebl"
           target="_blank"
           rel="noopener noreferrer"
           className="text-blue-500 hover:text-blue-600 underline decoration-blue-400/40 transition-colors"
         >
-          Microsoft AppSource
-        </a>
-        , Microsoft's official marketplace for business applications and add-ins. Being on AppSource means the add-in has passed Microsoft's security, compliance, and functionality review process. You can find it by searching "RFQ AutoPilot" in AppSource or directly from the "Get Add-ins" menu within Outlook. AppSource listing also ensures automatic updates — when we release new features, your add-in updates seamlessly without manual reinstallation.
+          Chrome Web Store
+        </a>{' '}
+        and connect your email account to get started. For team rollouts, contact{' '}
+        <a href="mailto:support@rfqautopilot.com" className="text-blue-500 hover:text-blue-600 underline decoration-blue-400/40 transition-colors">support@rfqautopilot.com</a>{' '}
+        and we will help with setup and configuration.
       </>
     ),
   },

@@ -49,7 +49,6 @@ const plans = [
       'Unlimited quote templates',
       'Analytics dashboard',
       'Team collaboration',
-      'API access',
     ],
     cta: 'Start Free Trial',
     highlight: true,
@@ -82,7 +81,7 @@ export default function Pricing({ darkMode }: Props) {
             </h2>
             <p className={`text-lg max-w-2xl mx-auto mb-8 ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>
               Every plan includes AI-powered RFQ email detection and our{' '}
-              <a href="https://rfqautopilot.com/ai-rfq-generator" className="text-blue-500 hover:text-blue-400 underline underline-offset-2">
+              <a href="https://rfqautopilot.com/ai-rfq-processing-tool" className="text-blue-500 hover:text-blue-400 underline underline-offset-2">
                 AI RFQ generator
               </a>
               . No contracts, no hidden fees, cancel anytime.
@@ -201,7 +200,7 @@ export default function Pricing({ darkMode }: Props) {
               All paid plans include <strong>14-day free trial</strong> — No credit card required
             </p>
             <div className={`flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>
-              <span className="flex items-center gap-1.5"><Shield size={12} className="text-blue-400" />Encrypted & GDPR compliant</span>
+              <span className="flex items-center gap-1.5"><Shield size={12} className="text-blue-400" />Encrypted in transit & at rest</span>
               <span className="flex items-center gap-1.5"><Clock size={12} className="text-blue-400" />No contracts — cancel anytime</span>
               <span className="flex items-center gap-1.5"><Zap size={12} className="text-blue-400" />Secure payments via Stripe</span>
             </div>

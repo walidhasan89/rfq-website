@@ -1,7 +1,10 @@
 # Public content is open for search crawlers and AI agents.
 User-agent: *
 Allow: /
-Disallow: /success
+
+# /success is not disallowed on purpose: it carries a "noindex, nofollow" meta
+# tag, and a Disallow rule would prevent crawlers from ever reading it, leaving
+# the URL eligible for index-only listing if it is ever linked externally.
 Disallow: /404
 
 Sitemap: https://rfqautopilot.com/sitemap-index.xml

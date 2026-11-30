@@ -266,7 +266,7 @@ export default function Pricing({ darkMode }: PricingProps) {
             All paid plans include <strong className={darkMode ? 'text-slate-300' : 'text-slate-600'}>14-day free trial</strong> — No credit card required
           </p>
           <div className="flex items-center justify-center gap-6 mt-4">
-            {['🔒 Enterprise-grade encryption', '💳 No credit card for free plan', '✅ Cancel anytime'].map((item) => (
+            {['🔒 Encryption in transit & at rest', '💳 No credit card for free plan', '✅ Cancel anytime'].map((item) => (
               <span key={item} className={`text-xs ${darkMode ? 'text-slate-500' : 'text-slate-400'}`}>{item}</span>
             ))}
           </div>

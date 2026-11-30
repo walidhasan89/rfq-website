@@ -197,10 +197,10 @@ export default function HowItWorks() {
           </p>
           <div className="flex flex-wrap justify-center gap-2.5">
             {[
-              { label: 'Gmail', href: '/gmail-rfq-extension', external: false },
+              { label: 'Gmail', href: '/gmail-chrome-extension-for-sales', external: false },
               { label: 'Outlook', href: '/outlook-rfq-workflow', external: false },
-              { label: 'RFQ Emails', href: '/rfq-email-automation', external: false },
-              { label: 'PDF Attachments', href: '/rfq-pdf-data-extraction', external: false },
+              { label: 'RFQ Emails', href: '/rfq-email-management-tool', external: false },
+              { label: 'PDF Attachments', href: '/rfq-data-extraction-from-pdf', external: false },
               { label: 'Quotation Builder', href: '/quotation-builder', external: false },
               { label: 'Manufacturers', href: '/rfq-software-for-manufacturers', external: false },
               { label: 'Distributors', href: '/rfq-software-for-distributors', external: false },

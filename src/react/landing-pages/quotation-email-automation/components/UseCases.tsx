@@ -17,10 +17,10 @@ const WORKFLOWS = [
       'Matches product to your catalog instantly',
       'Pulls current pricing including customer-specific rates',
       'Generates a clean, simple quotation email',
-      'Draft ready for review in under 60 seconds',
+      'Draft ready for your review',
     ],
     bestFor: 'Standard pricing inquiries, catalog products, service quotes',
-    timeSaved: '15-20 min per quote',
+    timeSaved: 'Extraction automated',
     color: 'from-blue-500 to-blue-600',
     bgGlow: 'rgba(59,130,246,0.15)',
   },
@@ -38,7 +38,7 @@ const WORKFLOWS = [
       'Flags unmatched items for manual review',
     ],
     bestFor: 'Wholesale orders, project-based procurement, distributor & manufacturer requests',
-    timeSaved: '45-90 min per quote',
+    timeSaved: 'Line items structured',
     color: 'from-violet-500 to-violet-600',
     bgGlow: 'rgba(139,92,246,0.15)',
   },
@@ -56,7 +56,7 @@ const WORKFLOWS = [
       'Generates quote with customer\'s preferred format',
     ],
     bestFor: 'Ongoing supplier relationships, contract customers, subscription renewals',
-    timeSaved: '20-30 min per quote',
+    timeSaved: 'Draft prepared',
     color: 'from-emerald-500 to-emerald-600',
     bgGlow: 'rgba(16,185,129,0.15)',
   },
@@ -74,7 +74,7 @@ const WORKFLOWS = [
       'Alerts team about approaching deadline',
     ],
     bestFor: 'Government tenders, institutional procurement, competitive bids',
-    timeSaved: '1-3 hours per bid',
+    timeSaved: 'Specs captured',
     color: 'from-orange-500 to-orange-600',
     bgGlow: 'rgba(249,115,22,0.15)',
   },
@@ -92,7 +92,7 @@ const WORKFLOWS = [
       'Generates quotation in customer\'s language',
     ],
     bestFor: 'Export businesses, global suppliers, international trade',
-    timeSaved: '30-60 min per quote',
+    timeSaved: 'Catalog matched',
     color: 'from-pink-500 to-pink-600',
     bgGlow: 'rgba(236,72,153,0.15)',
   },
@@ -170,7 +170,7 @@ export default function UseCases({ darkMode }: UseCasesProps) {
           <a href="https://rfqautopilot.com/rfq-software-for-manufacturers" className={`underline underline-offset-2 hover:no-underline ${darkMode ? 'text-blue-400' : 'text-blue-600'}`}>manufacturers</a>,{' '}
           <a href="https://rfqautopilot.com/rfq-software-for-distributors" className={`underline underline-offset-2 hover:no-underline ${darkMode ? 'text-blue-400' : 'text-blue-600'}`}>distributors</a>,{' '}
           <a href="https://rfqautopilot.com/rfq-management-for-export-companies" className={`underline underline-offset-2 hover:no-underline ${darkMode ? 'text-blue-400' : 'text-blue-600'}`}>export companies</a>,{' '}
-          <a href="https://rfqautopilot.com/rfq-software-small-business" className={`underline underline-offset-2 hover:no-underline ${darkMode ? 'text-blue-400' : 'text-blue-600'}`}>small businesses</a>, and{' '}
+          <a href="https://rfqautopilot.com/rfq-automation-software" className={`underline underline-offset-2 hover:no-underline ${darkMode ? 'text-blue-400' : 'text-blue-600'}`}>small businesses</a>, and{' '}
           <a href="https://rfqautopilot.com/procurement-chrome-extension" className={`underline underline-offset-2 hover:no-underline ${darkMode ? 'text-blue-400' : 'text-blue-600'}`}>procurement teams</a>.
           {' '}It supports quality workflows aligned with{' '}
           <a href="https://www.iso.org/iso-9001-quality-management.html" target="_blank" rel="noopener noreferrer" className={`underline underline-offset-2 hover:no-underline ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>ISO 9001</a>,{' '}
@@ -259,7 +259,7 @@ export default function UseCases({ darkMode }: UseCasesProps) {
                       </div>
                       <div className="text-right flex-shrink-0">
                         <p className={`text-xs font-semibold ${darkMode ? 'text-slate-500' : 'text-slate-400'}`}>
-                          Time saved
+                          Automated
                         </p>
                         <p className={`text-sm font-bold mt-0.5 bg-gradient-to-r ${workflow.color} bg-clip-text text-transparent`}>
                           {workflow.timeSaved}

@@ -10,8 +10,8 @@ const useCases = [
     icon: '🏭',
     title: 'Manufacturers',
     description: 'Receive RFQs from procurement teams, OEMs, and distributors daily. Each includes detailed specs, BOMs, and tight deadlines. RFQ AutoPilot extracts specifications from technical PDFs and auto-populates your quotation templates.',
-    result: 'Cut response time from 4 hours → 45 mins, winning 22% more contracts in Q1.',
-    stats: [{ label: 'Faster Response', value: '5x' }, { label: 'More Contracts', value: '+22%' }],
+    result: 'RFQs flagged automatically instead of scanned by hand.',
+    stats: [{ label: 'RFQ Detection', value: 'Auto' }, { label: 'Quote Drafts', value: 'Reviewed' }],
     link: 'https://rfqautopilot.com/rfq-software-for-manufacturers',
     linkLabel: 'RFQ Software for Manufacturers →',
   },
@@ -28,26 +28,26 @@ const useCases = [
     icon: '📦',
     title: 'Distributors & Wholesalers',
     description: "High-volume distributors juggle hundreds of pricing requests. RFQ AutoPilot's batch processing and template system lets you generate accurate quotes at scale — even for catalogs with thousands of SKUs.",
-    result: '87% fewer quotation errors, daily output increased from 15 to 60 quotes.',
-    stats: [{ label: 'Error Reduction', value: '87%' }, { label: 'Daily Quotes', value: '4x' }],
+    result: 'Line items extracted and checked, with low-confidence fields flagged.',
+    stats: [{ label: 'Data Entry', value: 'Extracted' }, { label: 'Field Checks', value: 'Flagged' }],
     link: 'https://rfqautopilot.com/rfq-software-for-distributors',
     linkLabel: 'RFQ for Distributors →',
   },
   {
     icon: '💼',
     title: 'Sales & Pre-Sales Teams',
-    description: "Your sales team shouldn't spend 60% of their day on data entry. RFQ AutoPilot handles the administrative burden so your closers can focus on building relationships and negotiating deals.",
-    result: '95% reduction in missed RFQs from shared inbox for a B2B SaaS sales team.',
-    stats: [{ label: 'Missed RFQs', value: '-95%' }, { label: 'Time Saved', value: '3hrs/day' }],
-    link: 'https://rfqautopilot.com/rfq-software-small-business',
+    description: "Your sales team shouldn't spend their day on data entry. RFQ AutoPilot handles the administrative burden so your closers can focus on building relationships and negotiating deals.",
+    result: 'Shared-inbox RFQs surfaced for everyone on the team.',
+    stats: [{ label: 'RFQ Detection', value: 'Auto' }, { label: 'Shared Inbox', value: 'Covered' }],
+    link: 'https://rfqautopilot.com/rfq-automation-software',
     linkLabel: 'RFQ for Small Business →',
   },
   {
     icon: '🏗️',
     title: 'Engineering & Construction',
     description: "Large projects generate massive RFQ packages — often 50+ page PDFs with material lists, compliance requirements, and submission instructions. RFQ AutoPilot's extraction engine handles complex documents that would take hours manually.",
-    result: 'Process 50+ page RFQ packages in minutes, not hours.',
-    stats: [{ label: 'Doc Pages', value: '50+' }, { label: 'Processing Time', value: '<5 min' }],
+    result: 'Process 50+ page RFQ packages without manual data entry.',
+    stats: [{ label: 'Doc Pages', value: '50+' }, { label: 'Line Items', value: 'Extracted' }],
     link: 'https://rfqautopilot.com/ai-rfq-processing-tool',
     linkLabel: 'AI RFQ Processing Tool →',
   },
@@ -146,7 +146,7 @@ const UseCases: React.FC<UseCasesProps> = ({ darkMode }) => {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-7 py-3.5 rounded-2xl text-base font-bold text-white gradient-brand btn-glow transition-all duration-300 hover:scale-105"
           >
-            Join 2,000+ Teams Automating RFQs → Install Free
+            Start Automating RFQs → Install Free
           </a>
         </div>
       </div>

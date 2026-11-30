@@ -2,13 +2,14 @@ import { useEffect, useRef } from 'react';
 
 interface Props { dark: boolean; }
 
+// Capability tiles. Replaces outcome metrics that could not be substantiated.
 const STATS = [
-  { value: '11x', label: 'Faster Quote Response' },
-  { value: '5x', label: 'More RFQs Per Day' },
-  { value: '98.9%', label: 'Extraction Accuracy' },
-  { value: '31%', label: 'Higher Win Rate' },
-  { value: '264+', label: 'Hours Saved Monthly' },
-  { value: '2,000x', label: 'ROI vs. Cost' },
+  { value: 'Auto', label: 'RFQ Detection' },
+  { value: 'Multi-format', label: 'Data Extraction' },
+  { value: 'Catalog-based', label: 'Product Matching' },
+  { value: 'Pricing rules', label: 'Applied Automatically' },
+  { value: 'Reviewed', label: 'Before Sending' },
+  { value: 'Free', label: 'Plan Available' },
 ];
 
 export default function StatsBar({ dark }: Props) {

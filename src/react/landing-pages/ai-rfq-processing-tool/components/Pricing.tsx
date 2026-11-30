@@ -60,7 +60,7 @@ const plans = [
       'Priority support',
       'Unlimited quote templates',
       'Analytics dashboard',
-      'CRM/ERP integrations',
+      'CSV/Excel export',
       'Multi-language support (40+)',
     ],
     cta: 'Start Free Trial',
@@ -140,8 +140,8 @@ export default function Pricing({ darkMode }: Props) {
           ))}
         </div>
 
-        {/* Guarantee */}
-        <GuaranteeBadge darkMode={darkMode} />
+        {/* Review note */}
+        <ReviewNote darkMode={darkMode} />
       </div>
     </section>
   );
@@ -283,7 +283,7 @@ function PricingCard({ plan, darkMode, index, isYearly }: { plan: typeof plans[0
   );
 }
 
-function GuaranteeBadge({ darkMode }: { darkMode: boolean }) {
+function ReviewNote({ darkMode }: { darkMode: boolean }) {
   const { ref } = useReveal();
   return (
     <div ref={ref as React.RefObject<HTMLDivElement>}
@@ -294,10 +294,10 @@ function GuaranteeBadge({ darkMode }: { darkMode: boolean }) {
       </div>
       <div>
         <h3 className={`text-xl font-bold mb-1 ${darkMode ? 'text-white' : 'text-slate-900'}`}>
-          60-Day Money-Back Guarantee
+          Human Review Before Sending
         </h3>
         <p className={`text-base ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
-          If RFQ AutoPilot doesn't reduce your quote processing time by at least 50% in the first 60 days, we'll refund 100% of your subscription. No questions asked.
+          Every generated quotation is presented for your review before it is sent — you confirm prices, terms, and the final recipient.
         </p>
       </div>
     </div>

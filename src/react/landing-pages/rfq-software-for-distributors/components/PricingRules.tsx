@@ -54,11 +54,11 @@ const colorMap: Record<string, { tag: string; dot: string }> = {
 };
 
 const ACCURACY_TABLE = [
-  { error: 'Wrong customer tier applied', manual: '8–12% of quotes', auto: '0%' },
-  { error: 'Volume discount missed', manual: '15–20% of eligible orders', auto: '0%' },
-  { error: 'Outdated pricing used', manual: '5–10% of quotes', auto: '0%' },
-  { error: 'Contract price ignored', manual: '6–8% of contract quotes', auto: '0%' },
-  { error: 'Calculation errors', manual: '3–5% of multi-line quotes', auto: '0%' },
+  { error: 'Wrong customer tier applied', manual: 'Manual lookup required', auto: 'Rules applied automatically' },
+  { error: 'Volume discount missed', manual: 'Easy to overlook', auto: 'Tiers applied automatically' },
+  { error: 'Outdated pricing used', manual: 'Depends on manual updates', auto: 'Uses your current price list' },
+  { error: 'Contract price ignored', manual: 'Manual check needed', auto: 'Contract pricing applied' },
+  { error: 'Calculation errors', manual: 'Multi-line math by hand', auto: 'Totals computed from your data' },
 ];
 
 export default function PricingRules({ dark }: Props) {

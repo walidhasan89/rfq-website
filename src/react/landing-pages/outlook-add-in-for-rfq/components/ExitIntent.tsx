@@ -134,8 +134,8 @@ export default function ExitIntent({ darkMode }: Props) {
           darkMode ? 'border-slate-800 text-slate-600' : 'border-slate-100 text-slate-400'
         }`}>
           <span>✅ No credit card needed</span>
-          <span>⭐ 4.8/5 rating</span>
-          <span>🔒 SOC 2 Type II</span>
+          <span>📬 Works in Outlook on the web & desktop</span>
+          <span>🧾 Human review before sending</span>
         </div>
       </div>
     </div>

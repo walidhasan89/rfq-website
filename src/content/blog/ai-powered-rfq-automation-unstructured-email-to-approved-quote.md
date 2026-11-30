@@ -1,6 +1,7 @@
 ---
 title: "AI-Powered RFQ Automation: From Unstructured Email to Approved Quote in Minutes"
-description: "Discover how AI-powered RFQ automation transforms unstructured emails, PDFs, and spreadsheets into accurate quotations in minutes, reducing manual work and accelerating quote turnaround."
+metaTitle: "AI RFQ Automation: Email to Approved Quote | RFQ AutoPilot"
+description: "Discover how AI-powered RFQ automation turns unstructured emails, PDFs, and spreadsheets into accurate quotations, cutting manual work and turnaround time."
 pubDate: 2026-09-10
 author: "Walid Hasan"
 category: "RFQ Automation"
@@ -31,7 +32,7 @@ They may need to:
 
 For a simple request, this may take 30 minutes. A complex RFQ with many line items can take several hours.
 
-AI-powered [RFQ automation](https://rfqautopilot.com/rfq-automation-software/) changes this workflow.
+AI-powered [RFQ automation](https://rfqautopilot.com/rfq-automation-software) changes this workflow.
 
 Instead of manually rebuilding every request, AI can help transform unstructured email content into organized customer details, editable line items, and a professional quotation draft.
 
@@ -674,8 +675,8 @@ This creates a balanced workflow:
 <!-- AUTO BLOG LINKS START -->
 ## Helpful RFQ and Procurement Resources
 
-- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool/)
-- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers/)
+- [RFQ email management tool](https://rfqautopilot.com/rfq-email-management-tool)
+- [RFQ software for manufacturers](https://rfqautopilot.com/rfq-software-for-manufacturers)
 
 <!-- AUTO BLOG LINKS END -->
 

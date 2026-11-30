@@ -5,20 +5,20 @@ interface Props { darkMode: boolean }
 
 const rows = [
   { capability: 'Finding RFQ emails', manual: 'Search inbox manually, check folders, ask colleagues', auto: 'AI detects and labels every RFQ automatically upon arrival' },
-  { capability: 'Identifying non-obvious RFQs', manual: 'Rely on subject keywords — miss 40%+ of requests', auto: 'Multi-signal AI catches RFQs in any phrasing or language' },
+  { capability: 'Identifying non-obvious RFQs', manual: 'Rely on subject keywords — requests that never match a keyword get missed', auto: 'Multi-signal AI catches RFQs in any phrasing or language' },
   { capability: 'Tracking RFQ deadlines', manual: 'Check each email manually, add to calendar by hand', auto: 'Auto-detected deadlines with smart alerts at 48h and same-day' },
   { capability: 'Reading PDF attachments', manual: 'Download → Open → Read → Take notes', auto: 'Auto-extracted data preview in sidebar — no download needed' },
-  { capability: 'Data entry into spreadsheets', manual: 'Manual copy-paste, 15–45 minutes per RFQ', auto: 'One-click export of structured data, under 30 seconds' },
+  { capability: 'Data entry into spreadsheets', manual: 'Manual copy-paste', auto: 'One-click export of structured data' },
   { capability: 'Knowing RFQ status', manual: 'Ask your colleague, check sent folder, hope for the best', auto: 'Real-time pipeline: New → Reviewing → Quoted → Won/Lost' },
-  { capability: 'Drafting quotation response', manual: 'Start from blank email or hunt for old template', auto: 'AI generates complete quote from template in seconds' },
+  { capability: 'Drafting quotation response', manual: 'Start from blank email or hunt for old template', auto: 'AI generates a complete quote from your template' },
   { capability: 'Following up on sent quotes', manual: 'Remember to follow up (most don\'t)', auto: 'Automated follow-up reminders after 3, 5, and 7 days' },
   { capability: 'Team collaboration', manual: 'Forward emails, CC colleagues, duplicate effort', auto: 'Shared dashboard with assigned ownership per RFQ' },
 ];
 
 const metrics = [
-  { label: 'Avg. Response Time', manual: '4–8 hours', auto: 'Under 1 hour' },
-  { label: 'RFQs Missed/Month', manual: '5–15 (estimated)', auto: 'Near zero' },
-  { label: 'Quotation Errors', manual: '5–12%', auto: 'Under 2%' },
+  { label: 'Avg. Response Time', manual: 'Depends on the queue', auto: 'Drafts prepared on arrival' },
+  { label: 'Missed RFQs', manual: 'Easy to overlook', auto: 'Everything flagged in one view' },
+  { label: 'Quotation Errors', manual: 'Copy-paste mistakes possible', auto: 'Extracted data, flagged for review' },
 ];
 
 export default function Comparison({ darkMode }: Props) {
@@ -45,7 +45,7 @@ export default function Comparison({ darkMode }: Props) {
             </h2>
             <p className={`text-lg max-w-2xl mx-auto ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>
               Still managing RFQ emails with folders, filters, and spreadsheets? Whether you're a solopreneur looking for{' '}
-              <a href="https://rfqautopilot.com/rfq-software-small-business" className="text-blue-500 hover:text-blue-400 underline underline-offset-2">
+              <a href="https://rfqautopilot.com/rfq-automation-software" className="text-blue-500 hover:text-blue-400 underline underline-offset-2">
                 RFQ software for small business
               </a>
               {' '}or a team needing a full{' '}
@@ -112,19 +112,19 @@ export default function Comparison({ darkMode }: Props) {
             </div>
           </div>
 
-          {/* ROI Box */}
+          {/* Workflow summary */}
           <div className={`p-8 rounded-2xl border mb-8 ${
             darkMode ? 'bg-slate-900 border-slate-800' : 'bg-white border-slate-100 shadow-lg'
           }`}>
             <h3 className={`text-lg font-bold mb-5 ${darkMode ? 'text-white' : 'text-slate-900'}`}>
-              💰 What This Means Financially (50 RFQs/week)
+              🔍 What Happens to Each RFQ
             </h3>
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
               {[
-                { label: 'Time saved per week', value: '33 hours', sub: '50 RFQs × 40 min saved' },
-                { label: 'Recovered pipeline/month', value: '$40,000', sub: '8 missed RFQs × $5K avg' },
-                { label: 'Faster response win boost', value: '+15–20%', sub: 'More deals won' },
-                { label: 'RFQ AutoPilot Pro cost', value: '$29.99/mo', sub: 'ROI: within first week' },
+                { label: 'RFQ detection', value: 'Auto', sub: 'No inbox scanning' },
+                { label: 'Data entry', value: 'Extracted', sub: 'From email and attachments' },
+                { label: 'Catalog matching', value: 'Matched', sub: 'Against your product list' },
+                { label: 'Quoting', value: 'Reviewed', sub: 'Draft prepared for your sign-off' },
               ].map((item) => (
                 <div key={item.label} className={`p-4 rounded-xl border text-center ${
                   darkMode ? 'bg-slate-800 border-slate-700' : 'bg-slate-50 border-slate-100'

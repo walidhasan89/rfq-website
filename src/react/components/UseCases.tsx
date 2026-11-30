@@ -10,7 +10,7 @@ const useCases = [
     desc: 'Turn incoming buyer RFQs into clear, consistent quotations without rebuilding the same document, PDF, and response email for every opportunity.',
     stat: 'RFQ-to-quote workflow',
     gradient: 'from-blue-500 to-indigo-600',
-    link: '/rfq-response-software',
+    link: '/rfq-automation-software',
     linkLabel: 'Supplier Workflow →',
   },
   {
@@ -40,7 +40,7 @@ const useCases = [
     desc: 'Prepare consistent international buyer quotations with clear line items, currency, validity, delivery, lead time, payment terms, and branded PDF output.',
     stat: 'Professional buyer replies',
     gradient: 'from-violet-500 to-purple-600',
-    link: '/rfq-response-software',
+    link: '/rfq-automation-software',
     linkLabel: 'Response Software →',
   },
   {
@@ -50,7 +50,7 @@ const useCases = [
     desc: 'Reduce repeated copying from long email chains, product lists, PDFs, and attachments while preserving the review needed for technical and commercial accuracy.',
     stat: 'Structured RFQ intake',
     gradient: 'from-rose-500 to-pink-600',
-    link: '/rfq-pdf-data-extraction',
+    link: '/rfq-data-extraction-from-pdf',
     linkLabel: 'Attachment Workflow →',
   },
   {

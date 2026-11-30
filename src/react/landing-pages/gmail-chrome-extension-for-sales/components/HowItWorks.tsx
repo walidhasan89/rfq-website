@@ -10,23 +10,23 @@ const timelineItems = [
     title: 'Morning Inbox Review',
     without: 'Rep opens Gmail, scrolls through 47 unread emails, manually identifies 6 RFQs mixed among newsletters and internal threads. Flags them mentally.',
     with: 'Rep opens Gmail and immediately sees 6 emails marked with green RFQ badges. Priority flags highlight 2 urgent requests. RFQ summary panel shows key details instantly.',
-    saved: '15 minutes',
+    saved: 'No manual sorting',
     icon: '📬',
   },
   {
     time: '9:00 AM',
     title: 'Processing First RFQ',
     without: 'Rep opens a 12-page PDF, reads through product list, opens ERP in another tab, searches for each product, copies prices to a spreadsheet, calculates totals, then types the quotation email.',
-    with: 'Rep clicks the RFQ AutoPilot icon. All 34 line items extracted from PDF in 10 seconds. Products matched. Pricing applied. Quotation draft generated in Gmail reply.',
-    saved: '38 minutes',
+    with: 'Rep clicks the RFQ AutoPilot icon. All 34 line items extracted from the PDF. Products matched. Pricing applied. Quotation draft generated in Gmail reply.',
+    saved: 'Data extracted for review',
     icon: '⚡',
   },
   {
     time: '10:30 AM',
     title: 'Handling Rush Request',
     without: 'An urgent email arrives from a key account. Rep scrambles, makes two pricing errors in the rush, sends the quote late at 12:20 PM.',
-    with: 'Priority alert pops up for the urgent RFQ. One-click extraction and generation produces a draft in 90 seconds. Rep reviews and sends at 10:34 AM — nearly 2 hours ahead of deadline.',
-    saved: '1 hr 46 min',
+    with: 'Priority alert pops up for the urgent RFQ. One-click extraction and generation produces a draft in moments. Rep reviews and sends it — well ahead of the deadline.',
+    saved: 'Replies same morning',
     icon: '🚀',
   },
   {
@@ -34,24 +34,24 @@ const timelineItems = [
     title: 'Follow-Up Round',
     without: 'Rep searches Gmail for "quote" and "pricing." Finds some but misses others. Forgets about three pending quotes worth thousands.',
     with: 'Dashboard shows 8 outstanding quotes. 3 were opened but not responded to. Rep sends personalized follow-ups directly from the tracking panel.',
-    saved: '20 minutes + recovered revenue',
+    saved: 'Follow-ups tracked',
     icon: '📊',
   },
   {
     time: '4:30 PM',
     title: 'End-of-Day Summary',
-    without: 'Rep processed 7 RFQs, feels exhausted from data entry, unsure about accuracy of several quotes, no clear picture of pipeline.',
-    with: 'Rep processed 22 RFQs, spent time on strategic pricing decisions, confident in accuracy, clear dashboard showing pipeline value.',
-    saved: '3x more quotes processed',
+    without: 'Rep spends the day on data entry, unsure about the accuracy of several quotes, with no clear picture of the pipeline.',
+    with: 'Rep works through the queue with drafts ready, spends time on pricing decisions, and sees the pipeline in the dashboard.',
+    saved: 'More quotes handled',
     icon: '🏆',
   },
 ];
 
 const integrations = [
-  { category: 'CRM', icon: '🔗', tools: ['Salesforce', 'HubSpot', 'Zoho CRM', 'Pipedrive'] },
-  { category: 'Communication', icon: '💬', tools: ['Slack', 'Microsoft Teams', 'Google Chat'] },
-  { category: 'Productivity', icon: '📋', tools: ['Google Sheets', 'Google Calendar', 'Google Drive'] },
-  { category: 'ERP Systems', icon: '⚙️', tools: ['SAP', 'Oracle', 'NetSuite', 'Custom APIs'] },
+  { category: 'Email', icon: '📧', tools: ['Gmail', 'Google Workspace', 'Outlook on the web', 'Shared inboxes'] },
+  { category: 'Attachments', icon: '📎', tools: ['PDF', 'Excel', 'Word', 'Scanned documents'] },
+  { category: 'Catalog', icon: '📦', tools: ['CSV/Excel catalog import', 'SKU matching', 'Customer pricing rules', 'Quote templates'] },
+  { category: 'Export', icon: '📊', tools: ['CSV export', 'Excel export', 'Line-item detail', 'Quotation PDFs'] },
 ];
 
 export default function HowItWorks({ darkMode }: HowItWorksProps) {
@@ -95,7 +95,7 @@ export default function HowItWorks({ darkMode }: HowItWorksProps) {
             <span className="gradient-text">No Disruption, Just Speed</span>
           </h2>
           <p className={`slide-up delay-200 text-sm sm:text-base max-w-2xl mx-auto ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>
-            A day in the life of a sales rep using RFQ AutoPilot — real time savings at every step.
+            A day in the life of a sales rep using RFQ AutoPilot — how each step changes.
           </p>
         </div>
 
@@ -162,12 +162,12 @@ export default function HowItWorks({ darkMode }: HowItWorksProps) {
             <div className="absolute inset-0" style={{ backgroundImage: 'radial-gradient(circle at 20% 50%, white 1px, transparent 1px), radial-gradient(circle at 80% 20%, white 1px, transparent 1px)', backgroundSize: '40px 40px' }} />
           </div>
           <div className="relative">
-            <div className="text-4xl sm:text-5xl font-black text-white mb-3">3× More Quotes</div>
-            <div className="text-blue-100 text-lg font-medium mb-6">Processed daily with higher accuracy and better follow-up</div>
+            <div className="text-4xl sm:text-5xl font-black text-white mb-3">Inside Gmail, End to End</div>
+            <div className="text-blue-100 text-lg font-medium mb-6">Detection, extraction, and quotation drafts without leaving your inbox</div>
             <div className="flex flex-wrap justify-center gap-6 text-sm text-blue-100">
-              <span className="flex items-center gap-2"><span className="font-bold text-white">7 → 22</span> RFQs per day</span>
-              <span className="flex items-center gap-2"><span className="font-bold text-white">45min → 3min</span> per quote</span>
-              <span className="flex items-center gap-2"><span className="font-bold text-white">+28%</span> follow-up rate</span>
+              <span className="flex items-center gap-2">No new platform to learn</span>
+              <span className="flex items-center gap-2">Human review before sending</span>
+              <span className="flex items-center gap-2">Works with your existing Gmail</span>
             </div>
           </div>
         </div>
@@ -176,10 +176,10 @@ export default function HowItWorks({ darkMode }: HowItWorksProps) {
         <div id="use-cases">
           <div className="text-center mb-10">
             <h3 className={`text-xl sm:text-2xl font-bold mb-3 ${darkMode ? 'text-white' : 'text-slate-900'}`}>
-              Connects to Tools Your Sales Team Already Uses
+              Works With Your Files and Systems
             </h3>
             <p className={`text-sm max-w-xl mx-auto mb-5 ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>
-              RFQ AutoPilot works seamlessly alongside tools already in your stack. Learn how it fits specific industries:{' '}
+              RFQ AutoPilot works inside Gmail and exports structured data in standard file formats. Learn how it fits specific industries:{' '}
               <a href="https://rfqautopilot.com/rfq-software-for-manufacturers" className={`underline underline-offset-2 transition-colors ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>manufacturers</a>
               {', '}
               <a href="https://rfqautopilot.com/rfq-software-for-distributors" className={`underline underline-offset-2 transition-colors ${darkMode ? 'text-blue-400 hover:text-blue-300' : 'text-blue-600 hover:text-blue-700'}`}>distributors</a>

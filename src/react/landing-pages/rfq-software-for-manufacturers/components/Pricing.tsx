@@ -65,14 +65,14 @@ const plans = [
     features: [
       { text: 'Unlimited RFQs', ok: true },
       { text: '300 AI Credits', ok: true },
-      { text: 'Unlimited data exports — CSV, Excel & API', ok: true },
+      { text: 'Unlimited data exports — CSV & Excel', ok: true },
       { text: 'Unlimited saved quote templates', ok: true },
       { text: 'Full BOM parsing with multi-level structure', ok: true },
       { text: 'Advanced material & spec extraction', ok: true },
       { text: 'Team dashboard — multi-user access', ok: true },
       { text: 'RFQ assignment & ownership tracking', ok: true },
       { text: 'Quote version control & revision history', ok: true },
-      { text: 'API access for ERP & CRM integration', ok: true },
+      { text: 'Export-ready data for ERP & CRM import', ok: true },
       { text: 'Priority support — under 4-hour response', ok: true },
       { text: 'Dedicated onboarding session', ok: true },
     ],
@@ -312,7 +312,7 @@ export default function Pricing({ darkMode }: PricingProps) {
               Large manufacturing operation?
             </div>
             <p className={`text-sm ${darkMode ? 'text-gray-400' : 'text-gray-500'}`}>
-              Multiple facilities, ITAR requirements, or 10+ estimators? We offer custom enterprise plans with SSO, on-premise data processing, custom ERP integrations, and dedicated account management.
+              Multiple facilities, regulated requirements, or 10+ estimators? Contact us about custom enterprise plans and dedicated account management.
             </p>
           </div>
           <a
@@ -332,7 +332,7 @@ export default function Pricing({ darkMode }: PricingProps) {
           {[
             { icon: '💳', text: 'Secure billing via Stripe' },
             { icon: '📅', text: 'No contracts — cancel anytime' },
-            { icon: '🔒', text: 'Enterprise-grade security' },
+            { icon: '🔒', text: 'Encryption in transit & at rest' },
             { icon: '🆓', text: 'No credit card to start' },
           ].map(item => (
             <div key={item.text} className={`flex items-center gap-2 text-xs font-medium ${darkMode ? 'text-gray-500' : 'text-gray-400'}`}>

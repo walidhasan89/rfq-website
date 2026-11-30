@@ -39,11 +39,11 @@ const faqs = [
   },
   {
     q: 'Does the extraction accuracy improve over time for my specific documents?',
-    a: "Yes. RFQ AutoPilot uses active learning to improve accuracy for your specific document types. When you correct an extraction error, the AI learns from that correction and applies it to similar documents in the future. Over time, accuracy for your recurring customer formats approaches 99%+ as the system builds understanding of your unique document patterns.",
+    a: "Yes. RFQ AutoPilot uses active learning to improve extraction for your specific document types. When you correct an extraction error, the AI learns from that correction and applies it to similar documents in the future, building understanding of your recurring customer formats.",
   },
   {
     q: 'Can I export extracted PDF data to Excel or my ERP system?',
-    a: "Extracted data can be exported in multiple formats: Excel/CSV for one-click export of line items, JSON/XML for ERP system import, direct API push to SAP, Oracle, NetSuite, Microsoft Dynamics, automatic Google Sheets population for Google Workspace users, and pre-filled quotation documents in your format. Our <a href='https://rfqautopilot.com/rfq-automation-software' class='text-blue-500 hover:underline'>RFQ automation software</a> integrates seamlessly with your existing stack.",
+    a: "Extracted data can be exported as Excel/CSV for one-click export of line items, or used to pre-fill quotation documents in your format. Our <a href='https://rfqautopilot.com/rfq-automation-software' class='text-blue-500 hover:underline'>RFQ automation software</a> works inside your existing email workflow.",
   },
 ];
 

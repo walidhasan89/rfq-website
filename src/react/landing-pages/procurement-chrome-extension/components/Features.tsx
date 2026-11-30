@@ -57,9 +57,9 @@ const features = [
   {
     icon: Shield,
     emoji: '🛡️',
-    title: 'Enterprise-Grade Security & Privacy',
-    description: 'SOC 2 Type II compliant and GDPR ready. All data encrypted in transit (TLS 1.3) and at rest (AES-256). Your data is never used to train public AI models. Minimal permissions — only what\'s needed to function inside Gmail and Outlook.',
-    tag: 'SOC2 · GDPR',
+    title: 'Security & Data Handling',
+    description: 'All data encrypted in transit (TLS 1.3) and at rest (AES-256). Your data is never used to train public AI models. Minimal permissions — only what\'s needed to function inside Gmail and Outlook.',
+    tag: 'Encrypted · Minimal Permissions',
     color: 'from-rose-500 to-rose-700',
     link: null,
     linkLabel: null,
@@ -104,7 +104,7 @@ export default function Features({ darkMode }: Props) {
           <p className={`text-lg leading-relaxed ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
             Powerful{' '}
             <a
-              href="https://rfqautopilot.com/ai-rfq-generator"
+              href="https://rfqautopilot.com/ai-rfq-processing-tool"
               className="text-brand-500 hover:text-brand-600 transition-colors font-medium"
             >
               AI-powered features

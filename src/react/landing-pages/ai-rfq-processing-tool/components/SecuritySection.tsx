@@ -6,46 +6,46 @@ interface Props { darkMode: boolean }
 const securityFeatures = [
   {
     icon: '🔐',
-    title: 'End-to-End Encryption',
+    title: 'Encryption in Transit & At Rest',
     subtitle: 'Data Protection',
     items: ['AES-256 encryption at rest', 'TLS 1.3 for data in transit', 'Encrypted database storage', 'Secure API connections'],
     color: '#3b82f6',
   },
   {
     icon: '🏢',
-    title: 'Industry Compliance',
-    subtitle: 'Standards',
-    items: ['SOC 2 Type II certified', 'GDPR compliant', 'ISO 27001 aligned', 'CCPA ready'],
+    title: 'Data Handling',
+    subtitle: 'Your Controls',
+    items: ['Data processed only when you use a feature', 'Extracted data not kept permanently', 'Account deletion on request', 'Privacy requests handled per our policy'],
     color: '#10b981',
   },
   {
     icon: '👤',
-    title: 'Granular Access Control',
+    title: 'Access & Control',
     subtitle: 'Permissions',
-    items: ['Role-based access control (RBAC)', 'Multi-factor authentication', 'SSO integration available', 'Audit logs for all actions'],
+    items: ['Account access through your email login', 'Data processed only when you use a feature', 'Minimal permissions requested', 'No access to contacts or calendar'],
     color: '#8b5cf6',
   },
   {
     icon: '🌍',
-    title: 'Data Residency',
-    subtitle: 'Your Location',
-    items: ['Choose your data region', 'No cross-border transfers without consent', 'Customer data isolation', 'Right to delete and export'],
+    title: 'International Processing',
+    subtitle: 'Where Data Is Handled',
+    items: ['Providers may operate in other countries', 'Contractual safeguards used where required', 'Account deletion on request', 'Privacy requests handled per our policy'],
     color: '#f59e0b',
   },
   {
     icon: '🔍',
-    title: 'Privacy Guarantee',
+    title: 'Privacy Practices',
     subtitle: 'No Training on Your Data',
-    items: ['Your RFQs never used to train AI models', 'No data sharing with third parties', 'Customer confidentiality maintained', 'Automatic data retention policies'],
+    items: ['RFQ content not used to train AI models', 'Shared only with providers operating the service', 'Email content not stored permanently', 'Confidentiality maintained by default'],
     color: '#ef4444',
   },
 ];
 
 const certBadges = [
-  { name: 'SOC 2', sub: 'Type II', icon: '🛡️', color: '#3b82f6' },
-  { name: 'GDPR', sub: 'Compliant', icon: '🇪🇺', color: '#10b981' },
-  { name: 'ISO 27001', sub: 'Aligned', icon: '📋', color: '#8b5cf6' },
-  { name: 'SSL', sub: '256-bit', icon: '🔒', color: '#f59e0b' },
+  { name: 'TLS 1.3', sub: 'In Transit', icon: '🔒', color: '#3b82f6' },
+  { name: 'AES-256', sub: 'At Rest', icon: '🛡️', color: '#10b981' },
+  { name: 'No AI Training', sub: 'On Your Data', icon: '🚫', color: '#8b5cf6' },
+  { name: 'Deletion', sub: 'On Request', icon: '🗂️', color: '#f59e0b' },
 ];
 
 export default function SecuritySection({ darkMode }: Props) {
@@ -67,14 +67,14 @@ export default function SecuritySection({ darkMode }: Props) {
 
         <div ref={ref as React.RefObject<HTMLDivElement>} className={`text-center mb-16 reveal ${isVisible ? 'visible' : ''}`}>
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full mb-6 text-sm font-medium bg-emerald-500/10 border border-emerald-500/20 text-emerald-400">
-            🔒 Enterprise Security
+            🔒 Security & Data Handling
           </div>
           <h2 className={`text-4xl lg:text-5xl font-extrabold tracking-tight mb-5 ${darkMode ? 'text-white' : 'text-slate-900'}`}>
-            Enterprise-Grade Security for{' '}
+            Security and Data Handling for{' '}
             <span className="gradient-text">Your RFQ Data</span>
           </h2>
           <p className={`text-lg max-w-2xl mx-auto ${darkMode ? 'text-slate-400' : 'text-slate-600'}`}>
-            Your customer RFQs contain sensitive commercial information. RFQ AutoPilot is built with bank-level security to protect your data and maintain customer confidentiality.
+            Your customer RFQs contain sensitive commercial information. RFQ AutoPilot processes them with encryption in transit and at rest, keeps human review in the loop, and never uses your RFQ content to train AI models.
           </p>
         </div>
 

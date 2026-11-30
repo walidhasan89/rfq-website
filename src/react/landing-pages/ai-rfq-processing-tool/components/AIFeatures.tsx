@@ -61,7 +61,7 @@ const features = [
     icon: '✨',
     badge: 'Quote Generator',
     title: 'Intelligent Quote Generation',
-    learnMoreUrl: 'https://rfqautopilot.com/ai-rfq-generator',
+    learnMoreUrl: 'https://rfqautopilot.com/ai-rfq-processing-tool',
     learnMoreLabel: 'AI RFQ generator',
     description: 'Beyond extraction, our AI quotation generator creates professional, accurate quotes based on your pricing rules, margins, and customer history. Draft responses are generated automatically and ready for your review.',
     capabilities: [

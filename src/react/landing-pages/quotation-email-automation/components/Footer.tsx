@@ -33,8 +33,8 @@ export default function Footer({ darkMode }: FooterProps) {
               { label: 'RFQ Management for Export Companies', href: 'https://rfqautopilot.com/rfq-management-for-export-companies' },
               { label: 'Outlook Add-in for RFQ', href: 'https://rfqautopilot.com/outlook-add-in-for-rfq' },
               { label: 'Procurement Chrome Extension', href: 'https://rfqautopilot.com/procurement-chrome-extension' },
-              { label: 'RFQ Software for Small Business', href: 'https://rfqautopilot.com/rfq-software-small-business' },
-              { label: 'AI RFQ Generator', href: 'https://rfqautopilot.com/ai-rfq-generator' },
+              { label: 'RFQ Software for Small Business', href: 'https://rfqautopilot.com/rfq-automation-software' },
+              { label: 'AI RFQ Generator', href: 'https://rfqautopilot.com/ai-rfq-processing-tool' },
             ].map((link) => (
               <a
                 key={link.href}

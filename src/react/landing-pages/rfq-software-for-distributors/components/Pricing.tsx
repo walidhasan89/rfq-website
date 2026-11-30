@@ -200,7 +200,7 @@ export default function Pricing({ dark }: Props) {
         <div className={`reveal flex flex-wrap items-center justify-center gap-6 text-sm ${dark ? 'text-slate-400' : 'text-slate-500'}`}>
           {[
             '💳 No credit card for free plan',
-            '🔒 Enterprise-grade security',
+            '🔒 Minimal required permissions',
             '✅ Cancel anytime',
             '📧 Gmail & Outlook compatible',
           ].map(t => (
