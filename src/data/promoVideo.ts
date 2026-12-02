@@ -11,11 +11,19 @@ export const promoVideo = {
   tallSrc: '/video/rfq-autopilot-promo-9x16.mp4',
   widePoster: '/video/rfq-autopilot-poster.webp',
   tallPoster: '/video/rfq-autopilot-poster-9x16.webp',
-  uploadDate: '2026-12-01',
+  // Full ISO 8601 with timezone — Google Search Console rejects date-only values.
+  uploadDate: '2026-12-01T00:00:00+06:00',
   duration: 'PT40S',
   width: 1280,
   height: 720,
 } as const;
+
+function absoluteUrl(pathOrUrl: string) {
+  if (/^https?:\/\//i.test(pathOrUrl)) {
+    return pathOrUrl.replace(/\/$/, '') || pathOrUrl;
+  }
+  return `${baseUrl}${pathOrUrl.startsWith('/') ? pathOrUrl : `/${pathOrUrl}`}`;
+}
 
 export function promoVideoSchema(pageUrl: string) {
   return {
@@ -23,18 +31,18 @@ export function promoVideoSchema(pageUrl: string) {
     '@type': 'VideoObject',
     name: promoVideo.name,
     description: promoVideo.description,
-    thumbnailUrl: `${baseUrl}${promoVideo.thumbnailPath}`,
+    thumbnailUrl: absoluteUrl(promoVideo.thumbnailPath),
     uploadDate: promoVideo.uploadDate,
     duration: promoVideo.duration,
-    contentUrl: `${baseUrl}${promoVideo.wideSrc}`,
-    embedUrl: pageUrl,
+    contentUrl: absoluteUrl(promoVideo.wideSrc),
+    embedUrl: absoluteUrl(pageUrl),
     width: promoVideo.width,
     height: promoVideo.height,
     publisher: {
       '@type': 'Organization',
       name: site.name,
       url: baseUrl,
-      logo: `${baseUrl}/logo.png`,
+      logo: absoluteUrl('/logo.png'),
     },
   };
 }
