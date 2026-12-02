@@ -554,7 +554,7 @@ Enterprise RFQ software is a large procurement platform designed to manage sourc
 
 ### What is an RFQ Chrome extension?
 
-An RFQ Chrome extension is a lightweight browser tool that helps businesses manage quotation requests inside Gmail or Outlook. It may assist with RFQ data extraction, quote building, PDF generation, and customer responses.
+An RFQ Chrome extension is a lightweight browser tool that helps businesses manage quotation requests inside Gmail or Outlook. [RFQ software](/rfq-software) in that form may assist with RFQ data extraction, quote building, PDF generation, and customer responses. It is not the same product as a buyer-side platform such as the one described in [RFQ AutoPilot vs Zanus AI](/rfq-autopilot-vs-zanus).
 
 ### Is enterprise RFQ software suitable for small businesses?
 

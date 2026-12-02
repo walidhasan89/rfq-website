@@ -217,6 +217,30 @@ select {
   transform: scale(1);
 }
 
+/* ─── PRODUCT DEMO (theme via html.dark; avoids React hydration mismatch) ─── */
+html.dark #product-demo {
+  background-color: #0f172a;
+  color: #fff;
+}
+html.dark #product-demo .product-demo-muted {
+  color: #94a3b8;
+}
+html.dark #product-demo .product-demo-badge {
+  border-color: rgba(59, 130, 246, 0.3);
+  background: rgba(59, 130, 246, 0.1);
+  color: #93c5fd;
+}
+html.dark #product-demo .product-demo-orb-a {
+  background: rgba(37, 99, 235, 0.2);
+}
+html.dark #product-demo .product-demo-orb-b {
+  background: rgba(67, 56, 202, 0.15);
+}
+html.dark #product-demo .product-demo-frame {
+  border-color: rgba(59, 130, 246, 0.2);
+  box-shadow: 0 25px 50px -12px rgba(2, 6, 23, 0.4);
+}
+
 /* ─── GRADIENT TEXT ───────────────────────────────────────────── */
 .gradient-text {
   background: var(--gradient-brand);
@@ -708,10 +732,10 @@ button.fixed.bottom-6.right-6.z-50.w-11.h-11.rounded-full.flex.items-center.just
     overflow: visible;
   }
   .rfq-island-links { display: none; }
-  .rfq-island-brand { flex: 1 1 auto; max-width: calc(100% - 100px); }
+  .rfq-island-brand { flex: 1 1 auto; min-width: 0; max-width: none; overflow: hidden; }
   .rfq-island-actions { flex: 0 0 auto; min-width: 88px; margin-left: auto; justify-content: flex-end; }
   .rfq-island-brand-copy,
-  .rfq-island-header.is-compact .rfq-island-brand-copy { max-width: 150px; opacity: 1; transform: none; }
+  .rfq-island-header.is-compact .rfq-island-brand-copy { max-width: 100%; opacity: 1; transform: none; overflow: hidden; text-overflow: ellipsis; }
   .rfq-island-menu-toggle { display: grid; flex: 0 0 40px; }
 }
 
@@ -729,8 +753,13 @@ button.fixed.bottom-6.right-6.z-50.w-11.h-11.rounded-full.flex.items-center.just
 }
 
 @media (max-width: 420px) {
+  .rfq-island-brand { min-width: 0; overflow: hidden; }
   .rfq-island-brand-copy,
-  .rfq-island-header.is-compact .rfq-island-brand-copy { max-width: 82px; }
+  .rfq-island-header.is-compact .rfq-island-brand-copy {
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

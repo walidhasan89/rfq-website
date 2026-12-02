@@ -510,7 +510,9 @@ html {
 
   .rfq-island-brand {
     flex: 1 1 auto;
-    max-width: calc(100% - 100px);
+    min-width: 0;
+    max-width: none;
+    overflow: hidden;
   }
 
   .rfq-island-actions {
@@ -522,7 +524,9 @@ html {
 
   .rfq-island-brand-copy,
   .rfq-island-header.is-compact .rfq-island-brand-copy {
-    max-width: 150px;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
     opacity: 1;
     transform: none;
   }
@@ -558,9 +562,16 @@ html {
 }
 
 @media (max-width: 420px) {
+  .rfq-island-brand {
+    min-width: 0;
+    overflow: hidden;
+  }
+
   .rfq-island-brand-copy,
   .rfq-island-header.is-compact .rfq-island-brand-copy {
-    max-width: 82px;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 }
 

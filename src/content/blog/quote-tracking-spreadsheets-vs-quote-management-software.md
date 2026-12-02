@@ -621,7 +621,7 @@ It helps suppliers, distributors, wholesalers, manufacturers, and B2B sales team
 * Preview response emails
 * Prepare customer replies more efficiently
 
-This provides a practical middle ground between a basic spreadsheet and a complex enterprise quote management platform.
+This provides a practical middle ground between a basic spreadsheet and a complex enterprise quote management platform. [Request for quote software](/request-for-quote-software) is that middle path for inbound RFQs: the mailbox stays, and the quote is built in the extension.
 
 Your team can continue using familiar email tools while reducing repetitive data entry and document-building work.
 

@@ -13,7 +13,7 @@ Managing requests for quotes (RFQs) sounds straightforward until your inbox fill
 
 A customer requests pricing for 20 different parts. One item has an incomplete part number. Another needs a substitute. Three suppliers send prices in different formats, and someone still has to compare everything before a quote can be approved.
 
-This is where **RFQ automation** can make a meaningful difference.
+This is where [RFQ automation software](/rfq-automation-software) can make a meaningful difference.
 
 RFQ automation uses software to organize, process, track, and streamline requests for quotations. Instead of relying entirely on manual emails and spreadsheets, businesses can create structured workflows for collecting information, preparing quotes, following up, and making purchasing decisions.
 
@@ -515,6 +515,8 @@ Even capable software can perform poorly when the underlying process is unclear.
 
 - [RFQ data extraction from PDF](https://rfqautopilot.com/rfq-data-extraction-from-pdf)
 - [Procurement Chrome extension](https://rfqautopilot.com/procurement-chrome-extension)
+- [RFQ software](/rfq-software)
+- [Request for quote software](/request-for-quote-software)
 - [RFQ software for distributors](https://rfqautopilot.com/rfq-software-for-distributors)
 
 <!-- AUTO BLOG LINKS END -->

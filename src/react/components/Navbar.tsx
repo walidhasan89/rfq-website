@@ -6,6 +6,7 @@ const CHROME_STORE_URL = 'https://chromewebstore.google.com/detail/rfq-autopilot
 
 const navLinks = [
   { label: 'Home', href: '/' },
+  { label: 'RFQ Software', href: '/rfq-software' },
   { label: 'How it Works', href: '/#how-it-works' },
   { label: 'Pricing', href: '/#pricing' },
   { label: 'Blog', href: '/blog' },

@@ -2,6 +2,7 @@ import React from 'react';
 import { ThemeProvider } from './context/ThemeContext';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import PromoVideo from './components/PromoVideo';
 import Problem from './components/Problem';
 import Solution from './components/Solution';
 import Features from './components/Features';
@@ -21,6 +22,7 @@ export default function HomeApp() {
         <Navbar currentPath="/" />
         <main id="main-content">
           <Hero />
+          <PromoVideo />
           <Problem />
           <Solution />
           <Features />

@@ -1,3 +1,4 @@
+import { keywordSeoPages } from './keywordLandings';
 import { pricingPlans, site } from './site';
 
 export type LandingFaq = {
@@ -20,12 +21,13 @@ export type LandingSeo = {
 const baseUrl = site.url.replace(/\/$/, '');
 
 export const landingSeoPages: LandingSeo[] = [
+  ...keywordSeoPages,
   {
     slug: 'rfq-automation-software',
     name: 'RFQ Automation Software',
-    title: 'RFQ Automation Software for Quote Teams | RFQ AutoPilot',
+    title: 'RFQ Automation Software for Gmail & Outlook | RFQ AutoPilot',
     description:
-      'Automate RFQ intake in Gmail and Outlook. Detect request emails, extract PDF data, build branded quotations, and reply faster with RFQ AutoPilot.',
+      'RFQ automation software for Gmail and Outlook. Detect quote requests, extract attachment data, and draft a branded PDF you review before sending.',
     category: 'RFQ automation software',
     audience: 'Suppliers, distributors, manufacturers, wholesalers, and B2B sales teams',
     features: [
@@ -36,7 +38,7 @@ export const landingSeoPages: LandingSeo[] = [
       'Gmail and Outlook workflow support',
       'Human review before every response',
     ],
-    keywords: ['rfq automation', 'rfq software', 'automate rfq', 'quote automation', 'request for quotation'],
+    keywords: ['rfq automation', 'rfq automation software', 'automate rfq', 'quote automation', 'inbox automation'],
         faq: [
       {
         question: 'What is RFQ automation software?',
@@ -891,6 +893,19 @@ export function getLandingSeo(slug: string) {
   return page;
 }
 
+export function organizationSchema() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    '@id': `${baseUrl}/#organization`,
+    name: site.name,
+    legalName: site.legalName,
+    url: baseUrl,
+    logo: `${baseUrl}/logo.png`,
+    email: site.supportEmail,
+  };
+}
+
 export function buildLandingSchemas(page: LandingSeo) {
   const url = `${baseUrl}/${page.slug}`;
   // Page-scoped entity id. A shared `${baseUrl}/#software` id made every landing
@@ -978,7 +993,7 @@ export function buildLandingSchemas(page: LandingSeo) {
     },
   };
 
-  return [softwareSchema, breadcrumbSchema, faqSchema, webPageSchema];
+  return [organizationSchema(), softwareSchema, breadcrumbSchema, faqSchema, webPageSchema];
 }
 
 function scoreLanding(page: LandingSeo, corpus: string) {
@@ -999,9 +1014,25 @@ function scoreLanding(page: LandingSeo, corpus: string) {
   if (haystack.includes('export') && page.slug.includes('export')) score += 8;
   if (haystack.includes('procurement') && page.slug.includes('procurement')) score += 8;
   if (haystack.includes('email') && page.slug.includes('email')) score += 5;
+  if (page.slug === 'rfq-software') score += 2;
+  if (page.slug === 'rfq-software' && (haystack.includes('rfq software') || haystack.includes('best rfq') || haystack.includes('best-rfq'))) {
+    score += 14;
+  }
+  if (
+    page.slug === 'request-for-quote-software' &&
+    (haystack.includes('request for quote') || haystack.includes('rfq management') || haystack.includes('quote management'))
+  ) {
+    score += 16;
+  }
+  if (page.slug === 'rfq-autopilot-vs-zanus' && (haystack.includes('zanus') || haystack.includes('zanusai'))) {
+    score += 30;
+  }
+  if (page.slug === 'rfq-automation-software' && haystack.includes('automation')) score += 8;
 
   return score;
 }
+
+const priorityLandingSlugs = new Set(['rfq-software', 'request-for-quote-software', 'rfq-autopilot-vs-zanus']);
 
 export function getBlogLandingLinks(post: {
   id: string;
@@ -1013,10 +1044,19 @@ export function getBlogLandingLinks(post: {
 }) {
   const corpus = `${post.id} ${post.data.title} ${post.data.description} ${post.data.category}`;
 
-  return landingSeoPages
+  const ranked = landingSeoPages
     .map((page) => ({ ...page, score: scoreLanding(page, corpus) }))
-    .sort((a, b) => b.score - a.score || a.name.localeCompare(b.name))
-    .slice(0, 4)
+    .sort((a, b) => b.score - a.score || a.name.localeCompare(b.name));
+
+  const picked = ranked.slice(0, 4);
+  if (!picked.some((page) => priorityLandingSlugs.has(page.slug))) {
+    const fallback = ranked
+      .filter((page) => priorityLandingSlugs.has(page.slug))
+      .sort((a, b) => b.score - a.score)[0];
+    if (fallback) picked[picked.length - 1] = fallback;
+  }
+
+  return picked
     .map(({ slug, name, description, category }) => ({
       slug,
       name,

@@ -12,7 +12,7 @@ const stats = [
 ];
 
 const checks = [
-  { text: 'Extract RFQ details from Gmail, Outlook, PDFs, and web pages', href: '/rfq-email-management-tool' },
+  { text: 'RFQ software for Gmail, Outlook, PDFs, and web pages', href: '/rfq-software' },
   { text: 'Build accurate quotes with editable line items and totals', href: '/quotation-builder' },
   { text: 'Apply your logo, brand color, notes, and terms', href: '/quotation-builder' },
   { text: 'Export branded PDF, Excel, and CSV files', href: '/rfq-automation-software' },
@@ -49,7 +49,7 @@ export default function Hero() {
               : 'bg-blue-50 border-blue-200 text-blue-700'
           }`}>
             <span className="w-2 h-2 rounded-full bg-blue-500 animate-pulse" />
-            AI-Powered RFQ to Quote Automation
+            RFQ Software and Automation for Quote Teams
           </div>
 
           {/* H1 */}
@@ -58,7 +58,7 @@ export default function Hero() {
           }`}
             style={{ fontSize: 'clamp(2.4rem, 5.5vw, 4rem)' }}
           >
-            Turn RFQ Emails Into{' '}
+            RFQ Software That Turns Emails Into{' '}
             <span className="gradient-text-animated">Professional Quotes</span>
           </h1>
 
@@ -66,7 +66,7 @@ export default function Hero() {
           <p className={`animate-fade-in delay-200 text-lg sm:text-xl leading-relaxed max-w-3xl mb-8 ${
             isDark ? 'text-slate-400' : 'text-slate-600'
           }`}>
-            RFQ AutoPilot helps suppliers and distributors extract RFQ details, build branded quotations, and export professional PDFs directly from the browser.
+            <a href="/rfq-automation-software" className={isDark ? 'font-semibold text-blue-300 hover:text-blue-200' : 'font-semibold text-blue-700 hover:text-blue-800'}>RFQ automation</a> for suppliers and distributors. Extract RFQ details, build branded quotations, and export professional PDFs directly from the browser.
           </p>
 
           {/* Checks */}

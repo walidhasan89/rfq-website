@@ -2,6 +2,7 @@
 import OriginalLayout from '@/layouts/OriginalLayout.astro';
 import Icon from '@/components/Icon.astro';
 import LegalNavbarIsland from '@/react/LegalNavbarIsland';
+import { organizationSchema } from '@/data/landingSeo';
 
 interface Props {
   title: string;
@@ -25,6 +26,7 @@ const activePath = canonical.startsWith('/') ? canonical : `/${canonical}`;
   title={`${title} | RFQ AutoPilot`}
   description={description}
   canonical={canonical}
+  jsonLd={organizationSchema()}
 >
   <div class="rfq-legal-shell">
     <LegalNavbarIsland client:load currentPath={activePath} />

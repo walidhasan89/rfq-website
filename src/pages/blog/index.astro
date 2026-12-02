@@ -4,6 +4,7 @@ import '@/styles/global.css';
 import BlogListingPage from '@/components/BlogListingPage.astro';
 import BlogNavbarIsland from '@/react/BlogNavbarIsland';
 import { getCollection } from 'astro:content';
+import { organizationSchema } from '@/data/landingSeo';
 import { site } from '@/data/site';
 import { getBlogPagePosts, getBlogTotalPages, sortBlogPosts } from '@/lib/blogPagination';
 
@@ -25,7 +26,7 @@ const schema = {
   title="RFQ Response and Quotation Guides | RFQ AutoPilot Blog"
   description="Practical guides for supplier RFQ response workflows, professional quotations, PDF quote design, and buyer communication."
   canonical="/blog"
-  jsonLd={schema}
+  jsonLd={[schema, organizationSchema()]}
 >
   <div class="rfq-blog-page">
     <BlogNavbarIsland client:load currentPath="/blog" />

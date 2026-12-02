@@ -1,19 +1,26 @@
 ---
 import OriginalLayout from '@/layouts/OriginalLayout.astro';
 import HomeApp from '@/react/HomeApp';
+import { organizationSchema } from '@/data/landingSeo';
+import { promoVideoSchema } from '@/data/promoVideo';
 import { site } from '@/data/site';
 
-const organizationSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'Organization',
-  name: 'RFQ AutoPilot',
-  url: site.url,
-  logo: `${site.url}/logo.png`,
+const organization = {
+  ...organizationSchema(),
   contactPoint: {
     '@type': 'ContactPoint',
     email: site.supportEmail,
     contactType: 'Customer Support',
   },
+};
+
+const websiteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: site.name,
+  url: site.url,
+  description: site.description,
+  publisher: { '@id': `${site.url}/#organization` },
 };
 
 const softwareSchema = {
@@ -47,10 +54,10 @@ const softwareSchema = {
 };
 ---
 <OriginalLayout
-  title="RFQ AutoPilot - RFQ Response and Quotation Chrome Extension"
-  description="Turn incoming buyer RFQs from emails and attachments into professional branded quotations faster with RFQ AutoPilot for suppliers and B2B sales teams."
+  title="RFQ Software for Gmail & Outlook Quotes | RFQ AutoPilot"
+  description={site.description}
   canonical="/"
-  jsonLd={[organizationSchema, softwareSchema]}
+  jsonLd={[organization, websiteSchema, softwareSchema, promoVideoSchema(site.url)]}
 >
   <HomeApp client:load />
 </OriginalLayout>
